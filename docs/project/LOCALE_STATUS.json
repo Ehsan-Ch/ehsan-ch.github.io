@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "locales": {
+    "en": {
+      "name": "English",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "zh-Hans": {
+      "name": "Mandarin Chinese (Simplified)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "hi": {
+      "name": "Hindi",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "es": {
+      "name": "Spanish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ar": {
+      "name": "Modern Standard Arabic",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "fr": {
+      "name": "French",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "bn": {
+      "name": "Bengali",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "pt": {
+      "name": "Portuguese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "id": {
+      "name": "Indonesian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ur": {
+      "name": "Urdu",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ru": {
+      "name": "Russian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "de": {
+      "name": "German",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ja": {
+      "name": "Japanese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "pcm": {
+      "name": "Nigerian Pidgin",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "arz": {
+      "name": "Egyptian Arabic",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "mr": {
+      "name": "Marathi",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "vi": {
+      "name": "Vietnamese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "te": {
+      "name": "Telugu",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sw": {
+      "name": "Swahili",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ha": {
+      "name": "Hausa (Latin)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "tr": {
+      "name": "Turkish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "pnb-Arab": {
+      "name": "Western Punjabi (Shahmukhi)",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "tl": {
+      "name": "Tagalog",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ta": {
+      "name": "Tamil",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "yue-Hant": {
+      "name": "Cantonese (Traditional)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "wuu": {
+      "name": "Wu Chinese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "fa": {
+      "name": "Persian (Iranian)",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ko": {
+      "name": "Korean",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "am": {
+      "name": "Amharic",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "th": {
+      "name": "Thai",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "jv": {
+      "name": "Javanese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "it": {
+      "name": "Italian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "gu": {
+      "name": "Gujarati",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "kn": {
+      "name": "Kannada",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "apc": {
+      "name": "Levantine Arabic",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "apd": {
+      "name": "Sudanese Arabic",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "yo": {
+      "name": "Yoruba",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "bho": {
+      "name": "Bhojpuri",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "zh-Hant": {
+      "name": "Mandarin Chinese (Traditional)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "pa-Guru": {
+      "name": "Eastern Punjabi (Gurmukhi)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "pl": {
+      "name": "Polish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "uk": {
+      "name": "Ukrainian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "nl": {
+      "name": "Dutch",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ro": {
+      "name": "Romanian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "el": {
+      "name": "Greek",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "cs": {
+      "name": "Czech",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "hu": {
+      "name": "Hungarian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sv": {
+      "name": "Swedish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "da": {
+      "name": "Danish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "nb": {
+      "name": "Norwegian Bokmal",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "fi": {
+      "name": "Finnish",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sk": {
+      "name": "Slovak",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "bg": {
+      "name": "Bulgarian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "hr": {
+      "name": "Croatian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sr-Cyrl": {
+      "name": "Serbian (Cyrillic)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "bs": {
+      "name": "Bosnian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sl": {
+      "name": "Slovenian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "lt": {
+      "name": "Lithuanian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "lv": {
+      "name": "Latvian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "et": {
+      "name": "Estonian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "is": {
+      "name": "Icelandic",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ca": {
+      "name": "Catalan",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sq": {
+      "name": "Albanian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "mk": {
+      "name": "Macedonian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "be": {
+      "name": "Belarusian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "he": {
+      "name": "Hebrew",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ps": {
+      "name": "Pashto",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "prs": {
+      "name": "Dari",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ku-Latn": {
+      "name": "Northern Kurdish (Kurmanji)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ckb": {
+      "name": "Central Kurdish (Sorani)",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "az-Latn": {
+      "name": "Azerbaijani",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "kk-Cyrl": {
+      "name": "Kazakh",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "uz-Latn": {
+      "name": "Uzbek",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "tg-Cyrl": {
+      "name": "Tajik",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "hy": {
+      "name": "Armenian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ka": {
+      "name": "Georgian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ms": {
+      "name": "Malay",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "my": {
+      "name": "Burmese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "km": {
+      "name": "Khmer",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "lo": {
+      "name": "Lao",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ne": {
+      "name": "Nepali",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "si": {
+      "name": "Sinhala",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ml": {
+      "name": "Malayalam",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "or": {
+      "name": "Odia",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "as": {
+      "name": "Assamese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "sd-Arab": {
+      "name": "Sindhi",
+      "direction": "rtl",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "mai": {
+      "name": "Maithili",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "su": {
+      "name": "Sundanese",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ceb": {
+      "name": "Cebuano",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "mn-Cyrl": {
+      "name": "Mongolian",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "om": {
+      "name": "Oromo",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "so": {
+      "name": "Somali",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ig": {
+      "name": "Igbo",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "zu": {
+      "name": "Zulu",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "xh": {
+      "name": "Xhosa",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "af": {
+      "name": "Afrikaans",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "rw": {
+      "name": "Kinyarwanda",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "mg": {
+      "name": "Malagasy",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "ff-Latn": {
+      "name": "Fula (Latin)",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    },
+    "fil": {
+      "name": "Filipino",
+      "direction": "ltr",
+      "review": "pending",
+      "namespaces": {},
+      "repositoryCoverage": null
+    }
+  }
+}

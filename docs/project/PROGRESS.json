@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "branch": "redesign-3d-portfolio",
+  "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
+  "lastCheckpointUTC": "2026-12-01T23:39:52.293162+00:00",
+  "phase": "P0",
+  "nextTaskId": "AUDIT",
+  "tasks": [
+    {
+      "id": "BASE",
+      "sections": "1–3, 12 P0, 16",
+      "dependencies": [],
+      "acceptance": "Pin the target and reference, preserve source history, create the authorized branch and durable specification.",
+      "verification": "git status -sb; git rev-parse HEAD; cmp the attached brief with PROJECT_SPEC.md",
+      "status": "DONE"
+    },
+    {
+      "id": "AUDIT",
+      "sections": "3–4, 9, 12 P0",
+      "dependencies": [
+        "BASE"
+      ],
+      "acceptance": "Record reference rights, assets, source layout, WebGL/mobile behavior and baseline captures at five widths.",
+      "verification": "REFERENCE_AUDIT.md; NOTICE.md; comparison captures",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "id": "DATA",
+      "sections": "5, 10, 17.1–3",
+      "dependencies": [
+        "BASE"
+      ],
+      "acceptance": "Canonical profile, education and contact from verified sources. Identify every public repo by immutable ID and preserve existing content links.",
+      "verification": "content validation; catalog count; sources",
+      "status": "TODO"
+    },
+    {
+      "id": "SYNC",
+      "sections": "5, 11, 17.3",
+      "dependencies": [
+        "DATA"
+      ],
+      "acceptance": "Paginate and validate the public snapshot, distinguish removed/renamed/empty/forked repos, preserve editorial fields, retain last known good on failure.",
+      "verification": "sync tests and snapshot",
+      "status": "TODO"
+    },
+    {
+      "id": "CONTENT",
+      "sections": "17.1, 17.3, 17.5",
+      "dependencies": [
+        "DATA"
+      ],
+      "acceptance": "Validate typed data, assets, manual projects and migration, enforce stable IDs and content-only changes.",
+      "verification": "validation and maintenance tests",
+      "status": "TODO"
+    },
+    {
+      "id": "CV",
+      "sections": "8, 10, 17.2",
+      "dependencies": [
+        "CONTENT"
+      ],
+      "acceptance": "Manifest and stable path for an approved PDF, validation, fallback labels, scoped and reversible updates.",
+      "verification": "CV tests and owner decision",
+      "status": "TODO"
+    },
+    {
+      "id": "HOME",
+      "sections": "4–5, 8–10, 12 P1",
+      "dependencies": [
+        "AUDIT",
+        "DATA"
+      ],
+      "acceptance": "Reference-matched English homepage, sections, personal information, appearance control and working contact.",
+      "verification": "build and visual comparison",
+      "status": "TODO"
+    },
+    {
+      "id": "SCENES",
+      "sections": "3–4, 9",
+      "dependencies": [
+        "AUDIT"
+      ],
+      "acceptance": "Reference camera, lights, licensed geometry, pointer/keyboard access, reduced motion, off-screen pause, WebGL fallback.",
+      "verification": "scene tests and captures",
+      "status": "TODO"
+    },
+    {
+      "id": "ARCHIVE",
+      "sections": "5, 8–9, 17.3",
+      "dependencies": [
+        "DATA",
+        "SYNC"
+      ],
+      "acceptance": "Curated cards, searchable/sortable/filterable archive, all public repos, stable detail URLs and verified evidence.",
+      "verification": "catalog and browser checks",
+      "status": "TODO"
+    },
+    {
+      "id": "REGISTRY",
+      "sections": "6–7, 17.4",
+      "dependencies": [
+        "BASE"
+      ],
+      "acceptance": "All 100 entries with scripts, display names, alias handling, direction, persistence and keyboard locale picker.",
+      "verification": "locale tests",
+      "status": "TODO"
+    },
+    {
+      "id": "I18N",
+      "sections": "7, 11, 17.4",
+      "dependencies": [
+        "REGISTRY",
+        "CONTENT"
+      ],
+      "acceptance": "Per-field hashes, incremental queue, actual fallback labels, invariant identifiers, namespaces and source provenance.",
+      "verification": "i18n validation; LOCALE_STATUS.json",
+      "status": "TODO"
+    },
+    {
+      "id": "LOCALES",
+      "sections": "6–7, 12 P4, 15, 17.4",
+      "dependencies": [
+        "I18N",
+        "ARCHIVE"
+      ],
+      "acceptance": "Complete and check every namespace and onsite project summary in all required locales, with honest review levels.",
+      "verification": "individual locale records and release check",
+      "status": "TODO"
+    },
+    {
+      "id": "SEO",
+      "sections": "8, 11, 17.4",
+      "dependencies": [
+        "I18N",
+        "ARCHIVE"
+      ],
+      "acceptance": "Generate localized static pages, canonical and reciprocal alternates only for complete pages, sitemap, robots, JSON-LD and 404.",
+      "verification": "static link/SEO tests",
+      "status": "TODO"
+    },
+    {
+      "id": "CI",
+      "sections": "10–11, 17.5–6",
+      "dependencies": [
+        "CONTENT"
+      ],
+      "acceptance": "Review-only CI, least privilege, content-only path guard and approved exact-revision manual production procedure.",
+      "verification": "workflow review and content policy tests",
+      "status": "TODO"
+    },
+    {
+      "id": "GUIDE",
+      "sections": "14, 17.2–7",
+      "dependencies": [
+        "CONTENT",
+        "SYNC"
+      ],
+      "acceptance": "Bilingual owner guide, templates, schema, semantic diff and release/rollback procedure.",
+      "verification": "maintenance simulation and guide command audit",
+      "status": "TODO"
+    },
+    {
+      "id": "SIM",
+      "sections": "13, 17.5–7",
+      "dependencies": [
+        "CV",
+        "SYNC",
+        "I18N",
+        "CI"
+      ],
+      "acceptance": "Exercise each of the eight maintenance scenarios, isolation of unrelated translations, data changes, layout and rollback.",
+      "verification": "TEST_REPORT.md and simulation output",
+      "status": "TODO"
+    },
+    {
+      "id": "VISUAL",
+      "sections": "3–4, 9, 13, 17.6",
+      "dependencies": [
+        "HOME",
+        "SCENES"
+      ],
+      "acceptance": "Compare five reference viewports, stabilized geometry, actual motion, long text and representative scripts. Keep baseline approval separate.",
+      "verification": "screenshots and browser report",
+      "status": "TODO"
+    },
+    {
+      "id": "A11Y",
+      "sections": "7, 9–10, 13",
+      "dependencies": [
+        "HOME",
+        "ARCHIVE",
+        "I18N"
+      ],
+      "acceptance": "Responsive and keyboard, all locales at desktop/mobile, assistive markup, font shaping, preference and context loss.",
+      "verification": "browser and accessibility tests",
+      "status": "TODO"
+    },
+    {
+      "id": "PERF",
+      "sections": "9–10, 13",
+      "dependencies": [
+        "HOME",
+        "SCENES"
+      ],
+      "acceptance": "Measure load, build weight, security and dependency findings, document environment and constraints.",
+      "verification": "browser timings and dependency audit",
+      "status": "TODO"
+    },
+    {
+      "id": "RELEASE",
+      "sections": "11, 14–16, 17.7",
+      "dependencies": [
+        "LOCALES",
+        "SEO",
+        "CI",
+        "GUIDE",
+        "SIM",
+        "VISUAL",
+        "A11Y",
+        "PERF"
+      ],
+      "acceptance": "All required criteria verified; deliver review branch; obtain separate owner authorization for production.",
+      "verification": "release check, test evidence, review link",
+      "status": "TODO"
+    }
+  ],
+  "pendingDependencies": [
+    "reference captures",
+    "owner CV visibility decision"
+  ],
+  "testOutcomes": {
+    "cleanStart": true,
+    "cvMatchesProduction": true
+  },
+  "artifacts": [
+    "docs/project/PROJECT_SPEC.md",
+    "docs/project/REFERENCE_AUDIT.md"
+  ],
+  "blockers": []
+}
