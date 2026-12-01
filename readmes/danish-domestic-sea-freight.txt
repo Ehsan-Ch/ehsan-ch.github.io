@@ -1,0 +1,33 @@
+# Danish Domestic Sea Freight
+
+Explore where domestic cargo is loaded and unloaded using Statistics Denmark’s annual SKIB481 data. The dashboard shows a directed origin-to-destination matrix, ranks the flows, and compares each corridor with its reverse. Switch between tonnes and tonne-kilometres, or select year-over-year changes. Download all 144 directed cells for a year and measure as CSV.
+
+[Open the live dashboard](https://ehsan-ch.github.io/danish-domestic-sea-freight/)
+
+## Findings
+
+- Denmark recorded **13.263 million tonnes** of domestic sea freight in 2025, down **3.4%** from 2024. Transport work fell from **1.673** to **1.616 billion tonne-kilometres**.
+- The largest flow by weight loaded in **Danish territorial waters** and unloaded in **Københavns Omegn**, at **1.263 million tonnes**.
+- **Østjylland → Sydjylland** ranked first by transport work, at **115 million tonne-kilometres**. It moved **549,000 tonnes**, compared with **179,000 tonnes** in the reverse direction.
+
+## Method
+
+The archive contains 2007–2025 and covers 11 named regions plus the source’s Danish territorial waters category. Rows represent loading and columns represent unloading. Same-region flows stay in the matrix. Each unit uses its own source observations. Transport work measures cargo weight multiplied by distance traveled. The table gives aggregated regional flows.
+
+National indicators use the source’s all-to-all value. They can differ slightly from the sum of individually rounded cells. Unavailable observations remain blank in CSV and appear as dashes in the dashboard. Change views compare the same directed cell with the prior year, leaving the result unavailable if either value is missing. The national series uses published totals throughout. Matrix colors rescale within each view. The numerals provide exact comparisons at source precision.
+
+## Reproduce
+
+Open `index.html` directly, or use Python 3.12 and Node 22 to rebuild and test the dashboard. No additional packages are required.
+
+```sh
+python build.py
+python -m unittest -v
+node --test test_model.cjs
+```
+
+`python build.py --refresh` replaces the snapshot with the latest response and rebuilds the dashboard. Statistics Denmark may revise past figures.
+
+## Source
+
+[Statistics Denmark, Statbank SKIB481](https://m.statbank.dk/TableInfo/SKIB481?lang=1), retrieved 30 November 2026. The source response reports a revision of 12 May 2026 at 06:00 UTC. The data are used under Statistics Denmark’s [CC BY 4.0 terms](https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api). Code is [MIT licensed](LICENSE).

@@ -1,0 +1,20 @@
+# Danish Freight Shift Lab
+
+An interactive analysis of the changes in freight handled by major Danish seaports. Compare any two years from 2019 to 2025 and export the contributions by cargo, direction and country group.
+
+[Open the live explorer](https://ehsan-ch.github.io/danish-freight-shift-lab/)
+
+The published SKIB74 total rose from **82.957 million tonnes** in 2019 to **84.996 million tonnes** in 2025, a net increase of **2.039 million tonnes**. The largest positive component was **solid bulk unloaded from Denmark (+1.968 million tonnes)**. The largest decline was **liquid bulk unloaded from the “Other European countries” group (−1.236 million tonnes)**. These are descriptive contributions, not causal estimates.
+
+## Reproduce and interpret
+
+Run `python build.py` and `python -m unittest -v` with Python 3.12, then open `index.html` directly. No external packages are required.
+
+- Sum four quarters for 2019–2025. Keep the three country groups and the eight non-overlapping cargo/direction categories. Skip geographic and direction subtotal rows in the decomposition to avoid double counting.
+- For each direction, use the official total across markets as the comparison anchor. Compare any two years by subtracting baseline values from comparison values. The residual is the official annual total minus the sum of published detailed components. Its change is shown separately so component changes reconcile to the net change.
+- Units are 1,000 tonnes. Loaded/unloaded refer to handling at Danish ports. Denmark denotes the domestic group. Statistics Denmark’s definition of “Other European countries” includes Mediterranean and Black Sea ports. Port handling statistics can include freight at both ends of a domestic voyage.
+- SKIB74’s published total is used here. Its rounded numbers may differ from parallel Statbank tables, so the report does not import an aggregate from another table.
+
+## Source
+
+[Statistics Denmark, SKIB74](https://m.statbank.dk/TableInfo/SKIB74?lang=1). English metadata and the frozen legacy JSON-stat payload are bundled under `data/`. The query calls `https://api.statbank.dk/v1/data/SKIB74/JSONSTAT` with `lang=en`, all LANDGRP and GODS codes, and the explicit 28 quarterly codes from `2019K1` through `2025K4`. The source payload reports a revision of 24 November 2026 at 07:00 UTC. The data are credited to Statistics Denmark under its [CC BY 4.0 open data terms](https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api). MIT applies to the code.

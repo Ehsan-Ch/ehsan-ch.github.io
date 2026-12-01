@@ -1,0 +1,35 @@
+# Danish Cargo Call Atlas
+
+Compare cargo-vessel visits by gross-tonnage class at Danish ports from 2007 to 2025. Pick any two years, inspect the changes for a port or the national total, rank ports by a vessel size class, and export the selected year pair as CSV.
+
+[Open the live dashboard](https://ehsan-ch.github.io/danish-cargo-call-atlas/)
+
+## Findings
+
+- Danish ports recorded **20,125 cargo-vessel calls** in 2025, down **919 calls (4.4%)** from 2024. The **1,500–4,999 GT** class saw the largest decline, from **10,057** to **9,466** calls.
+- Calls by vessels of **25,000 GT and above** rose from **1,345 to 1,437**. Their share increased from **6.4% to 7.1%** of all cargo-vessel calls.
+- **Aarhus Havn** had the most calls in the largest class in 2025, at **438**, or **30.5%** of that class’s national count.
+
+## Data and methods
+
+The analysis selects cargo vessels (SKIBTYPE 40011) and all gross-tonnage classes from SKIB221. Gross tonnage is a unitless measure of enclosed vessel volume. The counts describe visits, including repeat visits by the same vessel. Cargo weight and actual load are outside this table’s scope.
+
+The national card uses the published ports aggregate. The ranking excludes the aggregate, province subtotals, and ports with zero or unavailable counts for the selected year and class. The CSV includes all 139 named reporting units, the published aggregate, every class, and the source's zeros and blanks.
+
+Class shares use the separately reported total for that port and year as the denominator. Changes are calculated only where both values are available. A reported zero and an unavailable observation remain distinct. Some early port-level figures are unavailable, so changes in the ranking can reflect coverage as well as traffic. The port ranking is based on the comparison year.
+
+## Reproduce
+
+Open `index.html` directly. The build and tests use Python 3.12 and Node 22 with no packages to install.
+
+```sh
+python build.py
+python -m unittest -v
+node --test test_model.cjs
+```
+
+Use `python build.py --refresh` to download a new snapshot. Statistics Denmark may revise historical values.
+
+## Sources
+
+[Statistics Denmark, Statbank SKIB221](https://m.statbank.dk/TableInfo/SKIB221?lang=1) and [maritime statistics definitions](https://www.dst.dk/en/Statistik/dokumentation/documentationofstatistics/maritime-transport-over-danish-ports/statistical-presentation). The frozen response carries the source revision of 12 May 2026 at 06:00 UTC. Data are used under the provider’s [CC BY 4.0 terms](https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api). The code is [MIT licensed](LICENSE).

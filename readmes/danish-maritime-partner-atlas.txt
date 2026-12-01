@@ -1,0 +1,33 @@
+# Danish Maritime Partner Atlas
+
+An interactive analysis of freight handled by major Danish ports, broken out by reported country or region of loading or unloading. Explore 2004–2025, filter by direction and cargo, open a partner’s two-way history and download the full ranking as CSV.
+
+[Open the live dashboard](https://ehsan-ch.github.io/danish-maritime-partner-atlas/)
+
+## Findings for 2025
+
+- Major Danish ports recorded **69.404 million tonnes** across the country breakdown, up **2.6%** from 2024. Germany, Sweden and Norway together represented **53.7%** of the published total.
+- Norway was the largest reported partner for freight unloaded in Denmark, at **9.083 million tonnes**. Germany led freight loaded in Denmark, at **7.264 million tonnes**.
+- Goods carried in containers rose **23.0%** to **8.504 million tonnes**. Germany and the Asia bucket together represented **57.7%** of that weight.
+
+## Data and calculations
+
+- Source [Statistics Denmark, Statbank SKIB50](https://m.statbank.dk/TableInfo/SKIB50?lang=1) was retrieved on 28 November 2026. The archived source revision is 12 May 2026 at 06:00 UTC. The dashboard uses all years and partner categories in the snapshot, with six selected cargo categories plus all goods.
+- The country or region is the reported loading or unloading partner. Cargo can pass through an intermediate port. The figures measure physical throughput, include ferry freight, and express container cargo by weight. They cannot identify the entire voyage or its commercial origin and destination.
+- For each filter, use the published total as the denominator for partner shares. The top-three share adds weights from the three largest positive named categories (including named regions). It excludes the unspecified category from the numerator. Regional buckets are left as published. Share comparisons reflect those reporting categories.
+- Keep source blanks and zeros distinct. Unavailable entries are shown separately in the table and exported as blank. Dash markers in the history chart denote unavailable data. Top-three share is based on reported partners and can understate concentration when some partners are unavailable. Volumes can differ slightly from their component sums due to source rounding.
+- Year-over-year change uses the same category and direction in the prior year and is unavailable if either observation is missing. All calculations use the source unit of thousands of tonnes. The dashboard converts the display to million tonnes, while the CSV retains source units.
+
+Statistics Denmark data are used under its [CC BY 4.0 terms](https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api). The code is [MIT licensed](LICENSE).
+
+## Reproduce
+
+Open `index.html` or use the hosted dashboard. Run these commands with Python 3.12 and Node 22. There are no dependencies to install.
+
+```sh
+python build.py
+python -m unittest -v
+node --test test_model.cjs
+```
+
+Use `python build.py --refresh` to download a newer snapshot. Statistics Denmark may revise historical data.

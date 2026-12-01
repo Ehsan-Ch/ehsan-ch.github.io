@@ -1,0 +1,38 @@
+# Danish Cargo Forecast Benchmark
+
+Forecast quarterly freight handled at major Danish ports. Explore five series and four one-quarter-ahead models. Compare validation and test errors, view quarterly predictions and download the backtest in CSV format.
+
+[Open the interactive dashboard](https://ehsan-ch.github.io/danish-cargo-forecast-benchmark/)
+
+## Findings
+
+- For **all goods**, the previous-quarter forecast had the lowest mean absolute error in validation and on the 27 test quarters, at **724,400 tonnes** on the test set. Its estimate for **2026 Q4** was **21.670 million tonnes**.
+- For **goods in containers**, the seasonal trend won validation but its test MAE rose to **179,900 tonnes**. The previous-quarter baseline achieved **117,600 tonnes** on the same test quarters. The dashboard keeps the validation-selected model and shows both results.
+
+## Data and evaluation
+
+The archive uses the separately published major-port aggregate (HAVN 00000), both directions (RET 1184), and five selected SKIB72 categories. The source spans 2000 Q1 through 2026 Q3. All goods and cargo-vessel goods overlap with more detailed series. Container figures describe weight. The five forecasts are independent and should not be added.
+
+Every forecast uses earlier observations only. Model selection uses rolling-origin MAE from 2014 Q1 through 2019 Q4. Each selected model is then held fixed, with one-quarter-ahead predictions from 2020 Q1 through the latest observed quarter. Model inputs advance with the actual observations. The test compares four candidates over the same quarters. MAE, RMSE and mean forecast-minus-actual bias all use the source unit of thousands of tonnes.
+
+- **Last quarter** carries forward the latest observation.
+- **Same quarter last year** uses the observation four quarters back.
+- **Three-year seasonal mean** averages the observations four, eight and twelve quarters back.
+- **Five-year seasonal trend** fits a common linear trend and separate seasonal intercepts over the preceding 20 quarters, then clips negative forecasts to zero.
+
+The replay uses a frozen revised series. It does not reconstruct what the source originally published at each forecast date, and it assumes the most recent quarter is available at the forecast origin. The next-quarter point estimate summarizes that model and data vintage.
+
+## Reproduce
+
+Open `index.html` directly for the report. The build uses Python 3.12 and its standard library.
+
+```sh
+python build.py
+python -m unittest -v
+```
+
+Use `python build.py --refresh` to replace the archived response and regenerate the dashboard. The committed tests pin findings to the checked-in snapshot.
+
+## Source
+
+[Statistics Denmark, Statbank SKIB72](https://m.statbank.dk/TableInfo/SKIB72?lang=1). The frozen response reports release time 24 November 2026 at 07:00 UTC. The data are used under the provider’s [CC BY 4.0 terms](https://www.dst.dk/en/Statistik/hjaelp-til-statistikbanken/api). Code is [MIT licensed](LICENSE).

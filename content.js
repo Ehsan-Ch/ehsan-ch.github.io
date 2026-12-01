@@ -1398,5 +1398,481 @@ const PROJECTS=[
     "mode": "browser",
     "preview": "https://ehsan-ch.github.io/ais-density-bias-lab/"
   }
+  {
+    "id": "container-throughput-observatory",
+    "title": "Container Throughput Observatory",
+    "category": "data",
+    "tags": [
+      "World Bank WDI",
+      "Container ports",
+      "Data coverage"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare national container-port throughput with 2019 across economies, regions and years using the WDI snapshot.",
+      "fa": "توان عملیاتی بنادر کانتینری کشورها را با سال ۲۰۱۹ و بر پایه منطقه و سال در داده‌های WDI مقایسه کنید.",
+      "da": "Sammenlign national containerhåndtering med 2019 på tværs af økonomier, regioner og år i WDI-udtrækket."
+    },
+    "finding": {
+      "en": "In 2024, 100 economies with paired values handled 896.3 million TEU-equivalent units versus 776.6 million in 2019, a 15.4% increase.",
+      "fa": "در سال ۲۰۲۴، صد اقتصاد دارای داده جفت‌شده ۸۹۶٫۳ میلیون TEU معادل داشتند، در برابر ۷۷۶٫۶ میلیون در ۲۰۱۹؛ افزایشی ۱۵٫۴ درصدی.",
+      "da": "I 2024 håndterede 100 økonomier med parrede værdier 896,3 mio. TEU-enheder mod 776,6 mio. i 2019, en stigning på 15,4 %."
+    },
+    "limit": {
+      "en": "Only 100 of 217 eligible economies have paired 2019/2024 values. Coverage is incomplete; the indicator is descriptive and is not a port-level measure.",
+      "fa": "فقط ۱۰۰ مورد از ۲۱۷ اقتصاد واجد شرایط داده جفت‌شده ۲۰۱۹ و ۲۰۲۴ دارند. پوشش کامل نیست و شاخص توصیفی، نه سنجه بندر مشخص است.",
+      "da": "Kun 100 af 217 økonomier har parrede 2019/2024-værdier. Dækningen er ufuldstændig; indikatoren er beskrivende, ikke et mål for en bestemt havn."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/container-throughput-observatory/"
+  },
+  {
+    "id": "liner-connectivity-observatory",
+    "title": "Liner Connectivity Observatory",
+    "category": "data",
+    "tags": [
+      "WDI",
+      "Shipping connectivity",
+      "Rank analysis"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore the association between container-port throughput and the liner shipping connectivity index across economies.",
+      "fa": "ارتباط میان توان عملیاتی بنادر کانتینری و شاخص اتصال حمل‌ونقل خطی دریایی کشورها را بررسی کنید.",
+      "da": "Undersøg sammenhængen mellem containerhåndtering og liner shipping connectivity-indekset på tværs af økonomier."
+    },
+    "finding": {
+      "en": "For 118 economies with both observations in 2021, throughput and connectivity ranks had a Spearman correlation of 0.896.",
+      "fa": "برای ۱۱۸ اقتصاد دارای هر دو مشاهده در ۲۰۲۱، همبستگی اسپیرمن رتبه توان عملیاتی و اتصال دریایی ۰٫۸۹۶ بود.",
+      "da": "For 118 økonomier med begge observationer i 2021 var Spearman-korrelationen mellem throughput- og connectivity-rang 0,896."
+    },
+    "limit": {
+      "en": "A descriptive rank association on a matched sample, not causal evidence. The matched economies differ by year, and the 2024 snapshot has no connectivity observations.",
+      "fa": "همبستگی توصیفی رتبه‌ها در نمونه جفت‌شده است، نه شاهد علیت. اقتصادهای جفت‌شده میان سال‌ها فرق دارند و در داده ۲۰۲۴ مشاهده اتصال وجود ندارد.",
+      "da": "Beskrivende rangsammenhæng, ikke kausal evidens. De matchede økonomier varierer mellem år, og 2024-udtrækket mangler connectivity-observationer."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/liner-connectivity-observatory/"
+  },
+  {
+    "id": "danish-port-freight-atlas",
+    "title": "Danish Port Freight Atlas",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Port freight",
+      "Cargo categories"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare reported freight volumes at major Danish seaports by year, port and cargo category.",
+      "fa": "حجم بار گزارش‌شده در بنادر بزرگ دانمارک را بر اساس سال، بندر و نوع بار مقایسه کنید.",
+      "da": "Sammenlign rapporterede godsmængder i større danske havne efter år, havn og godstype."
+    },
+    "finding": {
+      "en": "In 2025, major ports handled 85.0 million tonnes, including 9.27 million tonnes of container goods; Aarhus handled 6.58 million tonnes in that category.",
+      "fa": "در ۲۰۲۵ بنادر بزرگ ۸۵ میلیون تن کالا جابه‌جا کردند؛ از جمله ۹٫۲۷ میلیون تن کالای کانتینری. سهم آرهوس در این دسته ۶٫۵۸ میلیون تن بود.",
+      "da": "I 2025 håndterede større havne 85,0 mio. ton gods, heraf 9,27 mio. ton containergods; Aarhus håndterede 6,58 mio. ton i kategorien."
+    },
+    "limit": {
+      "en": "Statistics Denmark reported tonnes, not container counts. Port coverage differs across years and categories, so shares use only ports with complete data.",
+      "fa": "آمار دانمارک وزن را گزارش می‌کند، نه تعداد کانتینر. پوشش بندرها میان سال‌ها و دسته‌ها فرق دارد و سهم‌ها فقط بر پایه داده کامل محاسبه می‌شوند.",
+      "da": "Statistikken viser ton, ikke antal containere. Havnedækning varierer mellem år og kategorier; andele beregnes kun for havne med komplette data."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-port-freight-atlas/"
+  },
+  {
+    "id": "danish-freight-shift-lab",
+    "title": "Danish Freight Shift Lab",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Freight decomposition",
+      "Year comparison"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Decompose changes in freight handled by major Danish ports by cargo, direction and country group.",
+      "fa": "تغییرات بار بنادر بزرگ دانمارک را بر اساس نوع بار، جهت حمل و گروه کشور تجزیه کنید.",
+      "da": "Opdel ændringer i godsmængder ved større danske havne efter gods, retning og landegruppe."
+    },
+    "finding": {
+      "en": "The published total rose by 2.039 million tonnes from 2019 to 2025; solid bulk unloaded from Denmark contributed the largest positive component.",
+      "fa": "مجموع منتشرشده از ۲۰۱۹ تا ۲۰۲۵ به اندازه ۲٫۰۳۹ میلیون تن افزایش یافت؛ فله جامد تخلیه‌شده از دانمارک بزرگ‌ترین سهم مثبت را داشت.",
+      "da": "Den offentliggjorte total steg 2,039 mio. ton fra 2019 til 2025; fast bulk losset fra Danmark var det største positive bidrag."
+    },
+    "limit": {
+      "en": "Component changes are descriptive accounting contributions, not causal estimates. Subtotals are excluded to avoid double counting.",
+      "fa": "تغییر اجزا سهم‌های حسابداری توصیفی‌اند، نه برآورد علّی. جمع‌های میانی برای جلوگیری از دوباره‌شماری کنار گذاشته می‌شوند.",
+      "da": "Komponentændringer er beskrivende regnskabsbidrag, ikke kausale estimater. Delsummer udelades for at undgå dobbelttælling."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-freight-shift-lab/"
+  },
+  {
+    "id": "danish-ferry-seasonality-lab",
+    "title": "Danish Ferry Seasonality Lab",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Seasonality",
+      "Passenger and car trips"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore monthly domestic ferry passenger trips and private-car movements across Danish routes from 2019 to 2025.",
+      "fa": "تغییرات ماهانه سفر مسافران و خودروهای شخصی در مسیرهای کشتی داخلی دانمارک را از ۲۰۱۹ تا ۲۰۲۵ بررسی کنید.",
+      "da": "Undersøg månedlige indenlandske færgerejser for passagerer og privatbiler på danske ruter fra 2019 til 2025."
+    },
+    "finding": {
+      "en": "In 2025, 11.312 million passenger trips were recorded; 37.2% fell in June–August. July was the peak passenger month in every study year.",
+      "fa": "در ۲۰۲۵ تعداد ۱۱٫۳۱۲ میلیون سفر مسافر ثبت شد و ۳۷٫۲٪ در ژوئن تا اوت بود. ژوئیه در همه سال‌های مطالعه اوج سفر مسافر بود.",
+      "da": "I 2025 blev 11,312 mio. passagerrejser registreret; 37,2 % lå i juni–august. Juli var den største passagermåned hvert år."
+    },
+    "limit": {
+      "en": "Trips are counts, not unique people. The project is descriptive and cannot identify why seasonality or annual totals changed.",
+      "fa": "این اعداد سفر هستند، نه افراد منحصربه‌فرد. تحلیل توصیفی است و علت تغییر فصلی یا سالانه را مشخص نمی‌کند.",
+      "da": "Tallene er rejser, ikke unikke personer. Analysen er beskrivende og forklarer ikke årsager til sæson- eller årsændringer."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-ferry-seasonality-lab/"
+  },
+  {
+    "id": "industrial-robot-cell-lab",
+    "title": "Industrial Robot Cell Lab",
+    "category": "robotics",
+    "tags": [
+      "SCARA",
+      "Pick and place",
+      "Dispatch rules"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Simulate a SCARA-style pick-and-place cell and compare dispatch rules across three synthetic tray layouts.",
+      "fa": "سلول جابه‌جایی SCARA را شبیه‌سازی و قواعد انتخاب قطعه را در سه چیدمان مصنوعی مقایسه کنید.",
+      "da": "Simulér en SCARA-lignende pick-and-place-celle, og sammenlign dispatchregler på tre syntetiske bakker."
+    },
+    "finding": {
+      "en": "FIFO completed the mixed tray in 45.68 seconds versus 46.26 seconds for shortest approach; shortest approach was faster on the other two trays.",
+      "fa": "FIFO سینی ترکیبی را در ۴۵٫۶۸ ثانیه تکمیل کرد، در برابر ۴۶٫۲۶ ثانیه برای نزدیک‌ترین مسیر؛ روش نزدیک‌ترین مسیر در دو سینی دیگر سریع‌تر بود.",
+      "da": "FIFO afsluttede den blandede bakke på 45,68 sekunder mod 46,26 for korteste tilgang; korteste tilgang var hurtigere på de to andre bakker."
+    },
+    "limit": {
+      "en": "Synthetic layouts and modeled joint motion only; approach time does not capture every downstream transfer or prove performance on physical equipment.",
+      "fa": "فقط چیدمان و حرکت مفصل مصنوعی مدل شده‌اند؛ زمان نزدیک‌شدن همه جابه‌جایی‌های بعدی را پوشش نمی‌دهد و عملکرد سخت‌افزار واقعی را اثبات نمی‌کند.",
+      "da": "Kun syntetiske bakker og modelleret ledbevægelse; tilgangstid dækker ikke alle efterfølgende overførsler og beviser ikke fysisk udstyr."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/industrial-robot-cell-lab/"
+  },
+  {
+    "id": "robot-arm-motion-profile-lab",
+    "title": "Robot Arm Motion Profiles",
+    "category": "robotics",
+    "tags": [
+      "Robot kinematics",
+      "Trajectory planning",
+      "Motion profiles"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare trapezoidal-velocity and quintic-easing profiles for two-joint robot-arm moves under shared speed and acceleration limits.",
+      "fa": "پروفایل سرعت ذوزنقه‌ای و هموارسازی کوینتیک را برای حرکت بازوی دومفصلی با محدودیت‌های یکسان سرعت و شتاب مقایسه کنید.",
+      "da": "Sammenlign trapezformet hastighed og quintisk easing for en toleddet arm med samme grænser for hastighed og acceleration."
+    },
+    "finding": {
+      "en": "For the tray-to-fixture move, the trapezoidal profile took 1.431 seconds versus 1.489 seconds for quintic easing; quintic acceleration changes continuously.",
+      "fa": "در حرکت سینی به فیکسچر، پروفایل ذوزنقه‌ای ۱٫۴۳۱ ثانیه و کوینتیک ۱٫۴۸۹ ثانیه طول کشید؛ شتاب کوینتیک پیوسته تغییر می‌کند.",
+      "da": "For bevægelsen fra bakke til fikstur tog trapezprofilen 1,431 sekunder mod 1,489 for quintisk easing; quintisk acceleration ændres kontinuerligt."
+    },
+    "limit": {
+      "en": "A two-joint trajectory model with programmed moves, not a physical robot or full controller. Results depend on the selected speed and acceleration limits.",
+      "fa": "مدل مسیر دومفصلی با حرکت‌های برنامه‌ریزی‌شده است، نه ربات فیزیکی یا کنترل‌گر کامل. نتایج به محدودیت‌های سرعت و شتاب وابسته‌اند.",
+      "da": "En toleddet banemodel med programmerede bevægelser, ikke en fysisk robot eller fuld controller. Resultater afhænger af hastigheds- og accelerationsgrænser."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/robot-arm-motion-profile-lab/"
+  },
+  {
+    "id": "humanoid-arm-lift-lab",
+    "title": "Humanoid Arm Lift Lab",
+    "category": "robotics",
+    "tags": [
+      "Humanoid robotics",
+      "Joint torque",
+      "Trajectory simulation"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore how payload and reach affect shoulder and elbow torque in a simplified humanoid-style lifting simulation.",
+      "fa": "اثر بار و فاصله دست را بر گشتاور شانه و آرنج در شبیه‌سازی ساده بالابردن بار انسان‌نما بررسی کنید.",
+      "da": "Undersøg hvordan last og rækkevidde påvirker skulder- og albue-moment i en forenklet humanoid løftesimulering."
+    },
+    "finding": {
+      "en": "For a 2 kg payload, sampled peak shoulder torque rose from 13.95 N·m at close reach to 19.88 N·m at extended reach.",
+      "fa": "برای بار ۲ کیلوگرمی، بیشینه نمونه‌گیری‌شده گشتاور شانه از ۱۳٫۹۵ نیوتن‌متر در فاصله نزدیک به ۱۹٫۸۸ در فاصله کشیده افزایش یافت.",
+      "da": "For en last på 2 kg steg det målte maksimale skuldermoment fra 13,95 Nm ved kort rækkevidde til 19,88 Nm ved fuld rækkevidde."
+    },
+    "limit": {
+      "en": "Torque and limit checks describe only the simplified arm geometry, masses and sampled motion; thresholds are illustrative, not safety certification.",
+      "fa": "گشتاور و بررسی حدود فقط هندسه، جرم و حرکت نمونه‌گیری‌شده بازوی ساده را توصیف می‌کند؛ آستانه‌ها نمونه‌ای‌اند و گواهی ایمنی نیستند.",
+      "da": "Moment og grænsetjek beskriver kun den forenklede arms geometri, masser og bevægelse; grænserne er illustrative, ikke en sikkerhedsgodkendelse."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/humanoid-arm-lift-lab/"
+  },
+  {
+    "id": "robot-football-passing-lab",
+    "title": "Robot Football Passing Lab",
+    "category": "robotics",
+    "tags": [
+      "Robot football",
+      "Passing lanes",
+      "Simulation"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare nearest-teammate passing with a lane-margin rule in a synthetic 2D robot-football simulator.",
+      "fa": "پاس به نزدیک‌ترین هم‌تیمی را با قاعده حاشیه امن مسیر پاس در شبیه‌ساز مصنوعی دوبعدی فوتبال رباتی مقایسه کنید.",
+      "da": "Sammenlign aflevering til nærmeste med en afleveringsbane-margin i en syntetisk 2D-robotsimulator."
+    },
+    "finding": {
+      "en": "Across 180 paired scenarios, the margin rule completed 164 passes at ordinary pressure and 154 at high pressure, versus 137 and 126 for nearest teammate.",
+      "fa": "در ۱۸۰ سناریوی جفت‌شده، قاعده حاشیه مسیر در فشار معمولی ۱۶۴ و در فشار بالا ۱۵۴ پاس موفق داشت؛ روش نزدیک‌ترین هم‌تیمی ۱۳۷ و ۱۲۶ مورد.",
+      "da": "På tværs af 180 parrede scenarier gennemførte marginreglen 164 afleveringer ved normalt pres og 154 ved højt pres mod 137 og 126 for nærmeste holdkammerat."
+    },
+    "limit": {
+      "en": "Results depend on synthetic 2D situations and simplified ball, target and defender behavior; they do not establish performance on physical robots.",
+      "fa": "نتایج به موقعیت‌های مصنوعی دوبعدی و رفتار ساده توپ، هدف و مدافع وابسته‌اند؛ عملکرد ربات واقعی را اثبات نمی‌کنند.",
+      "da": "Resultaterne afhænger af syntetiske 2D-situationer og forenklet bold-, mål- og forsvareradfærd; fysisk robotydelse er ikke dokumenteret."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/robot-football-passing-lab/"
+  },
+  {
+    "id": "pet-motion-monitor",
+    "title": "Pet Motion Monitor",
+    "category": "ai",
+    "tags": [
+      "TensorFlow.js",
+      "Object detection",
+      "Motion tracking"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Detect dogs and cats from a browser camera or local video, track one animal and report movement-state changes.",
+      "fa": "با دوربین مرورگر یا ویدیوی محلی سگ و گربه را تشخیص دهید، یک حیوان را دنبال کنید و تغییر وضعیت حرکت را ببینید.",
+      "da": "Find hunde og katte fra browserkamera eller lokal video, følg ét dyr, og vis ændringer i bevægelsestilstand."
+    },
+    "finding": {
+      "en": "The demo combines a pretrained COCO-SSD detector with a single-animal tracker and includes bundled-photo and synthetic-motion demonstrations.",
+      "fa": "دمو آشکارساز ازپیش‌آموزش‌دیده COCO-SSD را با ردیاب تک‌حیوان ترکیب می‌کند و نمایش عکس نمونه و حرکت مصنوعی دارد.",
+      "da": "Demoen kombinerer en fortrænet COCO-SSD-detektor med en tracker for ét dyr og indeholder eksempelbillede og syntetisk bevægelse."
+    },
+    "limit": {
+      "en": "Movement labels are approximate and are not veterinary or welfare assessments. Messaging requires a separately configured local gateway; camera access is optional.",
+      "fa": "برچسب‌های حرکت تقریبی‌اند و ارزیابی دامپزشکی یا رفاه حیوان نیستند. پیام‌رسانی به درگاه محلی جداگانه نیاز دارد؛ دسترسی دوربین اختیاری است.",
+      "da": "Bevægelsesetiketter er omtrentlige, ikke veterinære vurderinger. Beskeder kræver en separat lokal gateway; kameraadgang er valgfri."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/pet-motion-monitor/"
+  },
+  {
+    "id": "danish-cargo-ship-flows",
+    "title": "Danish Cargo Ship Flows",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Cargo by flag",
+      "Freight flows"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore major-port cargo handled by cargo ships, segmented by vessel flag, direction and commodity.",
+      "fa": "بار جابه‌جاشده با کشتی‌های باری در بنادر بزرگ را بر اساس پرچم کشتی، جهت و کالا بررسی کنید.",
+      "da": "Undersøg gods håndteret med fragtskibe i større havne fordelt på skibsflag, retning og vare."
+    },
+    "finding": {
+      "en": "In 2025, cargo handled rose 2.9% to 64.508 million tonnes; foreign-flagged vessels accounted for 85.8% of the volume.",
+      "fa": "در ۲۰۲۵ بار جابه‌جاشده ۲٫۹٪ افزایش یافت و به ۶۴٫۵۰۸ میلیون تن رسید؛ کشتی‌های با پرچم خارجی ۸۵٫۸٪ حجم را داشتند.",
+      "da": "I 2025 steg godsmængden 2,9 % til 64,508 mio. ton; udenlandsk flagede skibe stod for 85,8 % af mængden."
+    },
+    "limit": {
+      "en": "Reported cargo weight by vessel flag and flow, not individual voyages or verified cargo manifests. Results cover the source's major-port series.",
+      "fa": "وزن بار گزارش‌شده بر اساس پرچم و مسیر است، نه سفرهای منفرد یا بارنامه‌های تأییدشده. نتایج به سری بنادر بزرگ منبع محدود است.",
+      "da": "Rapporteret godsvægt efter flag og retning, ikke individuelle rejser eller verificerede manifest. Dækker kildens serie for større havne."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-cargo-ship-flows/"
+  },
+  {
+    "id": "danish-maritime-partner-atlas",
+    "title": "Danish Maritime Partner Atlas",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Trade partners",
+      "Port freight"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore reported country and regional partners for freight loaded and unloaded at major Danish ports.",
+      "fa": "کشورها و مناطق گزارش‌شده برای بارگیری و تخلیه کالا در بنادر بزرگ دانمارک را بررسی کنید.",
+      "da": "Undersøg rapporterede lande og regioner for gods lastet og losset i større danske havne."
+    },
+    "finding": {
+      "en": "In 2025, Germany, Sweden and Norway together represented 53.7% of the country-breakdown total; Norway led unloaded freight and Germany led loaded freight.",
+      "fa": "در ۲۰۲۵ آلمان، سوئد و نروژ مجموعاً ۵۳٫۷٪ کل تفکیک جغرافیایی را داشتند؛ نروژ در بار تخلیه‌شده و آلمان در بار بارگیری‌شده پیشتاز بود.",
+      "da": "I 2025 stod Tyskland, Sverige og Norge tilsammen for 53,7 % af landefordelingens total; Norge førte i losset og Tyskland i lastet gods."
+    },
+    "limit": {
+      "en": "Partner categories are those reported in Statistics Denmark and may be broad groups. Port freight is not a verified shipment-level origin/destination record.",
+      "fa": "دسته‌بندی شریک همان گزارش آمار دانمارک است و ممکن است گروه‌بندی کلی باشد. بار بندر رکورد مبدأ/مقصد محموله منفرد و تأییدشده نیست.",
+      "da": "Partnerkategorier følger Statistik Danmarks rapportering og kan være brede grupper. Havnegods er ikke verificeret oprindelse/destination for enkelte forsendelser."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-maritime-partner-atlas/"
+  },
+  {
+    "id": "danish-port-exposure-lab",
+    "title": "Danish Port Exposure Lab",
+    "category": "data",
+    "tags": [
+      "Port concentration",
+      "Scenario analysis",
+      "Partner freight"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare international partner concentration across major Danish ports and model hypothetical partner-volume reductions.",
+      "fa": "تمرکز شرکای بین‌المللی در بنادر بزرگ دانمارک را مقایسه و کاهش فرضی حجم یک شریک را مدل کنید.",
+      "da": "Sammenlign international partnerkoncentration i større danske havne, og modellér hypotetiske fald i en partners godsmængde."
+    },
+    "finding": {
+      "en": "A hypothetical 25% reduction in Germany-assigned 2025 traffic equals 3.744 million tonnes in the published aggregate; Rødby had the largest named-port exposure.",
+      "fa": "کاهش فرضی ۲۵٪ در بار منتسب به آلمان در ۲۰۲۵ معادل ۳٫۷۴۴ میلیون تن در کل منتشرشده است؛ رودبی بیشترین مواجهه بندر مشخص را داشت.",
+      "da": "Et hypotetisk fald på 25 % i 2025-trafik tilskrevet Tyskland svarer til 3,744 mio. ton samlet; Rødby havde størst eksponering blandt navngivne havne."
+    },
+    "limit": {
+      "en": "Scenario arithmetic applies a selected percentage to historical partner volume; it is not a forecast or causal shock estimate. Partner labels are reported aggregates.",
+      "fa": "محاسبه سناریو درصدی را بر حجم تاریخی شریک اعمال می‌کند؛ پیش‌بینی یا برآورد شوک علّی نیست. برچسب شریک تجمیعی و گزارش‌شده است.",
+      "da": "Scenarieberegningen anvender en valgt procent på historisk partnergods; det er ikke en prognose eller kausalt chokestimat. Partneretiketter er rapporterede aggregater."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-port-exposure-lab/"
+  },
+  {
+    "id": "danish-domestic-sea-freight",
+    "title": "Danish Domestic Sea Freight",
+    "category": "data",
+    "tags": [
+      "Statistics Denmark",
+      "Origin–destination",
+      "Tonne-kilometres"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Explore domestic sea-freight flows between Danish regions by tonnes and tonne-kilometres.",
+      "fa": "جریان بار دریایی داخلی میان مناطق دانمارک را بر اساس تن و تن-کیلومتر بررسی کنید.",
+      "da": "Undersøg indenlandske søgodsruter mellem danske regioner målt i ton og tonkilometer."
+    },
+    "finding": {
+      "en": "Domestic sea freight totalled 13.263 million tonnes in 2025, down 3.4%; Østjylland to Sydjylland led transport work at 115 million tonne-kilometres.",
+      "fa": "بار دریایی داخلی در ۲۰۲۵ به ۱۳٫۲۶۳ میلیون تن رسید، ۳٫۴٪ کمتر؛ مسیر اوست‌یولاند به سید‌یولاند با ۱۱۵ میلیون تن-کیلومتر بیشترین کار حمل را داشت.",
+      "da": "Indenlandsk søfragt udgjorde 13,263 mio. ton i 2025, et fald på 3,4 %; Østjylland–Sydjylland førte med 115 mio. tonkilometer."
+    },
+    "limit": {
+      "en": "Annual origin–destination aggregates; they do not identify individual vessels, shipments or causes of year-to-year change.",
+      "fa": "تجمیع سالانه مبدأ–مقصد است؛ کشتی‌ها و محموله‌های منفرد یا علت تغییر سالانه را مشخص نمی‌کند.",
+      "da": "Årlige aggregerede oprindelse-destinationstal; identificerer ikke individuelle skibe, forsendelser eller årsager til ændringer."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-domestic-sea-freight/"
+  },
+  {
+    "id": "danish-cargo-call-atlas",
+    "title": "Danish Cargo Call Atlas",
+    "category": "data",
+    "tags": [
+      "Port calls",
+      "Gross tonnage",
+      "Statistics Denmark"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Compare cargo-vessel calls by gross-tonnage class across Danish ports and years.",
+      "fa": "تعداد مراجعات کشتی‌های باری را بر اساس رده تناژ ناخالص در بنادر دانمارک و طی سال‌ها مقایسه کنید.",
+      "da": "Sammenlign fragtskibsanløb efter bruttotonnageklasse på tværs af danske havne og år."
+    },
+    "finding": {
+      "en": "Danish ports recorded 20,125 cargo-vessel calls in 2025, down 4.4% from 2024; calls by vessels of 25,000 GT and above rose to 1,437.",
+      "fa": "بنادر دانمارک در ۲۰۲۵ تعداد ۲۰٬۱۲۵ مراجعه کشتی باری ثبت کردند، ۴٫۴٪ کمتر از ۲۰۲۴؛ مراجعات کشتی‌های ۲۵٬۰۰۰ GT به بالا به ۱٬۴۳۷ رسید.",
+      "da": "Danske havne registrerede 20.125 fragtskibsanløb i 2025, 4,4 % færre end i 2024; anløb af skibe på mindst 25.000 GT steg til 1.437."
+    },
+    "limit": {
+      "en": "Counts include repeat visits and describe calls, not cargo weight or actual load. Gross tonnage is a unitless measure of enclosed vessel volume.",
+      "fa": "تعداد شامل مراجعات تکراری است و مراجعه را نشان می‌دهد، نه وزن یا بار واقعی. تناژ ناخالص سنجه بدون واحد حجم فضای بسته کشتی است.",
+      "da": "Tallene inkluderer gentagne anløb og viser besøg, ikke godsvægt eller last. Bruttotonnage er et enhedsløst mål for skibets lukkede rumfang."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-cargo-call-atlas/"
+  },
+  {
+    "id": "danish-cargo-size-mix",
+    "title": "Danish Cargo Size Mix",
+    "category": "data",
+    "tags": [
+      "Gross tonnage",
+      "Mix decomposition",
+      "Port calls"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Separate within-class vessel-size changes from shifts in tanker and dry-cargo call mix at major Danish ports.",
+      "fa": "تغییر اندازه کشتی در هر دسته را از تغییر ترکیب مراجعات نفتکش و کشتی باری خشک در بنادر بزرگ جدا کنید.",
+      "da": "Adskil ændringer i skibsstørrelse inden for klasser fra ændringer i blandingen af tanker- og tørlastanløb."
+    },
+    "finding": {
+      "en": "Average gross tonnage rose from 5,396 to 6,159 per cargo-vessel call from 2024 to 2025; the mix shift slightly reduced the change.",
+      "fa": "میانگین تناژ ناخالص هر مراجعه کشتی باری از ۵٬۳۹۶ به ۶٬۱۵۹ در ۲۰۲۴ تا ۲۰۲۵ افزایش یافت؛ تغییر ترکیب اندکی از این افزایش کاست.",
+      "da": "Gennemsnitlig bruttotonnage steg fra 5.396 til 6.159 pr. fragtskibsanløb fra 2024 til 2025; ændret anløbsblanding dæmpede stigningen en smule."
+    },
+    "limit": {
+      "en": "Weighted by vessel visits, so repeat calls count repeatedly. Gross tonnage is not cargo capacity or actual cargo weight; totals have a reconciliation residual.",
+      "fa": "وزن‌دهی بر اساس تعداد مراجعات است و مراجعه تکراری دوباره شمرده می‌شود. تناژ ناخالص ظرفیت بار یا وزن واقعی بار نیست؛ در تطبیق کل نیز باقیمانده وجود دارد.",
+      "da": "Vægtet efter skibsanløb, så gentagne anløb tæller igen. Bruttotonnage er ikke lastkapacitet eller faktisk godsvægt; totalafstemningen har en rest."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-cargo-size-mix/"
+  },
+  {
+    "id": "danish-cargo-forecast-benchmark",
+    "title": "Danish Cargo Forecast Benchmark",
+    "category": "data",
+    "tags": [
+      "Quarterly forecasting",
+      "Backtesting",
+      "Port freight"
+    ],
+    "featured": false,
+    "summary": {
+      "en": "Benchmark four one-quarter-ahead models across five freight series at major Danish ports.",
+      "fa": "چهار مدل پیش‌بینی یک‌فصل جلوتر را در پنج سری بار بنادر بزرگ دانمارک مقایسه کنید.",
+      "da": "Sammenlign fire et-kvartal-frem modeller på fem godsserier for større danske havne."
+    },
+    "finding": {
+      "en": "For all goods, the previous-quarter baseline had the lowest test MAE across 27 quarters at 724,400 tonnes. For container goods, it also beat the validation-selected model on test data.",
+      "fa": "برای همه کالاها، مبنای فصل قبل کمترین MAE آزمون را در ۲۷ فصل با ۷۲۴٬۴۰۰ تن داشت. برای کالای کانتینری نیز در آزمون از مدل منتخب اعتبارسنجی بهتر بود.",
+      "da": "For alle varer havde sidste-kvartals-baselinen laveste test-MAE over 27 kvartaler på 724.400 ton. For containergods slog den også den valideringsvalgte model på testdata."
+    },
+    "limit": {
+      "en": "Historical quarterly benchmark on five selected Statistics Denmark series; related categories overlap. Forecasts are not live projections or operational advice.",
+      "fa": "بنچمارک تاریخی فصلی روی پنج سری منتخب آمار دانمارک است؛ برخی دسته‌ها همپوشانی دارند. پیش‌بینی‌ها زنده یا توصیه عملیاتی نیستند.",
+      "da": "Historisk kvartalsbenchmark på fem udvalgte serier fra Statistik Danmark; kategorier overlapper. Prognoserne er ikke livefremskrivninger eller driftsråd."
+    },
+    "mode": "browser",
+    "preview": "https://ehsan-ch.github.io/danish-cargo-forecast-benchmark/"
+  }
 ];
 const CONTACT={"linkedin": "https://www.linkedin.com/in/ehsan-cheraghi-a513ba263/", "email": null};

@@ -1,0 +1,21 @@
+# Robot Arm Motion Profile Lab
+
+A two-joint industrial robot simulator for comparing trapezoidal velocity and quintic easing under identical joint speed and acceleration limits. Inspect three programmed moves, choose limit scaling, scrub the playback, compare both joints and export trajectory samples.
+
+[Open the live simulator](https://ehsan-ch.github.io/robot-arm-motion-profile-lab/)
+
+For the tray-to-fixture move at full limits, trapezoidal velocity takes **1.431 s** and quintic easing takes **1.489 s**. The quintic profile has continuous acceleration and starts and stops at zero acceleration. The modeled trapezoid has four acceleration jumps, including the start and stop transitions.
+
+## Run and verify
+
+Start `python -m http.server 8802 --bind 127.0.0.1` in this folder and open `http://127.0.0.1:8802/`. Run `node --test test-motion.mjs` with Node.js 22 or later. No external packages are required.
+
+## Model
+
+Each move interpolates a line in the two joint angles. Joint velocity and acceleration under normalized time are scaled by displacement divided by duration and duration squared respectively. The trapezoidal velocity profile has fixed quarter-duration ramps, with normalized peak speed 4/3 and acceleration magnitude 16/3. Quintic easing uses `10u³−15u⁴+6u⁵`, with normalized peak speed 15/8 and peak acceleration magnitude 10√3/3. Analytic peaks determine the shortest duration within each chosen profile shape that meets the configured limits. This does not claim a globally time-optimal move.
+
+The canvas shows the tool path in the plane, which is generally curved even though the joint-space path is a line. The plot shows signed velocity or acceleration against elapsed time and the selected joint’s limits. Exports contain 101 equally spaced samples per profile. At the endpoints the exported state is at rest with acceleration recorded as zero. For the trapezoid, acceleration immediately inside the motion differs from that endpoint value.
+
+The arm has link lengths 0.48 m and 0.39 m, and all presets and limits are illustrative. The simulator does not model collisions, dynamics, controller latency or actual industrial hardware. The project is MIT licensed.
+
+[Modern Robotics, point-to-point trajectory time scaling](https://modernrobotics.northwestern.edu/nu-gm-book-resource/9-1-and-9-2-point-to-point-trajectories-part-2-of-2/).

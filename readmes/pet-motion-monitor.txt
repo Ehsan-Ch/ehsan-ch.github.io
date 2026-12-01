@@ -1,0 +1,31 @@
+# Pet Motion Monitor
+
+A browser camera or local video can identify dogs and cats using TensorFlow.js COCO-SSD, then track one detected animal and report **moving**, **appears still**, or **no longer detected**. A local gateway can send camera status changes via email, Telegram, Twilio SMS or Twilio WhatsApp.
+
+[Open the live demo](https://ehsan-ch.github.io/pet-motion-monitor/). **Detect sample dog** runs the pretrained model on a bundled photo. **Synthetic movement demo** exercises the tracker without a camera. Uploaded media and the synthetic demo always preview events in the browser. Uploaded photos show detection only.
+
+## Run locally
+
+Use Python 3.12 and Node.js 22 or later. Start `python server.py`, then open `http://127.0.0.1:8812/`. The default channel is `log`. Enable the local-gateway checkbox and start the camera to see dry-run statuses in the terminal. Use a fixed camera, and leave the browser page open while monitoring. The public site provides detection and previews, while local launching enables the gateway.
+
+Run `node --test test-motion.mjs` and `python -m unittest -v`. The server uses the Python standard library. Detection loads pinned [TensorFlow.js and COCO-SSD](https://github.com/tensorflow/tfjs-models/tree/master/coco-ssd) scripts and model weights from their public hosts, so it needs internet access on startup. Media frames stay in the browser and are never included in notifications.
+
+## Configure notifications
+
+Set environment variables for the terminal session before starting the server. In PowerShell set a variable with `$env:PET_CHANNEL = 'telegram'` (substitute a channel below). Keep tokens and passwords local. The server uses the configured recipient and binds to loopback.
+
+| Channel | Environment variables and setup |
+| --- | --- |
+| `log` | Default. Terminal output only. |
+| `email` | `SMTP_HOST`, `SMTP_USER`, `SMTP_PASSWORD`, `PET_EMAIL_TO`. Optional `PET_EMAIL_FROM`, `SMTP_MODE` (`ssl` by default or `starttls`), and `SMTP_PORT` (465 for SSL, 587 for STARTTLS by default). Use credentials accepted by your provider. |
+| `telegram` | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`. Start a chat with your bot first. [Telegram Bot API](https://core.telegram.org/bots/api#sendmessage) |
+| `sms` | `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM`, `TWILIO_TO`. Use an authorized Twilio sender and the owner's E.164 number. [Twilio Message API](https://www.twilio.com/docs/messaging/api/message-resource) |
+| `whatsapp` | Same Twilio variables plus `TWILIO_CONTENT_SID` for an approved template. Enter bare E.164 numbers without the `whatsapp:` prefix. Prepare a template that takes species and status as variables `{{1}}` and `{{2}}`, for example “Pet update: your {{1}} {{2}}.” [Twilio WhatsApp templates](https://www.twilio.com/docs/content/send-templates-created-with-the-content-template-builder) |
+
+After configuration, allow camera access and enable **Send live camera status changes through the local gateway**. Provider acceptance is not proof of receipt. The local server suppresses duplicate successful event IDs for one hour and limits outbound attempts to one per 30 seconds, without a retry queue. Delivery errors and suppression are displayed in the preview log. Real accounts, fees and recipient setup depend on the chosen provider. Provider adapters are tested with mocked requests.
+
+## How motion works
+
+The model keeps cats and dogs above 60% detection confidence. The tracker associates the closest active context by species and a center-distance gate, preferring the most confident eligible box. Between consecutive detections it measures displacement in normalized frame coordinates. Two successive displacements of at least 0.035 flag movement. Two at or below 0.015 flag apparent stillness. Three unmatched scans flag out of view. Scans are scheduled 450 ms after the prior inference finishes. This is a frame-displacement heuristic. Fixed framing helps, and it does not identify individual animals or provide a welfare or emergency assessment.
+
+The bundled, unmodified sample photo is [YellowLabradorLooking new.jpg](https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg) by Elf, with edits by Djmirko and FT2, licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The MIT license applies to project code.

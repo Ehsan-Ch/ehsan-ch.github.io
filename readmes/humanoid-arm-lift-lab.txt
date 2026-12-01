@@ -1,0 +1,21 @@
+# Humanoid Arm Lift Lab
+
+A browser simulator for lifting objects with a humanoid-style shoulder and elbow. Choose a 0.5 kg part, a 2 kg tool case or a 4 kg case. Compare a 0.30 m and 0.50 m reach, inspect joint torque, scrub the lift, and export both trajectories.
+
+[Open the live simulator](https://ehsan-ch.github.io/humanoid-arm-lift-lab/)
+
+For the 2 kg case, the sampled peak shoulder torque rises from **13.95 N·m** at close reach to **19.88 N·m** at extended reach. With the 4 kg case, 144 of 401 samples exceed at least one illustrative limit at close reach and all 401 exceed a limit at extended reach. Results describe only the modeled arm and trajectory.
+
+## Run locally
+
+From this folder run `python -m http.server 8802 --bind 127.0.0.1`, then open `http://127.0.0.1:8802/`. Run `node --test test-lift.mjs` with Node 22 or later. No package installation is required.
+
+## Model
+
+The shoulder is fixed and the arm moves in a vertical plane. The upper and lower links have lengths 0.34 m and 0.30 m and masses 1.8 kg and 1.3 kg. Their centers of mass are mid-link. The 0.35 kg gripper and payload are point masses at the hand. The payload starts gripped and rises 0.51 m in four seconds on a quintic position law. Inverse kinematics uses the positive elbow-angle branch.
+
+The reported torque is the joint moment required to balance gravity with upward-positive coordinates. For each mass, multiply its weight by its horizontal offset from the joint and sum the contributions. The shoulder includes both links and the payload plus gripper. The elbow includes the forearm link and tip masses. Gravity is 9.81 m/s². Peak values and exceedance counts are sampled at 401 positions, including endpoints. Exceedances use absolute torque and the illustrative 22 N·m and 11 N·m thresholds.
+
+The animation is a prescribed lift and assumes the grasp holds. The model excludes inertia, impact, grip friction, obstacles, real joint travel and whole-body stability. The demonstration thresholds are independent of hardware specifications.
+
+[Modern Robotics dynamics reference](https://modernrobotics.northwestern.edu/nu-gm-book-resource/chapter-8-1-lagrangian-formulation-of-dynamics-part-1-of-2/).
