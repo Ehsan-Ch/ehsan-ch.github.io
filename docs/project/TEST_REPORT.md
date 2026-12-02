@@ -1,3 +1,7 @@
 # Verification record
 
 2026-12-02 (Copenhagen). The cloned production tree was clean. GitHub returned a single target branch (main). The two candidate CV PDFs have identical SHA-256 checksums. The first public inventory contained 67 owned repositories. No new UI or release checks had run at initialization.
+
+## Inventory recovery
+
+`node --check content.js` succeeds after restoring two missing delimiters in the existing 66-record list. The structured archive matches 67 unique numeric IDs against the three public API pages. All 603 existing/owner-site editorial fields (67 projects × summary, finding and limitation × 3 languages) are populated. Six curated flags survived extraction. The existing public CV is withheld from the new build pending the owner's distribution choice.

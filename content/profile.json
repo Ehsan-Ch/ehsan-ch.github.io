@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "ehsan-cheraghi",
+  "name": "Ehsan Cheraghi",
+  "givenName": "Ehsan",
+  "familyName": "Cheraghi",
+  "location": "Copenhagen, Denmark",
+  "title": "Machine Learning Engineer | Python Developer",
+  "intro": "I build machine learning models and software for energy forecasting, computer vision and robotics.",
+  "summary": "Machine learning engineer and Python developer with freelance experience in maritime forecasting, engineering data analysis, automation and robotics.",
+  "links": {
+    "github": "https://github.com/Ehsan-Ch",
+    "linkedin": "https://www.linkedin.com/in/ehsan-cheraghi-a513ba263/"
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "pandas",
+    "NumPy",
+    "C/C++",
+    "scikit-learn",
+    "TensorFlow/Keras",
+    "LightGBM",
+    "CatBoost",
+    "LSTM",
+    "Git/GitHub",
+    "Microsoft Azure",
+    "Linux/Ubuntu",
+    "Arduino",
+    "ADB",
+    "scrcpy",
+    "OpenCV",
+    "MediaPipe",
+    "Three.js"
+  ],
+  "expertise": [
+    {
+      "id": "learning",
+      "title": "Machine learning",
+      "icon": "network"
+    },
+    {
+      "id": "energy",
+      "title": "Energy forecasting",
+      "icon": "wave"
+    },
+    {
+      "id": "vision",
+      "title": "Computer vision",
+      "icon": "focus"
+    },
+    {
+      "id": "robotics",
+      "title": "Robotics & automation",
+      "icon": "arm"
+    }
+  ],
+  "experience": [
+    {
+      "id": "el-robot",
+      "role": "Robotics Programmer and Arduino Developer",
+      "organisation": "EL-Robot Robotics Team",
+      "fromDate": "2025",
+      "toDate": "2026-03",
+      "summary": "Programmed Arduino navigation and movement from sensor inputs, integrated hardware and tested hardware–software interactions with the team."
+    },
+    {
+      "id": "abokhak",
+      "role": "Informatics and Project Control Engineer",
+      "organisation": "Abokhak (Ab and Khak)",
+      "fromDate": "2023",
+      "toDate": "2025",
+      "summary": "Analysed progress, materials and budget data for a Kermanshah urban railway construction project and prepared forecasts and progress reports."
+    },
+    {
+      "id": "aframax",
+      "role": "Machine Learning and Deep Learning Engineer",
+      "organisation": "Aframax",
+      "fromDate": "2022",
+      "toDate": "2023",
+      "summary": "Built and evaluated Python models for monthly maritime forecasting, including LSTM preprocessing and iterative retraining."
+    },
+    {
+      "id": "freelance-python",
+      "role": "Python and Automation Developer",
+      "organisation": "Independent freelance projects",
+      "fromDate": "2020",
+      "toDate": "2022",
+      "summary": "Developed Python applications, data-processing scripts and Android multi-device automation over WiFi."
+    }
+  ],
+  "education": [
+    {
+      "id": "azad-kermanshah",
+      "qualification": "Bachelor’s degree in Software Engineering",
+      "institution": "Azad University, Kermanshah, Iran",
+      "completed": "2019-09"
+    }
+  ],
+  "training": [
+    {
+      "id": "tvto-python",
+      "title": "Python Programming",
+      "organisation": "Technical and Vocational Training Organization (TVTO)",
+      "hours": 110
+    }
+  ],
+  "publications": [],
+  "achievements": [],
+  "sources": [
+    "https://api.github.com/users/Ehsan-Ch",
+    "https://github.com/Ehsan-Ch/ehsan-ch.github.io/blob/1cfbc9e5b390368f7377576bac8d2c202c8063f8/README.md",
+    "https://github.com/Ehsan-Ch/ehsan-ch.github.io/blob/1cfbc9e5b390368f7377576bac8d2c202c8063f8/downloads/Ehsan_Cheraghi_CV.pdf"
+  ]
+}

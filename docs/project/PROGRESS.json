@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-01T23:39:52.293162+00:00",
-  "phase": "P0",
-  "nextTaskId": "AUDIT",
+  "lastCheckpointUTC": "2026-12-02T10:00:08.208154+00:00",
+  "phase": "P1-P2",
+  "nextTaskId": "SYNC",
   "tasks": [
     {
       "id": "BASE",
@@ -32,7 +32,7 @@
       ],
       "acceptance": "Canonical profile, education and contact from verified sources. Identify every public repo by immutable ID and preserve existing content links.",
       "verification": "content validation; catalog count; sources",
-      "status": "TODO"
+      "status": "DONE"
     },
     {
       "id": "SYNC",
@@ -42,7 +42,7 @@
       ],
       "acceptance": "Paginate and validate the public snapshot, distinguish removed/renamed/empty/forked repos, preserve editorial fields, retain last known good on failure.",
       "verification": "sync tests and snapshot",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "CONTENT",
@@ -52,7 +52,7 @@
       ],
       "acceptance": "Validate typed data, assets, manual projects and migration, enforce stable IDs and content-only changes.",
       "verification": "validation and maintenance tests",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "CV",
@@ -73,7 +73,7 @@
       ],
       "acceptance": "Reference-matched English homepage, sections, personal information, appearance control and working contact.",
       "verification": "build and visual comparison",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "SCENES",
@@ -83,7 +83,7 @@
       ],
       "acceptance": "Reference camera, lights, licensed geometry, pointer/keyboard access, reduced motion, off-screen pause, WebGL fallback.",
       "verification": "scene tests and captures",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "ARCHIVE",
@@ -104,7 +104,7 @@
       ],
       "acceptance": "All 100 entries with scripts, display names, alias handling, direction, persistence and keyboard locale picker.",
       "verification": "locale tests",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "I18N",
@@ -237,5 +237,11 @@
     "docs/project/PROJECT_SPEC.md",
     "docs/project/REFERENCE_AUDIT.md"
   ],
-  "blockers": []
+  "blockers": [],
+  "counts": {
+    "TODO": 12,
+    "IN_PROGRESS": 6,
+    "BLOCKED": 0,
+    "DONE": 2
+  }
 }
