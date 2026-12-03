@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-02T10:00:08.208154+00:00",
-  "phase": "P1-P2",
-  "nextTaskId": "SYNC",
+  "lastCheckpointUTC": "2026-12-03T03:55:13.394811+00:00",
+  "phase": "P1–P3 recovery and CV integration",
+  "nextTaskId": "CV",
   "tasks": [
     {
       "id": "BASE",
@@ -42,7 +42,7 @@
       ],
       "acceptance": "Paginate and validate the public snapshot, distinguish removed/renamed/empty/forked repos, preserve editorial fields, retain last known good on failure.",
       "verification": "sync tests and snapshot",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "CONTENT",
@@ -62,7 +62,7 @@
       ],
       "acceptance": "Manifest and stable path for an approved PDF, validation, fallback labels, scoped and reversible updates.",
       "verification": "CV tests and owner decision",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "HOME",
@@ -94,7 +94,7 @@
       ],
       "acceptance": "Curated cards, searchable/sortable/filterable archive, all public repos, stable detail URLs and verified evidence.",
       "verification": "catalog and browser checks",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "REGISTRY",
@@ -115,7 +115,7 @@
       ],
       "acceptance": "Per-field hashes, incremental queue, actual fallback labels, invariant identifiers, namespaces and source provenance.",
       "verification": "i18n validation; LOCALE_STATUS.json",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "LOCALES",
@@ -226,22 +226,40 @@
     }
   ],
   "pendingDependencies": [
-    "reference captures",
-    "owner CV visibility decision"
+    "integrate owner-selected international CV",
+    "review rights-cleared reference assets",
+    "complete remaining translations and review tests"
   ],
   "testOutcomes": {
     "cleanStart": true,
-    "cvMatchesProduction": true
+    "cvMatchesProduction": true,
+    "validated67PublicRepositories": true,
+    "syncTestsPassed": 6,
+    "liveSyncDelta": {
+      "added": 0,
+      "removed": 0,
+      "updated": 0,
+      "renamed": 0
+    },
+    "preInternationalCVCompleteLocales": [
+      "en",
+      "fa",
+      "da",
+      "es"
+    ]
   },
   "artifacts": [
     "docs/project/PROJECT_SPEC.md",
-    "docs/project/REFERENCE_AUDIT.md"
+    "docs/project/REFERENCE_AUDIT.md",
+    "tests/sync.test.mjs",
+    "docs/maintenance/CONTENT_STATUS.json",
+    "docs/project/LOCALE_STATUS.json"
   ],
   "blockers": [],
   "counts": {
-    "TODO": 12,
-    "IN_PROGRESS": 6,
+    "TODO": 9,
+    "IN_PROGRESS": 8,
     "BLOCKED": 0,
-    "DONE": 2
+    "DONE": 3
   }
 }

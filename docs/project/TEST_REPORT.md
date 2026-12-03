@@ -5,3 +5,5 @@
 ## Inventory recovery
 
 `node --check content.js` succeeds after restoring two missing delimiters in the existing 66-record list. The structured archive matches 67 unique numeric IDs against the three public API pages. All 603 existing/owner-site editorial fields (67 projects × summary, finding and limitation × 3 languages) are populated. Six curated flags survived extraction. The existing public CV is withheld from the new build pending the owner's distribution choice.
+
+December 3, 2026. node --test tests/sync.test.mjs passed 6/6. npm run content:validate checked 67 owned public repositories and 100 required language identities. npm run projects:sync (candidate only) matched all 67 IDs and fields. npm run i18n:validate confirmed 340/340 current fields against the previous source revision for English, Persian, Danish and Spanish. The selected international CV will change the profile field set.

@@ -1,705 +1,3347 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "sources": {
+    "ui.about": "4efca0d10c5feb8e9b35eb1d994f2905bb71714e6a271f511d713b539ea5faa1",
+    "ui.work": "104ab9213e28e4ff5ba0b4086457503e8a4656815cfec7bcf2799d76a3db081d",
+    "ui.education": "512ab3c6b9869577bd4474c56b88f9e3f1c40c54d18e8e5a2329821254d362d2",
+    "ui.contact": "2b5c3d26721ae9c350cf3009318b626f0fc8a90b4a2ac0ca8099c05aa849282e",
+    "ui.hello": "2ccecb22a2a15b467964166388ba8aa1b8161ad886e5b97c7a14619b70ca1c83",
+    "ui.hire": "115e410f01dc4013592a3d977a603094c0ed4e5e8ec8b31d18332b340edd3a1e",
+    "ui.resume": "0f5fed1791e0ff940512ad291bde94d79f4c52cf05a4f3e705588f3207373731",
+    "ui.viewWork": "f9daf4476583b420e6c9c74e784b3e216fcca5ab5ed891899c1d5be987fa1c88",
+    "ui.introKicker": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+    "ui.overview": "47bd82a7a1cdb242cc32b465285683149a82683fa7569140ff24f3f78102bcf0",
+    "ui.experienceKicker": "e3b97d76670d91fd6bc65a733e8cdc0a35e5924be02e8c16b127b6391dad3cc1",
+    "ui.experience": "274211ff420657c1848a7f9137d3d2e022acb4390522b7c56483a66113b0dadd",
+    "ui.tools": "e75bdede906ce47fd287b74102cac147f0af4c1cef248905c001c8d9d0a088ba",
+    "ui.workKicker": "c6e9da06e79419a3c10a62cb26825ede44276b582f6892e446cf6c1a7dcdbf7c",
+    "ui.projects": "1c80d8987e84eeebc8fe79a8ccab9228d3abd9c87cc73471c8c06d7db22572ba",
+    "ui.archive": "4b87271b6b8170d4578c23a03f0b338c34fad2341178a4702795519056a2ab18",
+    "ui.qualification": "b7eba7e3fd1dd86983610edc27bf55052a17e6ef353d79d1376d128623d62d02",
+    "ui.educationKicker": "ea2b8a878841df5955c78edc6cae47446483b86e3f5ccb04e1a8d940cf7e59fd",
+    "ui.contactKicker": "115e410f01dc4013592a3d977a603094c0ed4e5e8ec8b31d18332b340edd3a1e",
+    "ui.contactHeading": "b30d6d5e28d714c866d41d42defd501ce21ed4236365b3a811cf0446846fb3bd",
+    "ui.contactText": "f1c1029ef07249a61763b9e9eeb747e99810bafb2a44bb036cbaf0933b3fb5a7",
+    "ui.message": "002e4e19262d7ab9b04f1f272db4131dc9036ea5449bc853bcc0bb249e0eebe6",
+    "ui.source": "bf046c7395cb38ee8549eb538ef0681c1a0aa736b2bf36b548420a968fdb7787",
+    "ui.readme": "c205924de0fe636ccdde4ed616fef66f75b78e98b03620637965c033fd161141",
+    "ui.demo": "31405af3575436b5cbd2c04a034654b001cf3c2cb8c02e51a9ea703690f8d45c",
+    "ui.finding": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+    "ui.limit": "69b1b67de5ef98bea519f7c33bf6a1acc7b8d3693331dfd93488dffd794b6844",
+    "ui.category": "292c06f0045a45d044be282b132b7055ae224e18e02b523a451d8ea96fadfd24",
+    "ui.language": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+    "ui.technology": "3169ce6442acdc8192ea935cfc09f6110dc31899379717f3b43c3b9045a27dd2",
+    "ui.search": "9e079c7df9f105b9a364bed88b0f1f1dac4bef7d87b5b677b07a3714d9ac0ae4",
+    "ui.sort": "c9129025bd3ff6522a7eeebc1abf1481f36e4ac9d74524a473ac1c3be1c6fc2f",
+    "ui.recent": "474b2a869ac1477d2c174d764815230c13edb7a9d194d5aa8ea349c6d0c9dee2",
+    "ui.title": "7e8cd2056da73a7fefb6cd91f4e5d199d08d9058c517b9a2476b1b520324d674",
+    "ui.stars": "4e44daeed574e7c8cce21af9899e68824550e9af1742020785841aa9d0e0f907",
+    "ui.forks": "3a6e416aaf68298d21503be3d28e4603668bd89a4cac124b3326e82fef2d710e",
+    "ui.all": "a52ace420f2175d08b1577a1bea5445e36801229c074ef9ed6c55a73401fd9c2",
+    "ui.next": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858",
+    "ui.previous": "a57b08a480b822a0a572b993391c292ede593bf8000b406675b180bbb16260fa",
+    "ui.clear": "7179ea0035fca783ec62b7185659b68c75f2a7c12b909306a57183dc9b3fa44b",
+    "ui.noResults": "51c342463863b9a44a907d6ace5d8393772450294cf106c3932a153086b67fde",
+    "ui.count": "cfe5b62d65d50da2e65231d29c8b2065664e2f23535f47ca1a6413ff2605a4a7",
+    "ui.fork": "8e5b1a73152cf01c1ce614f31711fc4159e8ecc177cd4c02975ed0145b3d3d45",
+    "ui.archived": "bdb86505f8062d15f152cef71dd4ca89609d5bf8e98771dcd2c9f70d247403da",
+    "ui.empty": "87dbfcd5772d78ecc7419c737cc9d75f2436294d0548a003c06b9de198ac4325",
+    "ui.updated": "3a5ecca188c0579c00ee24cf3cab21bd02c15a06f7a70cc8e0a8ff2381dcbbfd",
+    "ui.manual": "b1af865138c329c88c56c188f694ea90933e84f25a3b19d429690c15f87f2240",
+    "ui.cat.data": "4be7b4716081fbf122622ee77986b74760bd29eb32e1445a876959235a30ed3f",
+    "ui.cat.ai": "35ceef9555daa483561bc06c14356c52c6756e5de26a30fa8a09d6d622c734fc",
+    "ui.cat.energy": "f2fcd3f7dccadd194c4c5a54a5102c9559487743ac236a6236301e4418d0dd7c",
+    "ui.cat.robotics": "721a10fd9a84f8f450a0c643a359d656371d9b200669883e17a7ee3fbf21dec4",
+    "ui.cat.tools": "0991374d997ca637d9bdb3ba76882da1ef1fffe12307f2482c46e4f3581730de",
+    "ui.cat.other": "f97e9da0e3b879f0a9df979ae260a5f7e1371edb127c1862d4f861981166cdc1",
+    "ui.languages": "bba5b40bdd28c66e413c02fac811aab366d20aa19fe15348a8c907d46957ce77",
+    "ui.findLanguage": "9919cd662dcdc156714e5b16ab52de1fa6d13b3747a014c3d4f62e902aa5a1a1",
+    "ui.close": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed",
+    "ui.menu": "3db65f8c2a7d1861b4bca37da3adec5aa7905931eb6faddbc595a35f75e6ca40",
+    "ui.theme": "2521a1a3a4a542d88b9e83777c310b68ba9cbdc48983063dd58151f5481284f8",
+    "ui.skip": "ac576a66d4563e600314a2ce6e731725e9826fd88baf2399e05f60bfb177dbc0",
+    "ui.home": "3a78695388b38b5cceefaf6796b0137877514593543b91af2752d5a17e3d736c",
+    "ui.credits": "3fc057d956837c30a577a7fa0a78f07fa910452653aa0f9a3d722d7da8653695",
+    "ui.legacy": "c63c99f762dc6ff2942f6040f607e71f67460374d051e475d4079e11da15121b",
+    "ui.computerAlt": "3b420fbf09a7b7fe6d22ebe805eb760d7695061a4b8b0394a8ffaf41518b1bed",
+    "ui.earthAlt": "4923322a5d19d6f5d7e29719a7b5d4972d7b9d06251cb079a3b767ae2125e829",
+    "ui.rotate": "7a9a84c21771ab37acea6641298cca592991520aeff73712ff29a9085c3d4eca",
+    "ui.motion": "6af7b4b8b20e909301b0865e8740086edce020ed428b09a65dba13aff8e5353b",
+    "ui.fallback": "fb6c8af2b82d9ce773703fa34b805335e9e954a51507eca655a348004e06b402",
+    "ui.previewLanguage": "c1fac1ad65bc30a1df3faaf48c19ed117fda6c6fb88f5f8303c6faaa227e40da",
+    "ui.available": "d3953939463f8ff52712b270108a9646bb0624f7b5f63b78940ce356f2b23f06",
+    "ui.inProgress": "b563ea3b21506356b2669515fc65339da71ccd9cdc11c486836232603e6f9360",
+    "ui.showMore": "f5c9bd131486e793ee105bd81f001fc25cdc2dac9c1d9f636ac7d43a10efc7e6",
+    "ui.present": "43f9b89c0b9d22d8110ead813ea3949f20592a8bfc3c777d2d49e64da3b0cc9b",
+    "ui.hours": "404314b1f4bd8fa2ff42a84cd851ddc011c76fb64e12dfe3748101b03ed8ce7c",
+    "ui.previewCV": "72bfe29eb4b53b7dd852c77fccdae54b6d17fb4053940afdb6572dfaefe8f78b",
+    "ui.downloadCV": "1a2d45a28b06a8a4f70d9c12b593774176588211096769ce580ca723304f9a21",
+    "ui.cvLanguage": "b83cd6f7c8bb68d11572b485dd0d65af39188ce01adbe7f6bcdae443ddf673b4",
+    "ui.notFound": "a469ab4ca4e55bf547566e9ebfa1b809c933207e9d558156bc0c4252b17533fe",
+    "ui.seoHome": "49474d5c23d62d689f1f62415c560cbe431305509f76723ec3c2b063be848d5d",
+    "ui.seoArchive": "e6eb69cf954ec2548792cd8a48e39c23a6bda956544acc5a65458856d92a8f13",
+    "ui.approach": "ab188f09ae031bb6268ee7cdff382e52625f14a7869a1dab1d5821da506cb263",
+    "ui.approachText": "b58ff1c93404aec23740bf039f71c74c3aa2dbb5e5424c755604f868fad51911",
+    "ui.cvResearch": "acb632bd910f338906170f88e6efb62a677b0a2e18944d153456ea63e637edb1",
+    "ui.cvMethods": "e3e35c66eb7e0418a77f92fb1ee6eabff4990a7321a5b8691d6e81e4d3faa821",
+    "ui.cvLanguages": "213758640906646b412a3fac140fe2a4caacb368f34bb5abda6a34a01bfd4d8d",
+    "ui.cvFreelance": "d25f833e432357304db7d2e094f3b386171112ad5ee0b84f9bbbf7b8f9d33071",
+    "ui.cvResearchContext": "77d45ed8fbe63df85f2e4f66a4a8f183aa9934f2affe69caf235bba1c723088f",
+    "profile.title": "e686ac66bee184024ed3684c96412d2f441cf026a7fc544abeabd8a11e4b37ac",
+    "profile.location": "2946afb8bfdb5e0d4df86bf47846dceb23ebdca5610e3cdb083b522fae418a0f",
+    "profile.intro": "7174e0f5277a0f34b5d6cc761d3564b0b0c1269cc992ad4ac2871271154ba387",
+    "profile.summary": "7f1f6fe7a12dcf102b5cec76f67222b0fb2a15784fdf5aff40de30f305b16280",
+    "profile.expertise.learning.title": "701abbf0a06f402334289fa46f9882f97597e422fe4ce5107048eba4ed47a8d3",
+    "profile.expertise.energy.title": "779d9addc23b9cafd8d11a73a49c1a1d30aecc2c2e500eead9e5b2d8d5d270d9",
+    "profile.expertise.vision.title": "17ce652324fa57bfed27b5d582e3efb037e597484818a2a61ee8c1d2fec55f63",
+    "profile.expertise.robotics.title": "519197a22f38b67515cfb4ec7279d121caed5cc9030a6c5d71700e5398acb6ed",
+    "profile.experience.el-robot.role": "cd82b5c4f109d45d56d2f0e5fadbc7b9588bbb40175ee5b8b7c99d69b075767e",
+    "profile.experience.el-robot.summary": "b07404e157d6ef821225f88e4cedd34da281714071f95a9cdb3ce4e24d16ac06",
+    "profile.experience.abokhak.role": "8f5e49575639591da3e61b148c03fd541b24dbb6076f13a85da23c65bcd7d77c",
+    "profile.experience.abokhak.summary": "45eae4d87781de2e470443cb2187ff4d03951fb80484cda7fee411d82dc088a1",
+    "profile.experience.abokhak.context": "7146b89338cfc20dfe19d0fc28d023929043a9ce77ccc369e0a2621ad35f8ba2",
+    "profile.experience.aframax.role": "a4dab740fbe2f01a1cc03fb0f5ab2474b8954f3df6c31a2ef9dd4d04e187157e",
+    "profile.experience.aframax.summary": "b5493186fa93ef1ec2b8bc047de7cb75e6729fbef56b40503621ae4ed200122e",
+    "profile.experience.aframax.context": "a41e95e9049a0227450227a56ed22bb818d6226a59b6e44d403cdd6344af72c3",
+    "profile.experience.freelance-python.role": "dc3629c9016c7f225b920a0e4dd1b47dc6e381290d87823667f542d56a159e9f",
+    "profile.experience.freelance-python.summary": "35e933234a2f598ad07293b80a16e1ff7032e53cfb751da668df9442fd55a93e",
+    "profile.experience.freelance-python.context": "44fdf068d7b912da92f0aaf67869eb40beb13a06c6039aa38934b54190611395",
+    "profile.education.azad-kermanshah.qualification": "8f4143a159f108dfc2c24d36c43e52c9a2944244cd29949d96568e19d1d6dc10",
+    "profile.education.azad-kermanshah.institution": "0d83564efe2421457f329d0aa1e6196e02744f35f8a3a1fda02cb5a6ee877521",
+    "profile.training.tvto-python.title": "d15647d90cc9f8e341146110bf5058773171688b237d2f9b5704399a0b17c8bd",
+    "profile.training.tvto-python.organisation": "3b87d3f1f56d52eac2eee12cd0cfe0bdb8b8eab4c279ede8fa4b8d8698bd9a5a",
+    "profile.methods.modelling.text": "2b5ab9df02600d4518c53c2a47ca9a2a32f9e55cd0e8971572055a88bef40e65",
+    "profile.methods.preparation.text": "b4d8e286fb6485460b007b9e003b34fa089292ee130a033e7f1e8a77d706130c",
+    "profile.methods.evaluation.text": "0855bbbb4561bd407fd94d0a189db4f906959d27e0bd7db9822de666ab0ae4f5",
+    "profile.methods.retrieval.text": "fc93255b85e83bd796443640455eb1ebaf098ff85d82d371cb41b4c14065c5d5",
+    "profile.languages.fa.text": "8d4312f0401f2d9198d3bd166f5151394fe5b83cbf4c04fed49eaa771d98af9b",
+    "profile.languages.tr.text": "02cfb93ec658d921016002b5cde49f0f1f58ae5b7f205c6bdd8c908f4c638173",
+    "profile.languages.ku.text": "bc74785b54b9acef0ec4d9381e45108967d7294ea9108928cf253d688c162d3c",
+    "profile.languages.en.text": "01c5985e348afe1ab27c9e3f531654c4554906787c9e3f4b2aa4650843c51adb",
+    "profile.languages.da.text": "044af7cfd2b9e8dd1b57ebd6a4b89070137f8a8c4608a14a2bedca3b202a0480",
+    "profile.selectedResearch.power-forecast.title": "8cb6b98c807646aa4bf07b6d38f466acc0b9bbc4d2e0a49a76a5d995a5a09aed",
+    "profile.selectedResearch.power-forecast.text": "e0dd5621d50d7db97c7de869f803eb36c529a959d0eb7d79d1bc1cf16e2c8e7a",
+    "profile.selectedResearch.pedestrian-motion.title": "75de1d6a6d33d17b04368cc00369ceab4a1c9b38ddef98a3211e36c9877961b4",
+    "profile.selectedResearch.pedestrian-motion.text": "648a9e0f0be03b9df2ca3dd302bd147958ea2a222124e93ec95b76530ecbbe3c",
+    "profile.selectedResearch.hand-replication.title": "063cf62e3f9d3ed96553f4703fa3ded87a31c87fb495b65fbe3e2274f80d2436",
+    "profile.selectedResearch.hand-replication.text": "dd813b22b3d2642583c5b39eb5932a6140fc33638ae2124bc7bd710a47dc3d06",
+    "profile.selectedResearch.failure-cost.title": "540748906e85b14efe2b8dd7db9e178222c83bb0a5dfd4cce6ba1b55384ffc0d",
+    "profile.selectedResearch.failure-cost.text": "cdd6b583c318575b5daa7e1ef2f046f12e29c5a4f7ee6c2dde60945d466f1f03",
+    "profile.selectedResearch.knee-mri.title": "54f8c68ef657f9e23c8b6ecfc18292c4e9da8d7790c72c41d81169bf23f1d82d",
+    "profile.selectedResearch.knee-mri.text": "d2b7e7e8e10e0555aad138b84fa863699b4bcb4644e90b840ab78b47125a90b4",
+    "profile.selectedResearch.llm-evidence.title": "f35293e182fb74e04ef88757f7a667f656058ecf7bc3a9ea335ef2df52edd244",
+    "profile.selectedResearch.llm-evidence.text": "d1972997e751f590b50399d2024f719d4b7c22de097ec9286e965cf63bc360cc",
+    "profile.experience.el-robot.points.navigation.text": "8ece12cad18bf77b8310295348f9f4080a0034bcd263b4bb8af97d61a6475fb4",
+    "profile.experience.el-robot.points.integration.text": "a3997979759ed37358a31772ea41b95e4d3800629104ce3172e9ca6327817f22",
+    "profile.experience.abokhak.points.rail-construction.text": "acf910391d390036aeebea9d07ee2b57ec10ea7ab683f115290c9609c305c588",
+    "profile.experience.abokhak.points.planning.text": "44570ba0a41a4fe961f6cb46a99331116d8b01b08b358973a307361865cdb8b2",
+    "profile.experience.aframax.points.forecast-models.text": "3042309504bed64874718862e64e280196755de98ae72f5632729169a4a9aa90",
+    "profile.experience.aframax.points.lstm-retraining.text": "a4c6a31d498cfa48e972032323323b539983b3c4b60f4dc237aac863dcdabf5c",
+    "profile.experience.freelance-python.organisation": "475f90f0f27d3b96bb33a08d6edffb480ebcb8c6bb4a8238bd7b29141de13530",
+    "profile.experience.freelance-python.points.client-software.text": "c7456e4e2e299e30c7085160c60d1c1de8302d044b4cfca31759d3693c9ec2f6",
+    "profile.experience.freelance-python.points.delivery.text": "5f814858a23d3d4b307179af811bc6789df3b24d5cb3109b7b96740b94c517ae",
+    "project.1394794709.summary": "8a8f5cbb8d5efbf7b8c9f0f3e6d4426c048eb17982b2beff7520a83126f79c35",
+    "project.1394794709.finding": "b253e1cdb047ad846fd4f31c6a8cf1d2920297bec473c28a48174d7d9db161fe",
+    "project.1394794709.limit": "8b273164feabf1c17304f0721f612893e22f5e80fc3340fbd0ba5731198e2ccf",
+    "project.1109112123.summary": "38bc39390b6a1fda7b31745627de878ec51a8173bd0f3a193f667e5730c7e932",
+    "project.1109112123.finding": "90d31a0205a931a9320ed3d62e24bf1747d48808eeb5b9cf584e81d7ab09beb1",
+    "project.1109112123.limit": "cd4f43fd49dd71ab80e63fc1a299e41275602d381d0c3dc3bba7b0e0ecb0c802",
+    "project.1135013497.summary": "1109a3409c74f25ca2c749d02731222d4cf98e4f6418e3d203b221650e0a40f0",
+    "project.1135013497.finding": "88a0015d4d988b0ce11e94642dd311f4277fa8f273beec8e6820dc80a078312e",
+    "project.1135013497.limit": "c93407d3ff1a5d267daa87495542d3a3110471dc26e779207f59438f44ca8185",
+    "project.1467454713.summary": "76a72fa3c9094ad413e57d751481a214736ec3c6be3d214a7eee24d3572d7127",
+    "project.1467454713.finding": "868f8269a36e221c32580e3870248739926b4ead01ca9e50fa47ca05ff792ba5",
+    "project.1467454713.limit": "3dcd396925ecf50414b844d7c284f64ab79161807fed1aca77064347cb14de5e",
+    "project.1464152865.summary": "03dabba7640d1b6ae8370e2ebfa47d1d1d2704e6372e846762cffad8233b47c6",
+    "project.1464152865.finding": "8bf6025c62044ced9de33f62befab051928e88f4df34fc74b18bdc73cdf9f903",
+    "project.1464152865.limit": "4a25f142c8be5198ba9fae986fdc6353ae35e57054c11e47fd44d096185a61c3",
+    "project.1464167236.summary": "5ccff1dfebe0886d8554e9d019ed5308b06219495c1e895d98de7f79f21bec04",
+    "project.1464167236.finding": "ab6f7976759a19dd8c8487393aae20da7e3c0739e805c7af66632535d7de28f3",
+    "project.1464167236.limit": "d7aa23282129cf78eb16ec421b56dbd831751bd4793614b8e0ea04e4a19fd84d",
+    "project.1109186276.summary": "3009ec0eed2849635eb5d72d15ce1c047902dedcfea99aff5039da545cf38621",
+    "project.1109186276.finding": "8f3cf9817c7d2616c3266f91c12946cecf43a15608e560447ed6ced647dc6aec",
+    "project.1109186276.limit": "eb6442d0e1b4e431db56b39618bdfdb76fbd91cf9fcf2b35d0520640357df140",
+    "project.1464177997.summary": "67e01a1a7af51f89278c504488a822c324130b73601825a0b78d87d92b3a2878",
+    "project.1464177997.finding": "841769799210e9c2f1d63b9fb92d826f61934829150ba11e4c15e10208bc92fb",
+    "project.1464177997.limit": "fbfad995b2900a40879fd9f1d687d67c5903f42732b4b40e8488e90258b5362f",
+    "project.1472187032.summary": "cadac0b6562d6178e5432d0c8081acfc9c7500b40c234a0c7ee1418c48a36fe9",
+    "project.1472187032.finding": "7c1329242b1c8371bfa066dfde3026f86bc23d1d76b14ff04a6fd782691cdff3",
+    "project.1472187032.limit": "dbc24c198d78771c67df1dbe712ef8b7a30ff83351dde4d39b463eb43b07fb86",
+    "project.1435954342.summary": "9532da7ef4a731a1fd9b406e3d4f50382a27c777b2e02b5e918b528cb5d0285b",
+    "project.1435954342.finding": "48949f4dfd98286617fa1769eecf61d3f8397b2f5284d34d80a73d04b1922dc3",
+    "project.1435954342.limit": "c8b29dae4dc3203d8ef0613ddefd0a100ea4e6c5b8bd09231ea3c6f0bbfbc582",
+    "project.1477949125.summary": "f42c41e8513dae512492d3622ad71a4fd4dcc1e851081661c820d9e61ac59c1c",
+    "project.1477949125.finding": "ae5d83ee608eae6ef92648319b4b63aed6bad10457777ab3b91840a64dc6135c",
+    "project.1477949125.limit": "0f624eaf420feef7d33ea4e681eb1c15d764ad71316cf11bf4233a27909f3a4a",
+    "project.1477969064.summary": "50ed112fc370d3cee75e5303abd16e5ff1c8277fa8048360cf5a37186d5405f9",
+    "project.1477969064.finding": "ac117c296e3f7b93f6e59695455806e7a081ac273621e45627f229103a8c9570",
+    "project.1477969064.limit": "b07c3b46be08fa7ca07d780e620ae9581dbd728f2f7f3ed68b91f0e9de759916",
+    "project.1475617709.summary": "f3caa3ca55642d0c7d240ebcbcf797169a7b4d054b8b99677a1a6068ab05d821",
+    "project.1475617709.finding": "0a9bd228260f6f97c7598fcb16387af08158e4282cd61e34f7e725a9d09fa8f5",
+    "project.1475617709.limit": "4b10454d2d7b7b22f67e54c3942e7578005681afc0303621e904e2092eeda49b",
+    "project.1477956601.summary": "1d090e1ec81a170ea6f3ef7889388d78e9ceaf269d50b5c59714f2ea64018846",
+    "project.1477956601.finding": "3ec1a2ad890cfcd29b8000632fe1bdd56635982eee08f0918bc96611e34bef7b",
+    "project.1477956601.limit": "4b60f4a31db101eb3d600b5d86607e1e8c7738ffcbcbd7e2ce027dda497eebf6",
+    "project.1417268570.summary": "c91ebeafbcc45f02fa637ba987272ac399118b88ddbf29bdb6a6d6482d982348",
+    "project.1417268570.finding": "f1e7e1105164a4e07ce3bcbb8583f7666a005d52bf3c8262faae1a6784fdeb01",
+    "project.1417268570.limit": "8a600d4ba7418c4055193c916e1ea88a413e6e884390ec19cc8e36e132f02a16",
+    "project.1477921695.summary": "ebd789f86134776addb303699ca361d91c7bcb2412852f37bf9d4fe2ed764120",
+    "project.1477921695.finding": "0cb64d8de0b5ff4911883ec6ab775fae383d4709f50eff38d5318485d62f3f97",
+    "project.1477921695.limit": "e79818690b4d26d84e382abe55092339c992912475af2a9ee0b6464b45af1871",
+    "project.1414114902.summary": "b0daaac7046d0478b99a5ba52f56968dfbc7e2418833b7533c8ad043baad5ce5",
+    "project.1414114902.finding": "f6a3637a47d10602aef0ccc187cc90183b9b2dfce4da6d69a94a2cb206af4523",
+    "project.1414114902.limit": "a3877060016df979db92287baa945460fae71d12688f9e4524ccd9e20ace6c5b",
+    "project.1475568333.summary": "32b93fdadc9211f7813308c3f2f2eb87a684144f563fc3c8c050d3a4bf003d3c",
+    "project.1475568333.finding": "88fda4571b9785d041d4b13ea324dbc49e3fbfe117d346bb82c6c7149b77bb5d",
+    "project.1475568333.limit": "340de34ed99e7d26f8ce70f40f8bcdf6f4889968bd0e2a631120bfe294eb6777",
+    "project.1433058285.summary": "3f78c23acc22532e969470e1b2d0d4a49ea5925da2d52f876d15d8fc392e1dc7",
+    "project.1433058285.finding": "33e11fd4fa9816ca0b8820d47f51e0f30673110b14955f12e6a77a37f1b58c03",
+    "project.1433058285.limit": "a94b3dbadaac606d5ff94c7d4f73c6854094ecc58baa8e1d63124894fd8773c7",
+    "project.1438563219.summary": "455a7bc9cd5954cc1484a946dbbaf85fd3cbada839ff32e2bb1e6a54c89e1251",
+    "project.1438563219.finding": "792d22c863e6ce2ef407904ed6b3ab5cef89590792c4208ccad2bc874739cb8c",
+    "project.1438563219.limit": "669310d8c0484503ebe06ac081a7def5bd925104f21512150775c0bea7e986cf",
+    "project.1475554640.summary": "103c5e27faaba11445c281d9ff29d2756f0c0f3219060691a46465e8bf9a9e7e",
+    "project.1475554640.finding": "5a5e745628eaca22a8d32a43e90a99e4149b5a1c341802f611447fdb2c9cadc8",
+    "project.1475554640.limit": "b90a507653e523628104d99bc00cee1dee02fe34b74f5f6cb208cd8cd24085b6",
+    "project.1475632977.summary": "4beccbda2cb9814916ee14a6dd50f00152559b2336f2fd5b7038eead2fdcba47",
+    "project.1475632977.finding": "0a874ddb35383defeb5d9de438e8be87b8d561986bab36e23f627e9e82557489",
+    "project.1475632977.limit": "0e19a72f559f0aabc9136d726b71dd8f39fb6295ca1a7b8427ded389be9938f4",
+    "project.1475638115.summary": "6aa951a8f761a3ab0d4067e6414b87080538f4fb6ccd02fccad209c0cabc1066",
+    "project.1475638115.finding": "78c2a7ed3b21a48948e39c46dbfe4ce9b7c089d54f34bbff59c34f85786fe60d",
+    "project.1475638115.limit": "0e96fb331772f5e6fa3ebe76c5519956fb71a3b6454936e3c19c84521fd55703",
+    "project.1475551021.summary": "38082fe40e681194b32f2c9e9b57d5d6d448dc208c9827aa33aa4bb64aa8d711",
+    "project.1475551021.finding": "74d8ada60b70c0370f5eac1cc6b6a126001395881dee1577a774cce1630e4943",
+    "project.1475551021.limit": "62c26b01cd93690362eac845f0053bced2ed146a9eaf9c583af75889fb49386f",
+    "project.1432284012.summary": "e9fd0391f9aa43aaefe647df7ad8658ed3cf98ab29249f5cd6178da1482a0446",
+    "project.1432284012.finding": "bd9cc173ecf452c0ab7aee21e646964309188668c6d8fedbbba37513b99fb038",
+    "project.1432284012.limit": "64c0259e1fc510b33a8148291d7bb2ad8c1dc9f3870e5b65387df23ee2c81d88",
+    "project.1416689305.summary": "8fbe4e7261a8058f133d366d9173319c0a18871441703de459e884497b8f2ae6",
+    "project.1416689305.finding": "bb9e6ca38bd42bd961c7a9048ef6e384b6b2d7e9c5d314c3aea6cd3996e3c785",
+    "project.1416689305.limit": "0228ae90ad5f29e0196d18892dbc9f36676c98a11e176bed9a2688eb218984f4",
+    "project.1416663558.summary": "4e6916bb2fc1d614fe4283608980fb3a858fa4f96484299eb01691fcc1833798",
+    "project.1416663558.finding": "8abd09c1e4a321f1be1a0c5817cf568e75a82ee5720eaae1cb3cfe0966d1cde9",
+    "project.1416663558.limit": "cd091d9f45c2e0742eb4b99204088ea692854b068f51f63da54a5eb78cb6b4ec",
+    "project.1437641036.summary": "f13be0fa1cbd49e1539db5554eecaff4585f0ba3c37c925cdab06016ff9dca80",
+    "project.1437641036.finding": "b45d932edeab4b3428ce869b3f9a22266ddc6adfbe59736b9d9087b4484c4dd6",
+    "project.1437641036.limit": "6a7bcbc1c2b7f0d6a5f441c97aab6340cfbd38d240de582097203f4004f73d4e",
+    "project.1432626219.summary": "651f29aace2054431d8a6a08c956c615a4ce30cc3537ef6fdcdc86fcc3e482d7",
+    "project.1432626219.finding": "d5be62448cc51747a39de773f0c41d3b892b6ab6d516ae2ccff07a8602aadbfc",
+    "project.1432626219.limit": "062961a4cfe44ca9c1a5f0b4188aec2d3fa57b7842d4e1a8bcbb3c0e84dfb959",
+    "project.1416248832.summary": "e09998fff3cc077fc28725e0f1bbc8f43e75629f7a0a3c03b447c60f4d06fac3",
+    "project.1416248832.finding": "bc693010aa6f68f78ab7a0cd37bca9e79d3254a99d4ce292cd68dd8755a50a55",
+    "project.1416248832.limit": "f2bccbd3861b3a497878b111cab0e017cd51b9f6930910f59616bbd7d2d16dba",
+    "project.1375947949.summary": "6f2c1948c973776e455d8554e58cf1a8bfcda24aba4ed32733093486c9b08960",
+    "project.1375947949.finding": "e2aae6e501efa044b78fe2968ceb65bb322daa07a48db85676de85d4a8533a48",
+    "project.1375947949.limit": "3ecc9e0357c2ba2ee2eab7d84804d396670b5052f62db23c73090be9ee5c5a39",
+    "project.1425496084.summary": "3f3ba96efcda2d2c1c2d1e4bd677b052f72116552a61db2cb822b8b7ea59f712",
+    "project.1425496084.finding": "de50ed05013d2779280ff9e70f78a9eb9efb787cc1f1762a622b7602e2d458cd",
+    "project.1425496084.limit": "7529b3d84c4df82eda05558c23183c6b327997ca6b526d9446a581fba4f87b3a",
+    "project.1464213137.summary": "805be883813d279b0585f2eda1c203e3d5eb59588c8f9560b7045f9d3fc0a93d",
+    "project.1464213137.finding": "4dec34fdb983db751035163cfcf5e0bf9dcfd6c563ded6b42bb68de5e251e812",
+    "project.1464213137.limit": "a1810f1b5c20abbda5d1f3114a7238334c0edf4c27e0ffe7471c282104d948e6",
+    "project.1375641999.summary": "d15bd713ede6d2dfddfff9abcc22492e6a79deca48321ba5cb5a8e1ab855554a",
+    "project.1375641999.finding": "02f2defe04087548b83e4786537e4ff054cdc508ffe43ba3d414b7299085348d",
+    "project.1375641999.limit": "d3812d2716d710555bcd4c6c75936204914a0ad4a446497c40ad8a573d537e5f",
+    "project.1347231722.summary": "92cb80ec370c387bf5688aa26763bc0cf0f359cd508ecb4c36c4fce9c99aeea2",
+    "project.1347231722.finding": "d50b3f7d85283fb0e5ae5a638e1fdb3b8626e7d91a00f90a9419b5685be2a11b",
+    "project.1347231722.limit": "db90b0f4ddf776cb8ceabac790d55aadce4f7e2a9d94cc9be1e136ae8c19b495",
+    "project.1397598485.summary": "58035530236561626c97cc2a77cae013ac4c510a477dcf69ea71f01a8fc34871",
+    "project.1397598485.finding": "73ea0925e6a068eeecacd704f25151468cbc14bc5355ae65350d40d5cf0d2e71",
+    "project.1397598485.limit": "5b8d0edeb84da193b4855562d6b4b9cdd4516f5d09f962654cc6f49ca059c5d3",
+    "project.1464218125.summary": "9e9a58dbac21153c5fed609f9888933784139231bfff07eb2bea68e6f419edba",
+    "project.1464218125.finding": "8f420f8752b755a4b52e33eefbb256f8796af02a8041fff4bf73d342f42cb673",
+    "project.1464218125.limit": "03fa79af6786b541f5b3ee16d08aaf76323532dfba55afa7f8029d071722d128",
+    "project.1432015136.summary": "706f3ad6d68c3310e8cf6f9cbc4ff42001c21aa286a4382ee854d351178a8e28",
+    "project.1432015136.finding": "ecc0ec946315bcd0e3028c3727487c95d0d3cb07b0c5e4f4795c152e7fd8ae12",
+    "project.1432015136.limit": "c947294c06b03a625a616fa039f9ef1811ae0451d12e3e825b48ff7caedc49ac",
+    "project.1423137301.summary": "235677eb6cfa635dd0a0f72109969fda8834c411068042d08fe69073ecfff2e8",
+    "project.1423137301.finding": "2984c22a77810cf18291d86087e85bd7657356fed80663374150ee2adbb35f8a",
+    "project.1423137301.limit": "e49806a2f21cfcf9c1cd4a90d010bb272a9d05ddacc5ed5481ac888a18b9dae4",
+    "project.1418591367.summary": "3d5a09af913f490d9bcf359c819f5017ba7774f19ae2efc748149c6f2d10a0e1",
+    "project.1418591367.finding": "94da5044b59e33fe07963250319356fc8463df4298b5a1bcbfd86cef45b9694d",
+    "project.1418591367.limit": "1d7918c060e887db361ece699317a92a38b2c273ff38ff11df62fda97e5484cc",
+    "project.1461471002.summary": "27ca9cd89bd73a224399beff9107b79b49b4ce500d6b0eb4b388486d42034181",
+    "project.1461471002.finding": "09e228e7dd21b92d676e024bf28263db2f6e9683fca5577d6685b749bcf68b76",
+    "project.1461471002.limit": "7fcd851bc2573077bafe0882b295b6ad61354ecc8efa8c7822200f4194dbcbfb",
+    "project.1475586566.summary": "8a21d2b7cb4bfd6d134afc6bcda6c4f019461bf9dc48cb64a33db0a0e754cbc0",
+    "project.1475586566.finding": "eb3049ea27ce35243fb80e9e6292fd49a3c23358043c6e44011f4ce5a60b0763",
+    "project.1475586566.limit": "fe126e43967a6b10a49d9207cb477f69c3b2618160678875fefde522f05d79e1",
+    "project.1420435812.summary": "3dc181b35f7130f2e35fb415439ff867d950c4167becf3f45209bf9d4fae8819",
+    "project.1420435812.finding": "c5adc5ec8946abd3275c755be7074dcc9d55ea6b20f9d4990169b0d1fefcfe0f",
+    "project.1420435812.limit": "a02a3618172d8207f8a9796c83d75ca6c2ede4e9570e501c92b3a6d5cb2a3509",
+    "project.1475575028.summary": "c6a48d4fab4ca63e19335e5960e371043935970fbfc8203dfe09e6eb0619f980",
+    "project.1475575028.finding": "7c1b6e6f37c2a514242626d9f2a643389a7b28da710bcf050860b254f28cb351",
+    "project.1475575028.limit": "722d50b89d2e23126cf46c04849d7d1c412440dd565ff431694e680c2f762c40",
+    "project.1472258849.summary": "b50f7d3eded103d7b745c309cdf159a5d1d96f48c773fd35f5d8fc66707a04fa",
+    "project.1472258849.finding": "fe43ae039f0089c2e371b28f917ea2ff4bbae5014ab5f8917e6dc753c46ed1a4",
+    "project.1472258849.limit": "39bf6cdaf32eda3e311b13c9c6bc226fdb1750e682e52bbf8da0c7d4b76ec7e1",
+    "project.1419239334.summary": "8256ecf9f0634ad3d692d5836c7f6d5ac6c6426ea562c64f02c5e91119813dda",
+    "project.1419239334.finding": "02287a5a1217e6144665ce1c7aa11ed5abb244c09522a550cf2b1b6e9337e7ad",
+    "project.1419239334.limit": "d31bffcd667486169f6af57986945fb88be7a61660b945702f58398ec5474a9a",
+    "project.1419902229.summary": "b567cd50f02288ec41eb74ed724f50463755807ef3ad0d0fd13d9b2fc9d617ca",
+    "project.1419902229.finding": "d53c90ed080eedd5d92ddeaa233a765726d32319b01d91506f1940ffaae76ec2",
+    "project.1419902229.limit": "385e0d4dab83d14a18a28d55b4b4538b4df3fdc4e8a19f3a9b1abafce8a6dd64",
+    "project.1431485770.summary": "7fc1c91d973646ce8d4f3150753de30b3e3ce213481310844efcd5d7e33b8f38",
+    "project.1431485770.finding": "4d197f7fde5c2c7aa4b89c53a2172b3eb8fd64b58b879026e8cc83bbec44e4cf",
+    "project.1431485770.limit": "28b51bfbe66e93198b3442972d6ba4a82bd58874d9a569626666dbeb3840fe90",
+    "project.1398780550.summary": "8ef391ed7e35f4f6005d88d8529630e4b9c9f0f01cdecd4fbd7e93541cdabb3d",
+    "project.1398780550.finding": "7e9642665c60f4a88eca55ff80580ec261c918db5d061b7e02e37135b1fc998b",
+    "project.1398780550.limit": "5416d55c5a8c5810ddcbdbe111a6b830a6e2ebf27f98639a8aefd38b92a6f98a",
+    "project.1459965549.summary": "5b71129b016e0990becf8ca64aa6efdbfdb7ddf66fa17b4887dd0a6cc8d7036a",
+    "project.1459965549.finding": "681de1fe0a203fe6ffb8e3cc7164ba297e7ed9c7e8a29757c8b67201dfaa3728",
+    "project.1459965549.limit": "64f58979e6bfb3ae308ef26f9f9e4f29b74677117aa2a981af51853a8cbf9c49",
+    "project.1461425282.summary": "66bff2a115cbbbe482e1eb4e29c69cecd6b4d037260927347ab1783caea3f5f7",
+    "project.1461425282.finding": "d5dce94a2496d30c81faf8c157b67cbacfbba60d15f48d2665bf740b6b997fdc",
+    "project.1461425282.limit": "96d1d5975734339d53cd05d3d39c5cba4c76963aaadcf76c60c64369f61a4bf9",
+    "project.1135077032.summary": "e8fa4d322fef036198ab8cf3f13310e29910e3e341f928b40a7aa8fa825dea09",
+    "project.1135077032.finding": "4ad15fc0b654c4085584e71afc153645dcfd539dd26132fdd462546eb5eecaec",
+    "project.1135077032.limit": "f250996926ff68f2ab11cacd131296fda4e75bd1f45cb5da40d63949e04429a4",
+    "project.1428073513.summary": "6d5d01d227aee8ff4e48c4fc4bfb05637fd2e1ebadd370889e07eed687994f2f",
+    "project.1428073513.finding": "3adb6e206e3a14dec9ed9dd577f675796b2403d452f44580912495f8231e813a",
+    "project.1428073513.limit": "c8a821d8377d218f136b11c94d5a0d03987fec35e2b0b7197f0a51fdad458586",
+    "project.1424211764.summary": "3e5b80a73f77c08e2aa8226887b3ef5ed3068230bdd4098a7633245e0d4aa48b",
+    "project.1424211764.finding": "140dfc3235516ed4310ead99a4966bdc97439472ee8b61b3f37abc96d3400847",
+    "project.1424211764.limit": "b91cb679364b8e45af5801691be58214aee489119d4d05ebad4b0106a1de2218",
+    "project.1475604189.summary": "2a85d5005c3e85408febe3a3b99cb44f6ee805566374858c7104590f029db809",
+    "project.1475604189.finding": "05912492ed804579e2509726412c6780c75fec2cd83d1e7ef307f39efb9908cc",
+    "project.1475604189.limit": "d1fb07e14b13cbf07ccf20dd32e1e00aa98e3d6663729d74423b709a5f42de2c",
+    "project.1475579825.summary": "c513430ec1f7ad79da0a0aba0ad5af95a6de4bf1881267dcb88dfaa9bf3dc0c7",
+    "project.1475579825.finding": "e4219fb354d096b9ef1d5ed02471c51e3ab2b79e18147cbb15dd788e163a0024",
+    "project.1475579825.limit": "41a9a07e78c9a681abc2ea5bb7ef10ef0b219c8acccf45ed7bd73d6fa7e0ed94",
+    "project.1475592473.summary": "30c75ace14594ed66b3259bda562d12b3620eacdcdf7e9d0932c9f482c88032d",
+    "project.1475592473.finding": "6a27adf80b4d17ec8ef7d0dc6bf5979b2e817ce36e11b09cc4bfe67b1daa0517",
+    "project.1475592473.limit": "df923bed27cc6cb92ecf65632bf785917a8e092cb92c1156d3c30f4824dc9647",
+    "project.1420885089.summary": "0df7c6290a0895f334b389c60263d8887f378ad2cb08583f24d9bef0564225b7",
+    "project.1420885089.finding": "87438e098a77ae656c492ed3207e9487a72158baf476042c6a92488e297d1aeb",
+    "project.1420885089.limit": "97640a2831cff0dd34cf280570b6f963108e3e158afca17fcd2bfdbc2e5c9992",
+    "project.1430930386.summary": "3c13ee214004352a2b67d7b291bf0ac53119d871ce4d27172af03e34d577e0e3",
+    "project.1430930386.finding": "36a5dbd0349355463bafcb1ce210efb2a96d5809cd953aed40341dbf5e443b62",
+    "project.1430930386.limit": "7b9ebfd64232abe97c2614f55e8969ebcfa8efa12dcf9f4e4d981e0f23897191",
+    "project.1464173326.summary": "0febd66499b0681f8dcaf38a70ad4d0c008a5f48b28e0cb2df38ef96e2c83a8f",
+    "project.1464173326.finding": "ab3fd95a21f99d1a7a504ec5870e0a7bf51a8eb3d6c6a2d4dc7133fbac5a0704",
+    "project.1464173326.limit": "207b9a3424b26c20af9e85a51c7a751ae779a883fb2cc77e61a1f36a90b488d1",
+    "project.1417328989.summary": "f098129a7bd2ebc1c8449623f85796b2b07f506fbbb9a71e2ada3d0cf3c2ad5b",
+    "project.1417328989.finding": "4dce31d054e08994f3bc6aa23d4b3760c5c9cce24f56bce57509a58bfc577125",
+    "project.1417328989.limit": "918b702e38284ffe4e2d6d773edf08df9fe5eb6849bd889bcde0a649ee0c5fb5",
+    "project.1438997271.summary": "be46804249ccb915151f51fbefa64e12266eee08d811b566e800b6dac452b0dc",
+    "project.1438997271.finding": "880be4ed34857fd821b51177aad51d698639d46bdc8387fcd7a3d2b1638a04c6",
+    "project.1438997271.limit": "9525fe6d7095b0fbe88346240152532ed77fa6893c28950ed3a44038dc2ba9af",
+    "project.1464359063.summary": "89050b3743462ed7c85b354811473b41f08ba24c9dd97ce7602721aaf34b3f70",
+    "project.1464359063.finding": "f0159ab3426dcda91bcdb3195f0ef9df4a9212de8f3e0abcd978ed2cd8318b65",
+    "project.1464359063.limit": "3f8584f386111a51fb7a3a9cb1439adb58d1a205fa6ce35e2fa69ce8f67fec32",
+    "project.1439724041.summary": "f3e33bc740bc23d905f5a80ef2f4bfd93129072d502936c92f01557c9d9a808c",
+    "project.1439724041.finding": "2216a365f5d29e3cc4bef700c662962eb7f0fda06c2ea70acefbb1a4684c2f63",
+    "project.1439724041.limit": "49a0c9b1a64bdc2367e470c3bc4f6b0453beb9740dc9b8f95e33ebbb1046fb1e",
+    "project.1428474290.summary": "003cb7d020a17d193209c8120fdbb02c3080a8b6109e58225f4eccde2b0c84e7",
+    "project.1428474290.finding": "e5586a167cddce4e21400baa8e30e4b9e070a67c23e0481251116dc3f25480b1",
+    "project.1428474290.limit": "8a246eeec6f4298a40e6d1fb04e968c79ceb2298bd1773477e0b6b64d87d477b",
+    "project.1419187884.summary": "a7d3bd40c04ad59638727d20d9e1c50b3653d0016191da9c7a9e68d61d635f31",
+    "project.1419187884.finding": "1eedefaee729ce1ce76e6c96a3d57247948e950c5e0856804413a2cf060920fd",
+    "project.1419187884.limit": "880ae501b04898d41b5919af0e75278c66e1562849107836d117e60b894b23c0",
+    "project.1463287115.summary": "b84ada2a0a1e2cf5ce5e776f81d693e38305ee31e4e35ceaa31811ab5c370827",
+    "project.1463287115.finding": "41b204dcac3db45bd2269cdae4e39fc139024e3d80a946d29fc30f4209361963",
+    "project.1463287115.limit": "4ec448d426b6c0565a79671b9984210284dd35585a5e5754b10c092d1d9940e5"
+  },
   "locales": {
     "en": {
       "name": "English",
+      "native": "English",
       "direction": "ltr",
-      "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "review": "canonical",
+      "namespaces": {
+        "ui": {
+          "current": 86,
+          "required": 86
+        },
+        "profile": {
+          "current": 53,
+          "required": 53
+        },
+        "project": {
+          "current": 201,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 67,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": true,
+      "missingCount": 0,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- en"
     },
     "zh-Hans": {
       "name": "Mandarin Chinese (Simplified)",
+      "native": "简体中文",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- zh-Hans"
     },
     "hi": {
       "name": "Hindi",
+      "native": "हिन्दी",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- hi"
     },
     "es": {
       "name": "Spanish",
+      "native": "Español",
       "direction": "ltr",
-      "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "review": "machine-assisted / existing owner-site text",
+      "namespaces": {
+        "ui": {
+          "current": 86,
+          "required": 86
+        },
+        "profile": {
+          "current": 53,
+          "required": 53
+        },
+        "project": {
+          "current": 201,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 67,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": true,
+      "missingCount": 0,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- es"
     },
     "ar": {
       "name": "Modern Standard Arabic",
+      "native": "العربية الفصحى",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ar"
     },
     "fr": {
       "name": "French",
+      "native": "Français",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- fr"
     },
     "bn": {
       "name": "Bengali",
+      "native": "বাংলা",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- bn"
     },
     "pt": {
       "name": "Portuguese",
+      "native": "Português",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- pt"
     },
     "id": {
       "name": "Indonesian",
+      "native": "Bahasa Indonesia",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- id"
     },
     "ur": {
       "name": "Urdu",
+      "native": "اردو",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ur"
     },
     "ru": {
       "name": "Russian",
+      "native": "Русский",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ru"
     },
     "de": {
       "name": "German",
+      "native": "Deutsch",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- de"
     },
     "ja": {
       "name": "Japanese",
+      "native": "日本語",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ja"
     },
     "pcm": {
       "name": "Nigerian Pidgin",
+      "native": "Naijá",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- pcm"
     },
     "arz": {
       "name": "Egyptian Arabic",
+      "native": "مصرى",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- arz"
     },
     "mr": {
       "name": "Marathi",
+      "native": "मराठी",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- mr"
     },
     "vi": {
       "name": "Vietnamese",
+      "native": "Tiếng Việt",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- vi"
     },
     "te": {
       "name": "Telugu",
+      "native": "తెలుగు",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- te"
     },
     "sw": {
       "name": "Swahili",
+      "native": "Kiswahili",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sw"
     },
     "ha": {
       "name": "Hausa (Latin)",
+      "native": "Hausa",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ha"
     },
     "tr": {
       "name": "Turkish",
+      "native": "Türkçe",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- tr"
     },
     "pnb-Arab": {
       "name": "Western Punjabi (Shahmukhi)",
+      "native": "پنجابی",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- pnb-Arab"
     },
     "tl": {
       "name": "Tagalog",
+      "native": "Tagalog",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- tl"
     },
     "ta": {
       "name": "Tamil",
+      "native": "தமிழ்",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ta"
     },
     "yue-Hant": {
       "name": "Cantonese (Traditional)",
+      "native": "粵語",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- yue-Hant"
     },
     "wuu": {
       "name": "Wu Chinese",
+      "native": "吴语",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- wuu"
     },
     "fa": {
       "name": "Persian (Iranian)",
+      "native": "فارسی",
       "direction": "rtl",
-      "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "review": "machine-assisted / existing owner-site text",
+      "namespaces": {
+        "ui": {
+          "current": 86,
+          "required": 86
+        },
+        "profile": {
+          "current": 53,
+          "required": 53
+        },
+        "project": {
+          "current": 201,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 67,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": true,
+      "missingCount": 0,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- fa"
     },
     "ko": {
       "name": "Korean",
+      "native": "한국어",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ko"
     },
     "am": {
       "name": "Amharic",
+      "native": "አማርኛ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- am"
     },
     "th": {
       "name": "Thai",
+      "native": "ไทย",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- th"
     },
     "jv": {
       "name": "Javanese",
+      "native": "Basa Jawa",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- jv"
     },
     "it": {
       "name": "Italian",
+      "native": "Italiano",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- it"
     },
     "gu": {
       "name": "Gujarati",
+      "native": "ગુજરાતી",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- gu"
     },
     "kn": {
       "name": "Kannada",
+      "native": "ಕನ್ನಡ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- kn"
     },
     "apc": {
       "name": "Levantine Arabic",
+      "native": "العربية الشامية",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- apc"
     },
     "apd": {
       "name": "Sudanese Arabic",
+      "native": "العربية السودانية",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- apd"
     },
     "yo": {
       "name": "Yoruba",
+      "native": "Yorùbá",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- yo"
     },
     "bho": {
       "name": "Bhojpuri",
+      "native": "भोजपुरी",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- bho"
     },
     "zh-Hant": {
       "name": "Mandarin Chinese (Traditional)",
+      "native": "繁體中文",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- zh-Hant"
     },
     "pa-Guru": {
       "name": "Eastern Punjabi (Gurmukhi)",
+      "native": "ਪੰਜਾਬੀ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- pa-Guru"
     },
     "pl": {
       "name": "Polish",
+      "native": "Polski",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- pl"
     },
     "uk": {
       "name": "Ukrainian",
+      "native": "Українська",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- uk"
     },
     "nl": {
       "name": "Dutch",
+      "native": "Nederlands",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- nl"
     },
     "ro": {
       "name": "Romanian",
+      "native": "Română",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ro"
     },
     "el": {
       "name": "Greek",
+      "native": "Ελληνικά",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- el"
     },
     "cs": {
       "name": "Czech",
+      "native": "Čeština",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- cs"
     },
     "hu": {
       "name": "Hungarian",
+      "native": "Magyar",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- hu"
     },
     "sv": {
       "name": "Swedish",
+      "native": "Svenska",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sv"
     },
     "da": {
       "name": "Danish",
+      "native": "Dansk",
       "direction": "ltr",
-      "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "review": "machine-assisted / existing owner-site text",
+      "namespaces": {
+        "ui": {
+          "current": 86,
+          "required": 86
+        },
+        "profile": {
+          "current": 53,
+          "required": 53
+        },
+        "project": {
+          "current": 201,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 67,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": true,
+      "missingCount": 0,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- da"
     },
     "nb": {
       "name": "Norwegian Bokmal",
+      "native": "Norsk bokmål",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- nb"
     },
     "fi": {
       "name": "Finnish",
+      "native": "Suomi",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- fi"
     },
     "sk": {
       "name": "Slovak",
+      "native": "Slovenčina",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sk"
     },
     "bg": {
       "name": "Bulgarian",
+      "native": "Български",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- bg"
     },
     "hr": {
       "name": "Croatian",
+      "native": "Hrvatski",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- hr"
     },
     "sr-Cyrl": {
       "name": "Serbian (Cyrillic)",
+      "native": "Српски",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sr-Cyrl"
     },
     "bs": {
       "name": "Bosnian",
+      "native": "Bosanski",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- bs"
     },
     "sl": {
       "name": "Slovenian",
+      "native": "Slovenščina",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sl"
     },
     "lt": {
       "name": "Lithuanian",
+      "native": "Lietuvių",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- lt"
     },
     "lv": {
       "name": "Latvian",
+      "native": "Latviešu",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- lv"
     },
     "et": {
       "name": "Estonian",
+      "native": "Eesti",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- et"
     },
     "is": {
       "name": "Icelandic",
+      "native": "Íslenska",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- is"
     },
     "ca": {
       "name": "Catalan",
+      "native": "Català",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ca"
     },
     "sq": {
       "name": "Albanian",
+      "native": "Shqip",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sq"
     },
     "mk": {
       "name": "Macedonian",
+      "native": "Македонски",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- mk"
     },
     "be": {
       "name": "Belarusian",
+      "native": "Беларуская",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- be"
     },
     "he": {
       "name": "Hebrew",
+      "native": "עברית",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- he"
     },
     "ps": {
       "name": "Pashto",
+      "native": "پښتو",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ps"
     },
     "prs": {
       "name": "Dari",
+      "native": "دری",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- prs"
     },
     "ku-Latn": {
       "name": "Northern Kurdish (Kurmanji)",
+      "native": "Kurmancî",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ku-Latn"
     },
     "ckb": {
       "name": "Central Kurdish (Sorani)",
+      "native": "کوردیی ناوەندی",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ckb"
     },
     "az-Latn": {
       "name": "Azerbaijani",
+      "native": "Azərbaycanca",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- az-Latn"
     },
     "kk-Cyrl": {
       "name": "Kazakh",
+      "native": "Қазақша",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- kk-Cyrl"
     },
     "uz-Latn": {
       "name": "Uzbek",
+      "native": "O‘zbekcha",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- uz-Latn"
     },
     "tg-Cyrl": {
       "name": "Tajik",
+      "native": "Тоҷикӣ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- tg-Cyrl"
     },
     "hy": {
       "name": "Armenian",
+      "native": "Հայերեն",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- hy"
     },
     "ka": {
       "name": "Georgian",
+      "native": "ქართული",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ka"
     },
     "ms": {
       "name": "Malay",
+      "native": "Bahasa Melayu",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ms"
     },
     "my": {
       "name": "Burmese",
+      "native": "မြန်မာ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- my"
     },
     "km": {
       "name": "Khmer",
+      "native": "ខ្មែរ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- km"
     },
     "lo": {
       "name": "Lao",
+      "native": "ລາວ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- lo"
     },
     "ne": {
       "name": "Nepali",
+      "native": "नेपाली",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ne"
     },
     "si": {
       "name": "Sinhala",
+      "native": "සිංහල",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- si"
     },
     "ml": {
       "name": "Malayalam",
+      "native": "മലയാളം",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ml"
     },
     "or": {
       "name": "Odia",
+      "native": "ଓଡ଼ିଆ",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- or"
     },
     "as": {
       "name": "Assamese",
+      "native": "অসমীয়া",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- as"
     },
     "sd-Arab": {
       "name": "Sindhi",
+      "native": "سنڌي",
       "direction": "rtl",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- sd-Arab"
     },
     "mai": {
       "name": "Maithili",
+      "native": "मैथिली",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- mai"
     },
     "su": {
       "name": "Sundanese",
+      "native": "Basa Sunda",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- su"
     },
     "ceb": {
       "name": "Cebuano",
+      "native": "Sinugbuanong Binisaya",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ceb"
     },
     "mn-Cyrl": {
       "name": "Mongolian",
+      "native": "Монгол",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- mn-Cyrl"
     },
     "om": {
       "name": "Oromo",
+      "native": "Afaan Oromoo",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- om"
     },
     "so": {
       "name": "Somali",
+      "native": "Soomaali",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- so"
     },
     "ig": {
       "name": "Igbo",
+      "native": "Igbo",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ig"
     },
     "zu": {
       "name": "Zulu",
+      "native": "isiZulu",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- zu"
     },
     "xh": {
       "name": "Xhosa",
+      "native": "isiXhosa",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- xh"
     },
     "af": {
       "name": "Afrikaans",
+      "native": "Afrikaans",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- af"
     },
     "rw": {
       "name": "Kinyarwanda",
+      "native": "Ikinyarwanda",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- rw"
     },
     "mg": {
       "name": "Malagasy",
+      "native": "Malagasy",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- mg"
     },
     "ff-Latn": {
       "name": "Fula (Latin)",
+      "native": "Fulfulde",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- ff-Latn"
     },
     "fil": {
       "name": "Filipino",
+      "native": "Filipino",
       "direction": "ltr",
       "review": "pending",
-      "namespaces": {},
-      "repositoryCoverage": null
+      "namespaces": {
+        "ui": {
+          "current": 0,
+          "required": 86
+        },
+        "profile": {
+          "current": 0,
+          "required": 53
+        },
+        "project": {
+          "current": 0,
+          "required": 201
+        }
+      },
+      "repositoryCoverage": {
+        "complete": 0,
+        "required": 67
+      },
+      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "complete": false,
+      "missingCount": 340,
+      "staleCount": 0,
+      "removedCount": 0,
+      "queueCommand": "npm run i18n:queue -- fil"
     }
   }
 }

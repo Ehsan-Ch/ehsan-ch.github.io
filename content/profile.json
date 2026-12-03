@@ -7,7 +7,7 @@
   "location": "Copenhagen, Denmark",
   "title": "Machine Learning Engineer | Python Developer",
   "intro": "I build machine learning models and software for energy forecasting, computer vision and robotics.",
-  "summary": "Machine learning engineer and Python developer with freelance experience in maritime forecasting, engineering data analysis, automation and robotics.",
+  "summary": "I turn client requirements into predictive models and Python software. My freelance work has covered maritime forecasting, construction project controls, automation and robotics. In my own research, I publish reproducible experiments on Danish electricity prices, computer vision, cost-sensitive classification, language models and simulated robot control.",
   "links": {
     "github": "https://github.com/Ehsan-Ch",
     "linkedin": "https://www.linkedin.com/in/ehsan-cheraghi-a513ba263/"
@@ -62,7 +62,23 @@
       "organisation": "EL-Robot Robotics Team",
       "fromDate": "2025",
       "toDate": "2026-03",
-      "summary": "Programmed Arduino navigation and movement from sensor inputs, integrated hardware and tested hardware–software interactions with the team."
+      "summary": "Programmed Arduino navigation and movement from sensor inputs, integrated hardware and tested hardware–software interactions with the team.",
+      "points": [
+        {
+          "id": "navigation",
+          "text": "Programmed an Arduino to navigate and control movement using sensor readings."
+        },
+        {
+          "id": "integration",
+          "text": "Integrated sensors, actuators and microcontrollers. Worked with the robotics team to test and debug interactions between hardware and software."
+        }
+      ],
+      "tools": [
+        "Arduino C/C++",
+        "Python",
+        "Linux/Ubuntu",
+        "Git"
+      ]
     },
     {
       "id": "abokhak",
@@ -70,7 +86,25 @@
       "organisation": "Abokhak (Ab and Khak)",
       "fromDate": "2023",
       "toDate": "2025",
-      "summary": "Analysed progress, materials and budget data for a Kermanshah urban railway construction project and prepared forecasts and progress reports."
+      "summary": "Analysed progress, materials and budget data for a Kermanshah urban railway construction project and prepared forecasts and progress reports.",
+      "context": "Kermanshah, Iran",
+      "points": [
+        {
+          "id": "rail-construction",
+          "text": "Analysed construction progress, material consumption and budgets for the office and control centre of Kermanshah’s urban railway."
+        },
+        {
+          "id": "planning",
+          "text": "Prepared progress reports and resource forecasts, developed predictive algorithms for project planning, and helped validate and report the underlying data."
+        }
+      ],
+      "tools": [
+        "Python",
+        "SQL",
+        "Microsoft Project",
+        "Microsoft Office",
+        "Taksa"
+      ]
     },
     {
       "id": "aframax",
@@ -78,7 +112,26 @@
       "organisation": "Aframax",
       "fromDate": "2022",
       "toDate": "2023",
-      "summary": "Built and evaluated Python models for monthly maritime forecasting, including LSTM preprocessing and iterative retraining."
+      "summary": "Built and evaluated Python models for monthly maritime forecasting, including LSTM preprocessing and iterative retraining.",
+      "context": "Canadian maritime forecasting project",
+      "projectId": "1135013497",
+      "points": [
+        {
+          "id": "forecast-models",
+          "text": "Prepared monthly shipping data, selected model architectures, and built and evaluated forecasting models in Python."
+        },
+        {
+          "id": "lstm-retraining",
+          "text": "Implemented LSTM forecasting with data preprocessing and iterative model retraining."
+        }
+      ],
+      "tools": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "TensorFlow/Keras",
+        "Microsoft Azure"
+      ]
     },
     {
       "id": "freelance-python",
@@ -86,7 +139,26 @@
       "organisation": "Independent freelance projects",
       "fromDate": "2020",
       "toDate": "2022",
-      "summary": "Developed Python applications, data-processing scripts and Android multi-device automation over WiFi."
+      "summary": "Developed Python applications, data-processing scripts and Android multi-device automation over WiFi.",
+      "organisationTranslatable": true,
+      "context": "International clients",
+      "projectId": "1135077032",
+      "points": [
+        {
+          "id": "client-software",
+          "text": "Built Python applications, data-processing scripts and automation tools from client requirements, including WiFi control of multiple Android devices."
+        },
+        {
+          "id": "delivery",
+          "text": "Gathered requirements, developed and debugged the software, and wrote the technical documentation."
+        }
+      ],
+      "tools": [
+        "Python",
+        "ADB",
+        "scrcpy",
+        "Git"
+      ]
     }
   ],
   "education": [
@@ -111,5 +183,108 @@
     "https://api.github.com/users/Ehsan-Ch",
     "https://github.com/Ehsan-Ch/ehsan-ch.github.io/blob/1cfbc9e5b390368f7377576bac8d2c202c8063f8/README.md",
     "https://github.com/Ehsan-Ch/ehsan-ch.github.io/blob/1cfbc9e5b390368f7377576bac8d2c202c8063f8/downloads/Ehsan_Cheraghi_CV.pdf"
+  ],
+  "methods": [
+    {
+      "id": "modelling",
+      "text": "Regression, classification, LSTM networks and time-series forecasting"
+    },
+    {
+      "id": "preparation",
+      "text": "Data preparation and feature engineering"
+    },
+    {
+      "id": "evaluation",
+      "text": "Chronological validation, model evaluation and uncertainty assessment"
+    },
+    {
+      "id": "retrieval",
+      "text": "Evaluation of information retrieval"
+    }
+  ],
+  "languages": [
+    {
+      "id": "fa",
+      "text": "Persian — native"
+    },
+    {
+      "id": "tr",
+      "text": "Turkish — fluent"
+    },
+    {
+      "id": "ku",
+      "text": "Kurdish — fluent"
+    },
+    {
+      "id": "en",
+      "text": "English — basic spoken English. Comfortable reading technical material and actively studying the language."
+    },
+    {
+      "id": "da",
+      "text": "Danish — basic. Currently studying the language."
+    }
+  ],
+  "selectedResearch": [
+    {
+      "id": "power-forecast",
+      "projectId": "1432284012",
+      "title": "Danish Power Forecast Lab",
+      "text": "Built 15-minute electricity-price forecasts for DK1 and DK2 and a simulated procurement ledger. Selected on June data, DK2 quantile boosting achieved a mean absolute error of 36.48 EUR/MWh across 92 test days, 23.5% below the weekly baseline. Every prediction interval fell short of its 80% coverage target.",
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "SQLite"
+      ]
+    },
+    {
+      "id": "pedestrian-motion",
+      "projectId": "1428073513",
+      "title": "Pedestrian Motion Lab",
+      "text": "Implemented Kalman tracking and motion forecasting on 120 KITTI frames. The tracker identified 52.0% of annotated pedestrian instances, compared with 36.4% for the last-position baseline. Evaluation covered two correlated video excerpts. Road safety was outside its scope.",
+      "tools": [
+        "Python",
+        "YOLOX"
+      ]
+    },
+    {
+      "id": "hand-replication",
+      "projectId": "1423137301",
+      "title": "Robotic Hand Motion Replication",
+      "text": "Mapped hand landmarks to joint commands for a simulated 15-joint robot hand with movement limits. On synthetic input, mean controller tracking error was 4.18° and every joint stayed within its limits. Physical hardware was outside the evaluation.",
+      "tools": [
+        "MediaPipe",
+        "Three.js",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "failure-cost",
+      "projectId": "1431485770",
+      "title": "Machine Failure Cost Lab",
+      "text": "Engineered features and built NumPy classifiers that account for the costs of missed failures and false alerts. Selected the alert threshold on a separate data block. The test identified 34 of 39 failures with 118 false alerts. The synthetic labels describe current failures, so early warning was outside the evaluation.",
+      "tools": [
+        "Python",
+        "NumPy"
+      ]
+    },
+    {
+      "id": "knee-mri",
+      "projectId": "1430930386",
+      "title": "RSNA Knee MRI Research",
+      "text": "Evaluated ensembles of community models for 12 knee MRI findings. Used controlled ablations and optimised inference in Kaggle notebooks. The recorded V4 public ROC-AUC was 0.958. V5 sampling remains experimental and unscored. The project has no clinical validation.",
+      "tools": [
+        "Python",
+        "Kaggle"
+      ]
+    },
+    {
+      "id": "llm-evidence",
+      "projectId": "1419239334",
+      "title": "LLM Evidence Desk",
+      "text": "Built a question-answering system that runs a language model locally, retrieves source passages and traces quotations back to their origin. It passed 17 of 20 checks on a fictional handbook. For three questions the handbook could not answer, the model returned genuine but irrelevant quotations.",
+      "tools": [
+        "Python"
+      ]
+    }
   ]
 }
