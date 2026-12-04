@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-03T03:55:13.394811+00:00",
-  "phase": "P1–P3 recovery and CV integration",
-  "nextTaskId": "CV",
+  "lastCheckpointUTC": "2026-12-04T12:15:22.625701+00:00",
+  "phase": "P1–P3 review build",
+  "nextTaskId": "HOME",
   "tasks": [
     {
       "id": "BASE",
@@ -226,9 +226,8 @@
     }
   ],
   "pendingDependencies": [
-    "integrate owner-selected international CV",
-    "review rights-cleared reference assets",
-    "complete remaining translations and review tests"
+    "remaining translations",
+    "browser review of static home, archive and project pages"
   ],
   "testOutcomes": {
     "cleanStart": true,
@@ -246,7 +245,20 @@
       "fa",
       "da",
       "es"
-    ]
+    ],
+    "internationalCV": {
+      "roles": 5,
+      "historicalRolePoints": 8,
+      "currentSelections": 14,
+      "archivalStudies": 1,
+      "currentLocales": [
+        "en",
+        "fa",
+        "da"
+      ],
+      "requiredFields": 365,
+      "sourceSHA256": "b4fdde78d502535855fbf28d53f54f232ffe2fe2ec045a623393d99c25be7998"
+    }
   },
   "artifacts": [
     "docs/project/PROJECT_SPEC.md",

@@ -78,23 +78,26 @@
     "ui.downloadCV": "1a2d45a28b06a8a4f70d9c12b593774176588211096769ce580ca723304f9a21",
     "ui.cvLanguage": "b83cd6f7c8bb68d11572b485dd0d65af39188ce01adbe7f6bcdae443ddf673b4",
     "ui.notFound": "a469ab4ca4e55bf547566e9ebfa1b809c933207e9d558156bc0c4252b17533fe",
-    "ui.seoHome": "49474d5c23d62d689f1f62415c560cbe431305509f76723ec3c2b063be848d5d",
+    "ui.seoHome": "66e11f51aceb22929f56e3037c29ebf970199fa12b9db52cfaf259b5a231173f",
     "ui.seoArchive": "e6eb69cf954ec2548792cd8a48e39c23a6bda956544acc5a65458856d92a8f13",
     "ui.approach": "ab188f09ae031bb6268ee7cdff382e52625f14a7869a1dab1d5821da506cb263",
     "ui.approachText": "b58ff1c93404aec23740bf039f71c74c3aa2dbb5e5424c755604f868fad51911",
-    "ui.cvResearch": "acb632bd910f338906170f88e6efb62a677b0a2e18944d153456ea63e637edb1",
+    "ui.cvResearch": "2585cc9aa72daa035dab703fc1e5e824b60baf0784486f9f10311b5e92fa19b0",
     "ui.cvMethods": "e3e35c66eb7e0418a77f92fb1ee6eabff4990a7321a5b8691d6e81e4d3faa821",
     "ui.cvLanguages": "213758640906646b412a3fac140fe2a4caacb368f34bb5abda6a34a01bfd4d8d",
-    "ui.cvFreelance": "d25f833e432357304db7d2e094f3b386171112ad5ee0b84f9bbbf7b8f9d33071",
-    "ui.cvResearchContext": "77d45ed8fbe63df85f2e4f66a4a8f183aa9934f2affe69caf235bba1c723088f",
-    "profile.title": "e686ac66bee184024ed3684c96412d2f441cf026a7fc544abeabd8a11e4b37ac",
-    "profile.location": "2946afb8bfdb5e0d4df86bf47846dceb23ebdca5610e3cdb083b522fae418a0f",
-    "profile.intro": "7174e0f5277a0f34b5d6cc761d3564b0b0c1269cc992ad4ac2871271154ba387",
-    "profile.summary": "7f1f6fe7a12dcf102b5cec76f67222b0fb2a15784fdf5aff40de30f305b16280",
+    "ui.cvFreelance": "73a5e6278117893a90d009421d734ad0ac08f6812dc203640247ab03326c3b75",
+    "ui.cvResearchContext": "2e830b6d2481983190efa23651743fc3b84b0aa3d0936c09f288f1e0427ce209",
+    "ui.cvEarlierSelection": "c817989c444ab707d04f68f83756cb823cd0fc8c1d6b60bc8260e877fbd82933",
+    "profile.title": "e0685536d826aa977f007cc94a304b7b61421d49ff597fb98d76bff698dbcd16",
+    "profile.location": "c527097577600a6726de99bd6f555fbfaf214da9b7d127d7dd4a807927422b98",
+    "profile.intro": "e02501cefcc485b7d5bc1e4c195afde22cd3c9c2f21406e266bee085371cb86a",
+    "profile.summary": "ba6f720686fd2767c6a6ee545b4744d6c7b46a8e8b5a2f5aa021fed1078ee34d",
     "profile.expertise.learning.title": "701abbf0a06f402334289fa46f9882f97597e422fe4ce5107048eba4ed47a8d3",
     "profile.expertise.energy.title": "779d9addc23b9cafd8d11a73a49c1a1d30aecc2c2e500eead9e5b2d8d5d270d9",
     "profile.expertise.vision.title": "17ce652324fa57bfed27b5d582e3efb037e597484818a2a61ee8c1d2fec55f63",
     "profile.expertise.robotics.title": "519197a22f38b67515cfb4ec7279d121caed5cc9030a6c5d71700e5398acb6ed",
+    "profile.experience.independent-freelancer.role": "4326e375c2b9bbb193768da4402a86b0b3e332e1d0eeae783af296e7d9af990b",
+    "profile.experience.independent-freelancer.summary": "ae1b8c194843e7456ad4896aa5ba71ba20c76ef93ed33c311512ae5528555285",
     "profile.experience.el-robot.role": "cd82b5c4f109d45d56d2f0e5fadbc7b9588bbb40175ee5b8b7c99d69b075767e",
     "profile.experience.el-robot.summary": "b07404e157d6ef821225f88e4cedd34da281714071f95a9cdb3ce4e24d16ac06",
     "profile.experience.abokhak.role": "8f5e49575639591da3e61b148c03fd541b24dbb6076f13a85da23c65bcd7d77c",
@@ -112,25 +115,47 @@
     "profile.training.tvto-python.organisation": "3b87d3f1f56d52eac2eee12cd0cfe0bdb8b8eab4c279ede8fa4b8d8698bd9a5a",
     "profile.methods.modelling.text": "2b5ab9df02600d4518c53c2a47ca9a2a32f9e55cd0e8971572055a88bef40e65",
     "profile.methods.preparation.text": "b4d8e286fb6485460b007b9e003b34fa089292ee130a033e7f1e8a77d706130c",
-    "profile.methods.evaluation.text": "0855bbbb4561bd407fd94d0a189db4f906959d27e0bd7db9822de666ab0ae4f5",
-    "profile.methods.retrieval.text": "fc93255b85e83bd796443640455eb1ebaf098ff85d82d371cb41b4c14065c5d5",
+    "profile.methods.evaluation.text": "bf88550908136128d7d1587d936496bf18817264f03c1599b1608cd0186a32d2",
+    "profile.methods.retrieval.text": "929794997b464f810b012f7c45200e6fa148005de8a7c30d1c510f4b63710c65",
+    "profile.methods.robotics-control.text": "7e2192054ab427444dcdef81788689a5fd0e11a6731ec038a23d8c3d29c4164b",
+    "profile.methods.software-data.text": "69bfa8922a12792c3160754cfa477f408f2d1b8652167df2c9a8c989bd7c15f5",
+    "profile.methods.project-tools.text": "23b79c86b2212b51b74af75da536713e0b64fc8f12f47b9a6171bd093ee5cc7f",
+    "profile.languages.en.text": "06e15da389c1eb0bf33baf0a2d428f541045d32f01ab11b0d65981625bd03899",
+    "profile.languages.da.text": "d97bbb30930667db99b0554d5920116f81b43b0a002df72c51efebd951b1400b",
     "profile.languages.fa.text": "8d4312f0401f2d9198d3bd166f5151394fe5b83cbf4c04fed49eaa771d98af9b",
     "profile.languages.tr.text": "02cfb93ec658d921016002b5cde49f0f1f58ae5b7f205c6bdd8c908f4c638173",
     "profile.languages.ku.text": "bc74785b54b9acef0ec4d9381e45108967d7294ea9108928cf253d688c162d3c",
-    "profile.languages.en.text": "01c5985e348afe1ab27c9e3f531654c4554906787c9e3f4b2aa4650843c51adb",
-    "profile.languages.da.text": "044af7cfd2b9e8dd1b57ebd6a4b89070137f8a8c4608a14a2bedca3b202a0480",
+    "profile.selectedResearch.ticklab.title": "38e494bdabc78be8dc751b672b9cebc7178f436781db6e0d9f90b3a7f6e62152",
+    "profile.selectedResearch.ticklab.text": "f11e8d4d6866dc4e438ced0dd85b49f76584fc0e7987f8b28a9ceca7ee58c748",
     "profile.selectedResearch.power-forecast.title": "8cb6b98c807646aa4bf07b6d38f466acc0b9bbc4d2e0a49a76a5d995a5a09aed",
-    "profile.selectedResearch.power-forecast.text": "e0dd5621d50d7db97c7de869f803eb36c529a959d0eb7d79d1bc1cf16e2c8e7a",
-    "profile.selectedResearch.pedestrian-motion.title": "75de1d6a6d33d17b04368cc00369ceab4a1c9b38ddef98a3211e36c9877961b4",
-    "profile.selectedResearch.pedestrian-motion.text": "648a9e0f0be03b9df2ca3dd302bd147958ea2a222124e93ec95b76530ecbbe3c",
-    "profile.selectedResearch.hand-replication.title": "063cf62e3f9d3ed96553f4703fa3ded87a31c87fb495b65fbe3e2274f80d2436",
-    "profile.selectedResearch.hand-replication.text": "dd813b22b3d2642583c5b39eb5932a6140fc33638ae2124bc7bd710a47dc3d06",
-    "profile.selectedResearch.failure-cost.title": "540748906e85b14efe2b8dd7db9e178222c83bb0a5dfd4cce6ba1b55384ffc0d",
-    "profile.selectedResearch.failure-cost.text": "cdd6b583c318575b5daa7e1ef2f046f12e29c5a4f7ee6c2dde60945d466f1f03",
-    "profile.selectedResearch.knee-mri.title": "54f8c68ef657f9e23c8b6ecfc18292c4e9da8d7790c72c41d81169bf23f1d82d",
-    "profile.selectedResearch.knee-mri.text": "d2b7e7e8e10e0555aad138b84fa863699b4bcb4644e90b840ab78b47125a90b4",
+    "profile.selectedResearch.power-forecast.text": "e59db5afabed97e241a55e1a350a1a9d116387906148a967d374049c75cc9cba",
+    "profile.selectedResearch.mallorn-tde.title": "26d6234977624806e72d2df8f002291557034bba68d78a9ccb3cb1ee08831f03",
+    "profile.selectedResearch.mallorn-tde.text": "8f78069823f8c861eafec5d26df3b2307c79ab8eaf0a606d1229c0bf4b940f01",
     "profile.selectedResearch.llm-evidence.title": "f35293e182fb74e04ef88757f7a667f656058ecf7bc3a9ea335ef2df52edd244",
     "profile.selectedResearch.llm-evidence.text": "d1972997e751f590b50399d2024f719d4b7c22de097ec9286e965cf63bc360cc",
+    "profile.selectedResearch.llm-invoice.title": "de60b473efbc4a1fd48024fe7b1bf63ed64ca89e06f9565e3810c3f1781a5021",
+    "profile.selectedResearch.llm-invoice.text": "edcc863258ba93603f0f7cbfd0ca7ca6cedf0dbb98a0c646051a5ef73d0be78e",
+    "profile.selectedResearch.techexplained.title": "cccb1346259de33ecd6e3931379e5568a2e571cb882522be7480aa641dc0a521",
+    "profile.selectedResearch.techexplained.text": "52bc50bf3c0e3cd513bd8afbb15b21d12edb3a8f027343edfb8fcfd2a3c2ce82",
+    "profile.selectedResearch.market-sentinel.title": "55dd6a153c8acea4f33865d82902741c4c9f84a3ba8abb1762eb0cf1cbb15f32",
+    "profile.selectedResearch.market-sentinel.text": "40e73a3fcbbf8508caae44f2903d89580d5e0e4b9243a08b3e3391d21e181a82",
+    "profile.selectedResearch.pedestrian-motion.title": "75de1d6a6d33d17b04368cc00369ceab4a1c9b38ddef98a3211e36c9877961b4",
+    "profile.selectedResearch.pedestrian-motion.text": "569f22eabf87b5f01f6307ccfaee87bcb36aeb02d9cfec8f9af6888d3e9cc492",
+    "profile.selectedResearch.knee-mri.title": "54f8c68ef657f9e23c8b6ecfc18292c4e9da8d7790c72c41d81169bf23f1d82d",
+    "profile.selectedResearch.knee-mri.text": "d2b7e7e8e10e0555aad138b84fa863699b4bcb4644e90b840ab78b47125a90b4",
+    "profile.selectedResearch.industrial-cell.title": "073079f5d0bc3a1ea8e2882213665543a6e8e046ffecc69f58e6e4bd3954ade7",
+    "profile.selectedResearch.industrial-cell.text": "7547fc41b77daa2cd2e2ec935706ce2546c80dbfdd6d59f9b63cb3f0d1e6aba9",
+    "profile.selectedResearch.hand-replication.title": "063cf62e3f9d3ed96553f4703fa3ded87a31c87fb495b65fbe3e2274f80d2436",
+    "profile.selectedResearch.hand-replication.text": "ddf594a3698ea55cf4fe22ef0e9726051e14e84d46492a0c1a45831e474d144e",
+    "profile.selectedResearch.pet-motion.title": "0dc717fa8bebc906272ee09a686c8e97b5102c7e25e8516c3431110096ee5548",
+    "profile.selectedResearch.pet-motion.text": "cd306f625c8ae8665edf824a049a2ddadfcdd434f594c0cf5272e9c5dd17f02b",
+    "profile.selectedResearch.harborscope.title": "9db3eb098b230d8a7b309487a9d4c5fc4ac7463849a9701611cddc1ec10908bd",
+    "profile.selectedResearch.harborscope.text": "f34f5d4595c2e5d37aa7983fae4c80c8e123ad7cf6e1624d3a336caf824da683",
+    "profile.selectedResearch.cargo-forecast.title": "7125159522c1f3ad4beb0a748be72a299ad2e769fe08768d80ca2684032703ec",
+    "profile.selectedResearch.cargo-forecast.text": "51064cf8df308b61a8c14c4dd370d7d9cbb313b0c833c43fd01ac7a971962485",
+    "profile.selectedResearch.failure-cost.title": "540748906e85b14efe2b8dd7db9e178222c83bb0a5dfd4cce6ba1b55384ffc0d",
+    "profile.selectedResearch.failure-cost.text": "cdd6b583c318575b5daa7e1ef2f046f12e29c5a4f7ee6c2dde60945d466f1f03",
+    "profile.experience.independent-freelancer.organisation": "35d3556b6088914f5e909257076270adc3dc14c5d1923a599d22078222b6e913",
     "profile.experience.el-robot.points.navigation.text": "8ece12cad18bf77b8310295348f9f4080a0034bcd263b4bb8af97d61a6475fb4",
     "profile.experience.el-robot.points.integration.text": "a3997979759ed37358a31772ea41b95e4d3800629104ce3172e9ca6327817f22",
     "profile.experience.abokhak.points.rail-construction.text": "acf910391d390036aeebea9d07ee2b57ec10ea7ab683f115290c9609c305c588",
@@ -350,12 +375,12 @@
       "review": "canonical",
       "namespaces": {
         "ui": {
-          "current": 86,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
-          "current": 53,
-          "required": 53
+          "current": 77,
+          "required": 77
         },
         "project": {
           "current": 201,
@@ -366,7 +391,7 @@
         "complete": 67,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": true,
       "missingCount": 0,
       "staleCount": 0,
@@ -381,11 +406,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -396,9 +421,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- zh-Hans"
@@ -411,11 +436,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -426,9 +451,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- hi"
@@ -440,12 +465,12 @@
       "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 86,
-          "required": 86
+          "current": 82,
+          "required": 87
         },
         "profile": {
-          "current": 53,
-          "required": 53
+          "current": 42,
+          "required": 77
         },
         "project": {
           "current": 201,
@@ -456,10 +481,10 @@
         "complete": 67,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
-      "complete": true,
-      "missingCount": 0,
-      "staleCount": 0,
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
+      "complete": false,
+      "missingCount": 25,
+      "staleCount": 15,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- es"
     },
@@ -471,11 +496,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -486,9 +511,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ar"
@@ -501,11 +526,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -516,9 +541,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- fr"
@@ -531,11 +556,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -546,9 +571,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- bn"
@@ -561,11 +586,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -576,9 +601,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- pt"
@@ -591,11 +616,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -606,9 +631,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- id"
@@ -621,11 +646,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -636,9 +661,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ur"
@@ -651,11 +676,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -666,9 +691,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ru"
@@ -681,11 +706,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -696,9 +721,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- de"
@@ -711,11 +736,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -726,9 +751,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ja"
@@ -741,11 +766,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -756,9 +781,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- pcm"
@@ -771,11 +796,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -786,9 +811,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- arz"
@@ -801,11 +826,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -816,9 +841,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- mr"
@@ -831,11 +856,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -846,9 +871,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- vi"
@@ -861,11 +886,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -876,9 +901,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- te"
@@ -891,11 +916,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -906,9 +931,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sw"
@@ -921,11 +946,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -936,9 +961,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ha"
@@ -951,11 +976,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -966,9 +991,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- tr"
@@ -981,11 +1006,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -996,9 +1021,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- pnb-Arab"
@@ -1011,11 +1036,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1026,9 +1051,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- tl"
@@ -1041,11 +1066,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1056,9 +1081,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ta"
@@ -1071,11 +1096,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1086,9 +1111,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- yue-Hant"
@@ -1101,11 +1126,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1116,9 +1141,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- wuu"
@@ -1130,12 +1155,12 @@
       "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 86,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
-          "current": 53,
-          "required": 53
+          "current": 77,
+          "required": 77
         },
         "project": {
           "current": 201,
@@ -1146,7 +1171,7 @@
         "complete": 67,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": true,
       "missingCount": 0,
       "staleCount": 0,
@@ -1161,11 +1186,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1176,9 +1201,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ko"
@@ -1191,11 +1216,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1206,9 +1231,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- am"
@@ -1221,11 +1246,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1236,9 +1261,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- th"
@@ -1251,11 +1276,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1266,9 +1291,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- jv"
@@ -1281,11 +1306,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1296,9 +1321,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- it"
@@ -1311,11 +1336,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1326,9 +1351,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- gu"
@@ -1341,11 +1366,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1356,9 +1381,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- kn"
@@ -1371,11 +1396,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1386,9 +1411,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- apc"
@@ -1401,11 +1426,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1416,9 +1441,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- apd"
@@ -1431,11 +1456,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1446,9 +1471,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- yo"
@@ -1461,11 +1486,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1476,9 +1501,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- bho"
@@ -1491,11 +1516,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1506,9 +1531,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- zh-Hant"
@@ -1521,11 +1546,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1536,9 +1561,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- pa-Guru"
@@ -1551,11 +1576,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1566,9 +1591,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- pl"
@@ -1581,11 +1606,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1596,9 +1621,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- uk"
@@ -1611,11 +1636,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1626,9 +1651,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- nl"
@@ -1637,15 +1662,15 @@
       "name": "Romanian",
       "native": "Română",
       "direction": "ltr",
-      "review": "pending",
+      "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 0,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1656,9 +1681,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 278,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ro"
@@ -1671,11 +1696,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1686,9 +1711,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- el"
@@ -1701,11 +1726,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1716,9 +1741,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- cs"
@@ -1731,11 +1756,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1746,9 +1771,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- hu"
@@ -1761,11 +1786,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1776,9 +1801,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sv"
@@ -1790,12 +1815,12 @@
       "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 86,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
-          "current": 53,
-          "required": 53
+          "current": 77,
+          "required": 77
         },
         "project": {
           "current": 201,
@@ -1806,7 +1831,7 @@
         "complete": 67,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": true,
       "missingCount": 0,
       "staleCount": 0,
@@ -1821,11 +1846,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1836,9 +1861,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- nb"
@@ -1851,11 +1876,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1866,9 +1891,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- fi"
@@ -1877,15 +1902,15 @@
       "name": "Slovak",
       "native": "Slovenčina",
       "direction": "ltr",
-      "review": "pending",
+      "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 0,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1896,9 +1921,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 278,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sk"
@@ -1911,11 +1936,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1926,9 +1951,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- bg"
@@ -1937,15 +1962,15 @@
       "name": "Croatian",
       "native": "Hrvatski",
       "direction": "ltr",
-      "review": "pending",
+      "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 0,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1956,9 +1981,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 278,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- hr"
@@ -1971,11 +1996,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -1986,9 +2011,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sr-Cyrl"
@@ -2001,11 +2026,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2016,9 +2041,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- bs"
@@ -2027,15 +2052,15 @@
       "name": "Slovenian",
       "native": "Slovenščina",
       "direction": "ltr",
-      "review": "pending",
+      "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 0,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2046,9 +2071,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 278,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sl"
@@ -2061,11 +2086,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2076,9 +2101,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- lt"
@@ -2091,11 +2116,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2106,9 +2131,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- lv"
@@ -2121,11 +2146,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2136,9 +2161,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- et"
@@ -2151,11 +2176,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2166,9 +2191,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- is"
@@ -2177,15 +2202,15 @@
       "name": "Catalan",
       "native": "Català",
       "direction": "ltr",
-      "review": "pending",
+      "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 0,
-          "required": 86
+          "current": 87,
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2196,9 +2221,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 278,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ca"
@@ -2211,11 +2236,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2226,9 +2251,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sq"
@@ -2241,11 +2266,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2256,9 +2281,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- mk"
@@ -2271,11 +2296,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2286,9 +2311,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- be"
@@ -2301,11 +2326,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2316,9 +2341,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- he"
@@ -2331,11 +2356,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2346,9 +2371,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ps"
@@ -2361,11 +2386,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2376,9 +2401,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- prs"
@@ -2391,11 +2416,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2406,9 +2431,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ku-Latn"
@@ -2421,11 +2446,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2436,9 +2461,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ckb"
@@ -2451,11 +2476,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2466,9 +2491,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- az-Latn"
@@ -2481,11 +2506,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2496,9 +2521,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- kk-Cyrl"
@@ -2511,11 +2536,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2526,9 +2551,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- uz-Latn"
@@ -2541,11 +2566,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2556,9 +2581,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- tg-Cyrl"
@@ -2571,11 +2596,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2586,9 +2611,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- hy"
@@ -2601,11 +2626,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2616,9 +2641,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ka"
@@ -2631,11 +2656,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2646,9 +2671,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ms"
@@ -2661,11 +2686,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2676,9 +2701,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- my"
@@ -2691,11 +2716,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2706,9 +2731,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- km"
@@ -2721,11 +2746,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2736,9 +2761,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- lo"
@@ -2751,11 +2776,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2766,9 +2791,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ne"
@@ -2781,11 +2806,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2796,9 +2821,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- si"
@@ -2811,11 +2836,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2826,9 +2851,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ml"
@@ -2841,11 +2866,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2856,9 +2881,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- or"
@@ -2871,11 +2896,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2886,9 +2911,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- as"
@@ -2901,11 +2926,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2916,9 +2941,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- sd-Arab"
@@ -2931,11 +2956,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2946,9 +2971,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- mai"
@@ -2961,11 +2986,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -2976,9 +3001,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- su"
@@ -2991,11 +3016,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3006,9 +3031,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ceb"
@@ -3021,11 +3046,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3036,9 +3061,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- mn-Cyrl"
@@ -3051,11 +3076,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3066,9 +3091,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- om"
@@ -3081,11 +3106,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3096,9 +3121,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- so"
@@ -3111,11 +3136,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3126,9 +3151,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ig"
@@ -3141,11 +3166,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3156,9 +3181,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- zu"
@@ -3171,11 +3196,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3186,9 +3211,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- xh"
@@ -3201,11 +3226,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3216,9 +3241,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- af"
@@ -3231,11 +3256,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3246,9 +3271,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- rw"
@@ -3261,11 +3286,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3276,9 +3301,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- mg"
@@ -3291,11 +3316,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3306,9 +3331,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- ff-Latn"
@@ -3321,11 +3346,11 @@
       "namespaces": {
         "ui": {
           "current": 0,
-          "required": 86
+          "required": 87
         },
         "profile": {
           "current": 0,
-          "required": 53
+          "required": 77
         },
         "project": {
           "current": 0,
@@ -3336,9 +3361,9 @@
         "complete": 0,
         "required": 67
       },
-      "sourceRevision": "ada4791a4e3e30c44bf542cbb16cd9815f8ca8c583ac8ec8e9d1fc29c5f1cb30",
+      "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
       "complete": false,
-      "missingCount": 340,
+      "missingCount": 365,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- fil"

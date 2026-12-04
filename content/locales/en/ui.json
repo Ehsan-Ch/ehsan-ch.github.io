@@ -76,13 +76,14 @@
   "downloadCV": "Download CV",
   "cvLanguage": "CV language",
   "notFound": "Page not found",
-  "seoHome": "Machine learning, Python and engineering projects by Ehsan Cheraghi in Copenhagen.",
+  "seoHome": "Machine learning, AI and software engineering projects by Ehsan Cheraghi in Denmark.",
   "seoArchive": "Explore projects in energy forecasting, robotics, computer vision and software engineering.",
   "approach": "How I work",
   "approachText": "Start with a baseline, test on held-out data, and publish the limitations alongside the results.",
-  "cvResearch": "Selected research",
+  "cvResearch": "Selected technical projects",
   "cvMethods": "Technical methods",
   "cvLanguages": "Spoken languages",
-  "cvFreelance": "Freelance contract engagements",
-  "cvResearchContext": "AI-assisted personal research and learning projects, selected in October 2026."
+  "cvFreelance": "Professional experience",
+  "cvResearchContext": "Independent, AI-assisted research and engineering projects from my 2026 international CV. Results describe the documented experiments.",
+  "cvEarlierSelection": "Earlier CV selection"
 }

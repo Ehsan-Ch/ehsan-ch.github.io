@@ -349,6 +349,9 @@
           },
           "tools": {
             "$ref": "#/definitions/toolNames"
+          },
+          "inCurrentCV": {
+            "type": "boolean"
           }
         },
         "required": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "profileId": "ehsan-cheraghi",
-  "profileHash": "9a4a7762636a4c25a298885739597e83b546bb5a1ff7100a412b69de34e4dda1",
+  "profileHash": "e1d83edf58f94f976ddc9062204cbbfdd21b4c1e6b1f2881762a6c32eb9abbac",
   "snapshotTime": "2026-12-01T23:38:00Z",
   "publicRepositories": 67,
   "featured": [
@@ -15,7 +15,6 @@
   "cv": [],
   "completeLocales": [
     "en",
-    "es",
     "fa",
     "da"
   ]

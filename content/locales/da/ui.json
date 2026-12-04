@@ -76,13 +76,14 @@
   "downloadCV": "Hent CV",
   "cvLanguage": "CV-sprog",
   "notFound": "Siden blev ikke fundet",
-  "seoHome": "Maskinlæring, Python og ingeniørprojekter af Ehsan Cheraghi i København.",
+  "seoHome": "Projekter inden for maskinlæring, kunstig intelligens og softwareudvikling af Ehsan Cheraghi i Danmark.",
   "seoArchive": "Udforsk projekter inden for energiprognoser, robotteknologi, computersyn og softwareudvikling.",
   "approach": "Sådan arbejder jeg",
   "approachText": "Start med en basismodel, test på tilbageholdte data, og offentliggør begrænsningerne sammen med resultaterne.",
-  "cvResearch": "Udvalgte forskningsprojekter",
+  "cvResearch": "Udvalgte tekniske projekter",
   "cvMethods": "Faglige metoder",
   "cvLanguages": "Sprogkundskaber",
-  "cvFreelance": "Freelanceopgaver på kontrakt",
-  "cvResearchContext": "Et udvalg fra oktober 2026 af mine egne forsknings- og læringsprojekter gennemført med hjælp fra kunstig intelligens."
+  "cvFreelance": "Erhvervserfaring",
+  "cvResearchContext": "Selvstændige forsknings- og ingeniørprojekter fra mit internationale CV for 2026, gennemført med hjælp fra kunstig intelligens. Resultaterne beskriver de dokumenterede forsøg.",
+  "cvEarlierSelection": "Fra en tidligere udgave af mit CV"
 }
