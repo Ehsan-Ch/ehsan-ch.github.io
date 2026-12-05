@@ -1,0 +1,508 @@
+{
+  "observedUTC": "2026-12-04T12:22:40.593449+00:00",
+  "sourceCommit": "11c963f81368bd925559458ea228c65bb4b2f3ac",
+  "publicDeploymentCommit": "8ec9d284c8a2e968f037a02ae605a706ea30a4e6",
+  "siteURL": "https://amnakhan1323.github.io/Portfolio/",
+  "transport": "Live HTTPS via the host trust store. Source assets byte-checked against the published GitHub Pages commit.",
+  "assetCount": 83,
+  "assets": {
+    "https://amnakhan1323.github.io/Portfolio/": {
+      "bytes": 504,
+      "sha256": "b7a7002b931ace66aa13ee1f1cd4b32668fe546109481b4cd354ee3c0bc15c0e",
+      "gitBlob": "0d8a1ecc0f4a2bcb49f671d0884de91fd87bcfff",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/index-xjAQEXTB.css": {
+      "bytes": 33099,
+      "sha256": "973e758fc22e4c6e2ce290a4c3659445e9106fd592216c961bba7778884867b2",
+      "gitBlob": "9960a5a50fb21d8813135b7a0bf01a2111699188",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/index-W04TJUjF.js": {
+      "bytes": 1239372,
+      "sha256": "bbe345f7e9ab1856c3e0c2285f810b42833b9bf070e859a231718311206503a2",
+      "gitBlob": "c67dcc0fa9a21abac1e77a41d18e97d36ab02187",
+      "kind": "verified Git blob"
+    },
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap": {
+      "bytes": 10910,
+      "sha256": "43bcc028f371898b6a332687f48b3aadd7a5680b3c8c24fc2747b8802fb65c0e",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap": {
+      "bytes": 17297,
+      "sha256": "0224dbec0900cefb2ec0ac8eaa64c616105165fb1c79d301d9fe465bb7cd2b20",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/backend-eJbiv30d.png": {
+      "bytes": 27442,
+      "sha256": "cba85aea70199f2e179ea7579a35ad2e940b377a5ec3503428c2842901906cee",
+      "gitBlob": "b5368437aecf965deb08f062b5ffea03953f4658",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/logo-aoi9t5cW.png": {
+      "bytes": 42140,
+      "sha256": "2bfb7f5ef9450278cf0e9968a540607ae953c6e1df80fd6dd75a0bde03755dd8",
+      "gitBlob": "427d56900f5c09f20a4a66598cef36e2d1dbe661",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/web-2Xs7v1YF.png": {
+      "bytes": 54470,
+      "sha256": "e53e8becbdbe8a26ddb44605989e83fada4af6f54964ecdb6ac8d95e106629d7",
+      "gitBlob": "6539384d74f38633013de58e7747c680fabbd716",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/mobile-nsCxKNJ2.png": {
+      "bytes": 21539,
+      "sha256": "3e7128c2893315b9114ead5ed06f12fd22c70a38db2aa30ea8f4f5e1c7ff9ea5",
+      "gitBlob": "39ab1ee33ce3ce4182c2ba33dc4922902adeaaf7",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/creator-Kxn6XPAS.png": {
+      "bytes": 20508,
+      "sha256": "9359a6bac7c475eb4818414c5fd35df9b34ebc8836d3637ac76c850cac38f463",
+      "gitBlob": "eec4368753090da8825c92a6bca55da4bf8a6b4d",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/ncratleos-VIK9DUCa.png": {
+      "bytes": 76663,
+      "sha256": "9655f0b75f94d13cd56149744502d38bf4193c90c626448c8ed78afb1618c0c9",
+      "gitBlob": "76e573bda6677db4852145858a7d8f7e454eb22b",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/herobg-SogpARU-.png": {
+      "bytes": 683384,
+      "sha256": "9853bd8004b014ba119eb5ca87506d431da03620b77f553dde3e2055666739df",
+      "gitBlob": "b3ffb7914a0f1b4d7e5c121d2ae531c96ec5129b",
+      "kind": "verified Git blob"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFQ.woff2": {
+      "bytes": 7824,
+      "sha256": "60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2": {
+      "bytes": 7816,
+      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2": {
+      "bytes": 7884,
+      "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2": {
+      "bytes": 7748,
+      "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1xlFQ.woff2": {
+      "bytes": 7632,
+      "sha256": "17ea10196a490a8d3b8da162c7d4af9c301c5229f70af90dad6fa33eb951d83f",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2": {
+      "bytes": 8000,
+      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "gitBlob": null,
+      "kind": "stylesheet or font"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/tailwind-i0ent8iN.png": {
+      "bytes": 5242,
+      "sha256": "6ece120df6ec981010010175506151b95f906ef8dc65972be0fd641b9f350d80",
+      "gitBlob": "ed3981fc8c6fd4b7f908c80d9f43c1078a16036d",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/nexusai-VE_9Kaad.svg": {
+      "bytes": 10932,
+      "sha256": "8edbcf9972a67582c7bf266ab5c75eaedb98c01d29135acd5b9baad8036059df",
+      "gitBlob": "da3850cd3c18d09a7d66b9c8a48fb7ed27d79806",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/nodejs-cOREf0jI.png": {
+      "bytes": 4580,
+      "sha256": "e0130c568f2b55154a8fc78669db4719c06f64f664a74918339311c74ec98a14",
+      "gitBlob": "c6913097355dae5db54f6630e2bc61cbe1b06458",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/coderise-BdpImotO.svg": {
+      "bytes": 7122,
+      "sha256": "4a5f86c75d008d9c5700114d72378017d801d051407ac136233ed240c7b6d96e",
+      "gitBlob": "dae54707b29db001653dbc5ba13d8deb1efd2da5",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/docker-60Ckme38.png": {
+      "bytes": 5486,
+      "sha256": "602a695af7d8853bcfd589875d34e2949bfc5fefdf8f5648566b77af9da69f6b",
+      "gitBlob": "c3493442422ad79e563c1b26de39bc8ac2933fd7",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/sentinel-mrr9qPhG.svg": {
+      "bytes": 14458,
+      "sha256": "c1e9811869340bb47fd69d50120f94e5dfd4f20d25ab2d682752f37777df296b",
+      "gitBlob": "641bc0fba2daebde6b66a095480cdc61825a081b",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/planet/scene.gltf": {
+      "bytes": 9690,
+      "sha256": "703db1e2a2a70744febc46884067b072ee4c7212a958b9b017305bba0cf98350",
+      "gitBlob": "5b02147812a8357cc2728809526af92741898fb3",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/github-IexgpGUD.png": {
+      "bytes": 8773,
+      "sha256": "ee2344e6cc9dad62639cc5d07a4bd251d81eeb5406cbcbf27e90c9e8d359121d",
+      "gitBlob": "ec6777af4395f66f6d955cc87080b4566fc624c1",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/assets/redux-mW_zk5hm.png": {
+      "bytes": 5625,
+      "sha256": "07db265e64d470238ba58eca73a75e68f529b1d954adc88a8e334dea4a996a6c",
+      "gitBlob": "d5c718195749d2bee1317ad4838cd4bf741428e1",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/scene.gltf": {
+      "bytes": 1699391,
+      "sha256": "99ea3d2b63d494d85068231ae12592d96eea649496f42ec45de239698e624f2f",
+      "gitBlob": "821befd9bd06b4ba716eeab242188178e6bcf46d",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_1_baseColor.jpeg": {
+      "bytes": 56320,
+      "sha256": "e3ca1cf23d6926a5bfe50578fbc11715b8876659cfe8537ce31dd2b6d39da20a",
+      "gitBlob": "5351e1a037deb7439f74f05fb49ac153190cf102",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_0_baseColor.png": {
+      "bytes": 28422,
+      "sha256": "974c5cbe40fcbf4634ed06ae1c8163f1482273ce421a8d54b918422401146a37",
+      "gitBlob": "f8e37e2b03e40246eca6724a5d720c99de2bed9e",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_2_baseColor.jpeg": {
+      "bytes": 388571,
+      "sha256": "f7c963edf64f081d49769de992544ae24fbc84e05d11ef25f9f5451da69ab369",
+      "gitBlob": "c9775eff9a4e0b52a18c2a94e070d3be124f4bae",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_baseColor.png": {
+      "bytes": 562994,
+      "sha256": "4584a25d385fd59182587314265c7ac8fa9b160386301bca7c1ea042c0e4e8c4",
+      "gitBlob": "f62313df88052c70ea1539322d61924a70be6e28",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_4_baseColor.png": {
+      "bytes": 19468,
+      "sha256": "274e6fb530f1c58d0817cca36cfbae9a68c13e5c58605f569ec0c4d609746575",
+      "gitBlob": "c15b9e39e1d206a6f1014c6bcba520049044598e",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/planet/textures/Planet_baseColor.png": {
+      "bytes": 627053,
+      "sha256": "16cadcc7ee5026007eb73f5acb11b1f83ccb6f11b42a66017363cc0d8d7770cc",
+      "gitBlob": "1f69ec6b6436003dc53ae63bd534cc660d9afc4e",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_3_baseColor.png": {
+      "bytes": 104413,
+      "sha256": "ce0f58f181be8f8daa6bc7e856177ca3475b1bf1195826aae1cdab0d521ed22a",
+      "gitBlob": "c366d75f301cde83216502bd6f0926542a3d0979",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/scene.bin": {
+      "bytes": 4282040,
+      "sha256": "0fd29a4f649f012be2ea374da99d942acacdfee758cc8c66c78f0c3752d1a276",
+      "gitBlob": "733e73789eb3fdb5b03bd7c94cf660cfe6de8e28",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/planet/scene.bin": {
+      "bytes": 1649176,
+      "sha256": "ac5660916025fb3045d974bcc12261328a7dcaaa8e86ab6a1f1dd97ead4e890d",
+      "gitBlob": "ea53ab9cd73afd7c16dea6b3db4ccde9673225ff",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/planet/textures/Clouds_baseColor.png": {
+      "bytes": 730186,
+      "sha256": "2c854d34f61e078db4403e9a657a5260dd5a72d0a13f513d885014361a2bcf30",
+      "gitBlob": "314be79cadb73bae55c87a6c7d09f91b50a659f6",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material_baseColor.jpeg": {
+      "bytes": 2770617,
+      "sha256": "61dfad9f8386d0cf8af0fca4e018df559a8423895f707d4a3e5fdf073d068bc3",
+      "gitBlob": "9d237e2589b12a587b6fcb5dacd80daf6981bda6",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material_metallicRoughness.png": {
+      "bytes": 654920,
+      "sha256": "ab8ed00fecfce6d9a0b28fb6ad670e0da242a0eb34147f80974e5e525283d128",
+      "gitBlob": "415231ea6570716db213b0a649b9686633eb984c",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_11_baseColor.png": {
+      "bytes": 912,
+      "sha256": "b54ba8e1401935ddd8ed61eb0cbd1704caca785f80cfa881eb727eba2f495131",
+      "gitBlob": "756b35aa0332229c9e2a845a804ef2d33757dfea",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.023_baseColor.jpeg": {
+      "bytes": 6432,
+      "sha256": "b677ec80132c165923d898351462327a94aa60a4acb50d6620336dd7ad47107c",
+      "gitBlob": "cbf5b0f60cee3cec70d714e49266f33ab844874f",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_4_emissive.png": {
+      "bytes": 14481,
+      "sha256": "eeb0a834e663f5592a3799c1baeadfaa5af9f40f913dc2f9256072b7ebba77f1",
+      "gitBlob": "fe36feaecca14ab7230397920661f2927ee28fab",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_10_baseColor.jpeg": {
+      "bytes": 17405,
+      "sha256": "77c1da764f8aa55a43f2eaace88d3e6ca1a9924530f5157a02b4ca8525f72456",
+      "gitBlob": "45f5aed2a612ad3e7697a685ff9bcd926d838c89",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_9_emissive.png": {
+      "bytes": 11370,
+      "sha256": "a9fc7cc049027854077a81152bdc67de5d20a42e7f604611dfaa2e00ce2fbcf9",
+      "gitBlob": "c92cd41134d4c3b3589ffa2d608d0e8c468eea05",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_12_baseColor.jpeg": {
+      "bytes": 40109,
+      "sha256": "8dbab64b8f7d46e83cfb8ca2e480daf83b715906cb5d6ba47a1b9cbe95ee352f",
+      "gitBlob": "70dfd94ed3328a15e8c74fb8f9d5c183f1b78738",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_8_baseColor.png": {
+      "bytes": 79689,
+      "sha256": "ae9c9bab419cefee819f4890d2df40627f11604804c6a7d6b3e919550d0c1ba8",
+      "gitBlob": "a1ee54661269dd29410390ab3f9618fb533a4bcf",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.024_baseColor.jpeg": {
+      "bytes": 22620,
+      "sha256": "4650b843c5b44719cbe43bba92f553265cb78bc3ded54e668ad650e5fb5af198",
+      "gitBlob": "aad1975888403b1638d4958e66b7754f6ed9b7c2",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_9_baseColor.png": {
+      "bytes": 14568,
+      "sha256": "1c70df6bbd0c28c1c72b7f55d5bd5f97ed287b2050320a08d052a5750dcedc52",
+      "gitBlob": "a0b8aa1cc0cbed730013e3902ffefcae1a768858",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_5_baseColor.png": {
+      "bytes": 194615,
+      "sha256": "6e6e3ca6732f82b8988934a7c784de59d3c508f63e08d49af95d8dd44bff82a8",
+      "gitBlob": "8f380f83136ddbc403221f4ea7f2e78c4607d159",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_6_baseColor.png": {
+      "bytes": 11412,
+      "sha256": "773d3f7318620af727f14a22926ae4f66667262f454c82eb663faa032236569d",
+      "gitBlob": "d05a7cc39c716ce9b0e98013ab4a72ddc6ad9c3d",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_7_baseColor.png": {
+      "bytes": 92110,
+      "sha256": "0b134946b541ad9242eab400a592a51656b3cec41a321a810de7d2c08621e0b2",
+      "gitBlob": "c857a06b548f3816eb36209c64a3aba4cf36c6d7",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_14_baseColor.png": {
+      "bytes": 1846,
+      "sha256": "22ad62fa0b7c3e7f82ea4f3da9624ed211d39f6f27379989a48d0dde05c274d0",
+      "gitBlob": "76bdcfac6f32412e8c689994cc725b1d849e9e7a",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_18_baseColor.png": {
+      "bytes": 171721,
+      "sha256": "3f68042f27128f07d62b16170a9737ea2fe0278db785c0c7753c6c400e54557e",
+      "gitBlob": "f8639fd161fb9d4aecc4803adfcada312343a49f",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_17_baseColor.png": {
+      "bytes": 310722,
+      "sha256": "ffc53e162fd2e0c8b5d0a079d6c48cf90d4e33fcfd3e8a3e31a90bfefcf67511",
+      "gitBlob": "17ff47b17a85fc2eeee158b2219753c8910eadfa",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_19_baseColor.png": {
+      "bytes": 24050,
+      "sha256": "fc4406c3ba2f1998e4fc32d00d98b3e84de034194105e2c3e341a12efa3adaa9",
+      "gitBlob": "40618867cf4966d1060893ac3e4ce18188f13279",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_16_baseColor.png": {
+      "bytes": 225697,
+      "sha256": "e321c091af77c0b227cb6e670377a78b6bc4b773f33e105d0746f3c1b8b12c69",
+      "gitBlob": "e821e5760739ccbc0f35add4fcad793c83948721",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_13_baseColor.png": {
+      "bytes": 237565,
+      "sha256": "82d9682ea558a789bc3cde318429e2d4fa6b33a30909f19db32abfb4dbab282d",
+      "gitBlob": "af1bf0f454fd90fe1bbb8e7a47d4f6827c4d1835",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_23_baseColor.png": {
+      "bytes": 169776,
+      "sha256": "2ce9a1663d997959ccf17b5f85d757cb9ed4daaffc730c07a3b2b0516c6dcd68",
+      "gitBlob": "0ab62a5b08d9f27db38401ba8d9415f3c273dd9e",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_21_baseColor.png": {
+      "bytes": 170305,
+      "sha256": "7d9c3e6d8a8b0252413ee25665959a68ada0f20911ea708598cf3172c7884f1e",
+      "gitBlob": "2ef7ea3214a621aeac76ae3f076d4e32ae3b23de",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_20_baseColor.png": {
+      "bytes": 25147,
+      "sha256": "99606da00542929793fd67c379d050bb059d6284116a2420bcecbdec2bc6564a",
+      "gitBlob": "5c93dbcce3fa09453aa72cd4edc2f8138032c4de",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_22_baseColor.png": {
+      "bytes": 50343,
+      "sha256": "d1775d2ba183bfeebc23d672af0e0ada1c1361e784776ead4c5b13c72768d861",
+      "gitBlob": "207a4e008d81656241a35d6e3a89cd209145b19f",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_15_baseColor.png": {
+      "bytes": 103817,
+      "sha256": "043546ff6f1c8b9cfe2b97adecc8a3e93b6c0f4eea3499383b82b55ea4bba539",
+      "gitBlob": "e0b0853d3c49199435ccb4f44a836db849a4f2d5",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_18_emissive.png": {
+      "bytes": 134838,
+      "sha256": "2b66985fc29700d1241797b2e0882b256bfce621ca30e5b54e2bc3c5a9e4797e",
+      "gitBlob": "f34e6271fca2b961d20700894706be61ddfeb13c",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.002_baseColor.png": {
+      "bytes": 229,
+      "sha256": "9af7544b97d876cf5069ba65a97da9fd0314374c21f0e67262f4803bde1dd047",
+      "gitBlob": "2382787e0ede9f7e5cadd0389187e7fc261a4511",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_24_emissive.png": {
+      "bytes": 2525,
+      "sha256": "948897d29dcf8080f75f5ca9285cf132644903774bfa004bdb533a19933bb16e",
+      "gitBlob": "42bd4c0a6fcb1fb89303d694763226753bd8dc05",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_28_baseColor.png": {
+      "bytes": 10927,
+      "sha256": "13301eb62714bb2371b0be69778330a4b6ffec5bf1ad85299c8c63de3addfefb",
+      "gitBlob": "98fccf49f5d47db819d0157a219a1f4530a9af31",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_24_baseColor.png": {
+      "bytes": 3487,
+      "sha256": "b339970d9f8d670b8002dca6434a19d1336b2da91b826aa1d46e01c736804ea2",
+      "gitBlob": "5ab4901b8d2c7d1d47daef4a9782b573e123e139",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_32_baseColor.jpeg": {
+      "bytes": 1824,
+      "sha256": "1c4bc10a7a9c8c0f811e028df15fc9298ea67595d29805b94585d8f8c6d7177c",
+      "gitBlob": "c138063b7656f688f7ea612c78d8be27f56bbee4",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_27_emissive.png": {
+      "bytes": 127231,
+      "sha256": "4f3e558ca80bcecc92eb166fb8918dc5d120eaa66ec06adc55ae9751b28f694b",
+      "gitBlob": "469509b387eb51776b01e5c9b9f9cb7cb7190fee",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_31_baseColor.png": {
+      "bytes": 10236,
+      "sha256": "07dbd0fd85a096c9a64d0f3c7689edb6f13ffdcf289b4848dba03ff838f1fc2b",
+      "gitBlob": "8dc669b9811be734ac38d9e8ab692d66aab35c14",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_27_baseColor.png": {
+      "bytes": 150126,
+      "sha256": "35c716f1d475d7dd9e32ed765bc9d818e6fce286f514f79031b6126d6b0fc4ed",
+      "gitBlob": "9879609399f30856da307e1d185134eaee0902cf",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_30_baseColor.png": {
+      "bytes": 290053,
+      "sha256": "0c5c5c34265a9d3ea63dd633980c2d4155f7f652621fe51ea69d080dca846704",
+      "gitBlob": "840fd1b71c36ebf9e5aca6bf7d3331bb5f19d3a5",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_29_baseColor.png": {
+      "bytes": 9882,
+      "sha256": "a29e8391c1eb0b275ed2e781464e2c6c0748d9707bfa63548f736dba2b00318b",
+      "gitBlob": "9eddddd0c2689928b127e564c7545f49947bb60c",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_26_baseColor.png": {
+      "bytes": 150697,
+      "sha256": "2c171229deb037b391095a651a606bf4fca714f6b27104c2ac1dc6ffa21afc40",
+      "gitBlob": "7b06ef0f4dfee16cff9f3b24d0195972c0a9907e",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_25_baseColor.jpeg": {
+      "bytes": 1650591,
+      "sha256": "28a5cb4585e49736700ed427a4727bb79757ce033c1857ee2026408b61b7203f",
+      "gitBlob": "bb6a53f692435c7b4d7129b748811cc3a6abc7aa",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_35_baseColor.png": {
+      "bytes": 99,
+      "sha256": "9a125007980b0c65233feabb90e9cf58498cbb24de74677b49918cbcec350f63",
+      "gitBlob": "4d856bbfb0c371f0436f6cb0ff138da70469ddda",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Tasten_2_baseColor.jpeg": {
+      "bytes": 21334,
+      "sha256": "7361fe2a59683355261c8995d6fe79e72e322716edae602c5da8bcd6cdf20604",
+      "gitBlob": "0703271072a5daf9172a553f6a09e3ab1a267a1c",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_36_baseColor.jpeg": {
+      "bytes": 47459,
+      "sha256": "4dc740f5485bef9460c3bea025d2201a8a0ca46a21a23c736928bc6b6e018f4b",
+      "gitBlob": "817377abf6f213f628a75f777e63f73dca5eaaeb",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_33_baseColor.png": {
+      "bytes": 99,
+      "sha256": "3b984f5de2ed2c5101dff69c30bf94e22507927106c56006697c6250c18db6da",
+      "gitBlob": "bb0742e7616cd2a8950a545f3346e84796cda24c",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_40_baseColor.png": {
+      "bytes": 19300,
+      "sha256": "e529485b4bc3be38ea90dfbdf50172bfe60f4ae32f97ebef99a58f838a3b7007",
+      "gitBlob": "e536cfe01e2a60efa3cdccd2bceeffc873b1b6fa",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_34_baseColor.jpeg": {
+      "bytes": 97171,
+      "sha256": "ff25201bdeae644f0f88a89531b6624a593d4d72ededc7b841fd3a6568d3e412",
+      "gitBlob": "2daf7d2d04c09430a93579adeb325765d4a60353",
+      "kind": "verified Git blob"
+    },
+    "https://amnakhan1323.github.io/Portfolio/desktop_pc/textures/Material.074_39_baseColor.jpeg": {
+      "bytes": 40284,
+      "sha256": "b793af92a7cb81700f8f179703173b8a742434e4601a1b7d7732a759a8af47da",
+      "gitBlob": "a03591583176283b667c545486837296d35e5df7",
+      "kind": "verified Git blob"
+    }
+  }
+}

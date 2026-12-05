@@ -1,0 +1,20 @@
+{
+  "baseModelSHA256": "2662f7b26990df69e9755156bff54d354aa54ae77f81c219270cdb5ab3e03695",
+  "adaptedModelSHA256": "dc8d09fd1f57903c13883c13c6ac81cb1571d0905ff279712b7f6b235f114eaf",
+  "originalImageCount": 51,
+  "freshImageCount": 51,
+  "sharedImageHashes": 0,
+  "unchangedGeometryStreamSHA256": [
+    "229bdaf29cfa5a17c7a2c0702f0220d58880886bf454b29ff6a1c841aefa0489",
+    "f05b1d2fc1f54e0ce6da6f093f20477a0a5f38947523464392f08ef9ae7c37c1",
+    "9d2b4d373b567b04bc229c3a6787d9633a8ba74a062679d527d0ab47a895b838",
+    "5179f40c2c053ada8e62c56d2491b6348a1c80acc680f2702c4a954c11814494"
+  ],
+  "bytes": 794468,
+  "posterSHA256": "a1a50bd833d61663c2141a17c41c620a207b6ff840c71440c38e403a5d59b0a0",
+  "posterDimensions": [
+    1400,
+    875
+  ],
+  "posterTool": "Blender 4.3.2, Cycles CPU, 6 samples"
+}

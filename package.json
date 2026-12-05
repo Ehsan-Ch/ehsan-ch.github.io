@@ -1,0 +1,43 @@
+{
+  "name": "ehsan-engineering-portfolio",
+  "version": "2.0.0-dev",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "content:validate": "node scripts/manage.mjs validate",
+    "content:update-cv": "node scripts/manage.mjs update-cv",
+    "content:diff": "node scripts/manage.mjs diff",
+    "content:policy": "node scripts/manage.mjs policy",
+    "projects:sync": "node scripts/sync.mjs",
+    "i18n:status": "node scripts/manage.mjs status",
+    "i18n:queue": "node scripts/manage.mjs queue",
+    "i18n:validate": "node scripts/manage.mjs translations",
+    "test": "node --test tests/*.test.mjs",
+    "test:content": "node --test tests/maintenance.test.mjs",
+    "test:visual": "node tests/browser.mjs",
+    "lint": "node scripts/check-source.mjs",
+    "typecheck": "tsc --noEmit",
+    "release:check": "node scripts/manage.mjs release"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.161.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "22.20.7",
+    "@types/react": "18.3.32",
+    "@types/react-dom": "18.3.7",
+    "playwright-core": "1.65.2",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

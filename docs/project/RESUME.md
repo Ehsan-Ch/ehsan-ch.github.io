@@ -1,0 +1,5 @@
+# Resume the 3D portfolio
+
+Continue on `redesign-3d-portfolio`. The selected international CV is the source for five roles and 14 current project selections. English, Persian, Danish and Spanish are current for all 365 fields. Run `npm run i18n:status` to get live counts. The build produces 7,200 static routes, including all 67 public project detail pages in each of 100 languages. Incomplete editions label the English fallback and request no indexing.
+
+The runnable app, locally licensed models, notices and reference measurements are in this checkpoint. `npm run build`, `npm test` (9/9), content and translation validation, lint and type checking passed. The previous browser run covered 200 locale/viewport combinations and zero Axe findings on three pages. The explicit no-WebGL case and responsive measurements are being rerun after adjusting the test harness. Next run the section 17 maintenance scenarios, add the bilingual guide and review-only CI, and finish the open locale and design checks. See `TASKS.md` and `TEST_REPORT.md` for release gates. Production requires separate owner approval.
