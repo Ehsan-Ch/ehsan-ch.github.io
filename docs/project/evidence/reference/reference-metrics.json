@@ -1,0 +1,272 @@
+{
+  "utc": "2026-12-04T12:21:54.289109+00:00",
+  "uri": "https://amnakhan1323.github.io/Portfolio/",
+  "browser": "158.0.8127.0",
+  "httpStatus": 200,
+  "errors": [],
+  "measurements": [
+    {
+      "heading": {
+        "x": 424,
+        "y": 128,
+        "w": 831,
+        "h": 98,
+        "font": "80px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 76,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "canvases": 15,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "sections": [
+        "",
+        "about",
+        "work",
+        "tech",
+        "",
+        "achievements",
+        "contact"
+      ],
+      "modelCanvas": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "route": "/Portfolio/",
+      "lang": "en",
+      "overflow": false,
+      "fontLoaded": true,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "bytes": 113686,
+      "sha256": "bae1e320de6f4e1e17e38e2134c2fbf38c00a8186c1f28c327f987abfaa0cb60"
+    },
+    {
+      "heading": {
+        "x": 184,
+        "y": 128,
+        "w": 831,
+        "h": 98,
+        "font": "80px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 76,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "canvases": 15,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "sections": [
+        "",
+        "about",
+        "work",
+        "tech",
+        "",
+        "achievements",
+        "contact"
+      ],
+      "modelCanvas": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "route": "/Portfolio/",
+      "lang": "en",
+      "overflow": false,
+      "fontLoaded": true,
+      "viewport": [
+        1440,
+        900
+      ],
+      "bytes": 83562,
+      "sha256": "38e2bad7d3efbc0e16f571ab7ef000fc401e37ec7914ba0cb7e988b59072d02a"
+    },
+    {
+      "heading": {
+        "x": 104,
+        "y": 128,
+        "w": 831,
+        "h": 98,
+        "font": "80px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 76,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "canvases": 15,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "sections": [
+        "",
+        "about",
+        "work",
+        "tech",
+        "",
+        "achievements",
+        "contact"
+      ],
+      "modelCanvas": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "route": "/Portfolio/",
+      "lang": "en",
+      "overflow": false,
+      "fontLoaded": true,
+      "viewport": [
+        1280,
+        720
+      ],
+      "bytes": 91050,
+      "sha256": "25d1626384303e7dc7b6dd1383431fb9fa49d65a6317488c6be95f1e36cc83bd"
+    },
+    {
+      "heading": {
+        "x": 104,
+        "y": 128,
+        "w": 600,
+        "h": 90,
+        "font": "60px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 88,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "canvases": 15,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 1024,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "sections": [
+        "",
+        "about",
+        "work",
+        "tech",
+        "",
+        "achievements",
+        "contact"
+      ],
+      "modelCanvas": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 1024,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "route": "/Portfolio/",
+      "lang": "en",
+      "overflow": false,
+      "fontLoaded": true,
+      "viewport": [
+        768,
+        1024
+      ],
+      "bytes": 60046,
+      "sha256": "1bcc87f979ae306367c15731cced1faf95e088bd5088bca705bad7b49f93e609"
+    },
+    {
+      "heading": {
+        "x": 64,
+        "y": 128,
+        "w": 302,
+        "h": 120,
+        "font": "40px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "nav": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 76,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "canvases": 14,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844,
+        "font": "16px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "sections": [
+        "",
+        "about",
+        "work",
+        "tech",
+        "",
+        "achievements",
+        "contact"
+      ],
+      "modelCanvas": null,
+      "route": "/Portfolio/",
+      "lang": "en",
+      "overflow": false,
+      "fontLoaded": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "bytes": 18510,
+      "sha256": "3d8826db1e3a4e7159f4c7fc8703bfa5f61ba6c4c38777e5a506f3f5bb4022bd"
+    }
+  ]
+}

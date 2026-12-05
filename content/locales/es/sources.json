@@ -310,8 +310,8 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "ui.seoHome": {
-    "hash": "49474d5c23d62d689f1f62415c560cbe431305509f76723ec3c2b063be848d5d",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "66e11f51aceb22929f56e3037c29ebf970199fa12b9db52cfaf259b5a231173f",
+    "review": "machine-assisted"
   },
   "ui.seoArchive": {
     "hash": "e6eb69cf954ec2548792cd8a48e39c23a6bda956544acc5a65458856d92a8f13",
@@ -326,20 +326,20 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.title": {
-    "hash": "e686ac66bee184024ed3684c96412d2f441cf026a7fc544abeabd8a11e4b37ac",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "e0685536d826aa977f007cc94a304b7b61421d49ff597fb98d76bff698dbcd16",
+    "review": "machine-assisted"
   },
   "profile.location": {
-    "hash": "2946afb8bfdb5e0d4df86bf47846dceb23ebdca5610e3cdb083b522fae418a0f",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "c527097577600a6726de99bd6f555fbfaf214da9b7d127d7dd4a807927422b98",
+    "review": "machine-assisted"
   },
   "profile.intro": {
-    "hash": "7174e0f5277a0f34b5d6cc761d3564b0b0c1269cc992ad4ac2871271154ba387",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "e02501cefcc485b7d5bc1e4c195afde22cd3c9c2f21406e266bee085371cb86a",
+    "review": "machine-assisted"
   },
   "profile.summary": {
-    "hash": "7f1f6fe7a12dcf102b5cec76f67222b0fb2a15784fdf5aff40de30f305b16280",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "ba6f720686fd2767c6a6ee545b4744d6c7b46a8e8b5a2f5aa021fed1078ee34d",
+    "review": "machine-assisted"
   },
   "profile.expertise.learning.title": {
     "hash": "701abbf0a06f402334289fa46f9882f97597e422fe4ce5107048eba4ed47a8d3",
@@ -1214,8 +1214,8 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "ui.cvResearch": {
-    "hash": "acb632bd910f338906170f88e6efb62a677b0a2e18944d153456ea63e637edb1",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "2585cc9aa72daa035dab703fc1e5e824b60baf0784486f9f10311b5e92fa19b0",
+    "review": "machine-assisted"
   },
   "ui.cvMethods": {
     "hash": "e3e35c66eb7e0418a77f92fb1ee6eabff4990a7321a5b8691d6e81e4d3faa821",
@@ -1226,12 +1226,12 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "ui.cvFreelance": {
-    "hash": "d25f833e432357304db7d2e094f3b386171112ad5ee0b84f9bbbf7b8f9d33071",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "73a5e6278117893a90d009421d734ad0ac08f6812dc203640247ab03326c3b75",
+    "review": "machine-assisted"
   },
   "ui.cvResearchContext": {
-    "hash": "77d45ed8fbe63df85f2e4f66a4a8f183aa9934f2affe69caf235bba1c723088f",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "2e830b6d2481983190efa23651743fc3b84b0aa3d0936c09f288f1e0427ce209",
+    "review": "machine-assisted"
   },
   "profile.experience.el-robot.points.navigation.text": {
     "hash": "8ece12cad18bf77b8310295348f9f4080a0034bcd263b4bb8af97d61a6475fb4",
@@ -1286,12 +1286,12 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.methods.evaluation.text": {
-    "hash": "0855bbbb4561bd407fd94d0a189db4f906959d27e0bd7db9822de666ab0ae4f5",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "bf88550908136128d7d1587d936496bf18817264f03c1599b1608cd0186a32d2",
+    "review": "machine-assisted"
   },
   "profile.methods.retrieval.text": {
-    "hash": "fc93255b85e83bd796443640455eb1ebaf098ff85d82d371cb41b4c14065c5d5",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "929794997b464f810b012f7c45200e6fa148005de8a7c30d1c510f4b63710c65",
+    "review": "machine-assisted"
   },
   "profile.languages.fa.text": {
     "hash": "8d4312f0401f2d9198d3bd166f5151394fe5b83cbf4c04fed49eaa771d98af9b",
@@ -1306,36 +1306,36 @@
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.languages.en.text": {
-    "hash": "01c5985e348afe1ab27c9e3f531654c4554906787c9e3f4b2aa4650843c51adb",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "06e15da389c1eb0bf33baf0a2d428f541045d32f01ab11b0d65981625bd03899",
+    "review": "machine-assisted"
   },
   "profile.languages.da.text": {
-    "hash": "044af7cfd2b9e8dd1b57ebd6a4b89070137f8a8c4608a14a2bedca3b202a0480",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "d97bbb30930667db99b0554d5920116f81b43b0a002df72c51efebd951b1400b",
+    "review": "machine-assisted"
   },
   "profile.selectedResearch.power-forecast.title": {
     "hash": "8cb6b98c807646aa4bf07b6d38f466acc0b9bbc4d2e0a49a76a5d995a5a09aed",
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.selectedResearch.power-forecast.text": {
-    "hash": "e0dd5621d50d7db97c7de869f803eb36c529a959d0eb7d79d1bc1cf16e2c8e7a",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "e59db5afabed97e241a55e1a350a1a9d116387906148a967d374049c75cc9cba",
+    "review": "machine-assisted"
   },
   "profile.selectedResearch.pedestrian-motion.title": {
     "hash": "75de1d6a6d33d17b04368cc00369ceab4a1c9b38ddef98a3211e36c9877961b4",
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.selectedResearch.pedestrian-motion.text": {
-    "hash": "648a9e0f0be03b9df2ca3dd302bd147958ea2a222124e93ec95b76530ecbbe3c",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "569f22eabf87b5f01f6307ccfaee87bcb36aeb02d9cfec8f9af6888d3e9cc492",
+    "review": "machine-assisted"
   },
   "profile.selectedResearch.hand-replication.title": {
     "hash": "063cf62e3f9d3ed96553f4703fa3ded87a31c87fb495b65fbe3e2274f80d2436",
     "review": "machine-assisted editorial review against the English source"
   },
   "profile.selectedResearch.hand-replication.text": {
-    "hash": "dd813b22b3d2642583c5b39eb5932a6140fc33638ae2124bc7bd710a47dc3d06",
-    "review": "machine-assisted editorial review against the English source"
+    "hash": "ddf594a3698ea55cf4fe22ef0e9726051e14e84d46492a0c1a45831e474d144e",
+    "review": "machine-assisted"
   },
   "profile.selectedResearch.failure-cost.title": {
     "hash": "540748906e85b14efe2b8dd7db9e178222c83bb0a5dfd4cce6ba1b55384ffc0d",
@@ -1360,5 +1360,105 @@
   "profile.selectedResearch.llm-evidence.text": {
     "hash": "d1972997e751f590b50399d2024f719d4b7c22de097ec9286e965cf63bc360cc",
     "review": "machine-assisted editorial review against the English source"
+  },
+  "profile.experience.independent-freelancer.role": {
+    "hash": "4326e375c2b9bbb193768da4402a86b0b3e332e1d0eeae783af296e7d9af990b",
+    "review": "machine-assisted"
+  },
+  "profile.experience.independent-freelancer.summary": {
+    "hash": "ae1b8c194843e7456ad4896aa5ba71ba20c76ef93ed33c311512ae5528555285",
+    "review": "machine-assisted"
+  },
+  "profile.methods.robotics-control.text": {
+    "hash": "7e2192054ab427444dcdef81788689a5fd0e11a6731ec038a23d8c3d29c4164b",
+    "review": "machine-assisted"
+  },
+  "profile.methods.software-data.text": {
+    "hash": "69bfa8922a12792c3160754cfa477f408f2d1b8652167df2c9a8c989bd7c15f5",
+    "review": "machine-assisted"
+  },
+  "profile.methods.project-tools.text": {
+    "hash": "23b79c86b2212b51b74af75da536713e0b64fc8f12f47b9a6171bd093ee5cc7f",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.ticklab.title": {
+    "hash": "38e494bdabc78be8dc751b672b9cebc7178f436781db6e0d9f90b3a7f6e62152",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.ticklab.text": {
+    "hash": "f11e8d4d6866dc4e438ced0dd85b49f76584fc0e7987f8b28a9ceca7ee58c748",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.mallorn-tde.title": {
+    "hash": "26d6234977624806e72d2df8f002291557034bba68d78a9ccb3cb1ee08831f03",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.mallorn-tde.text": {
+    "hash": "8f78069823f8c861eafec5d26df3b2307c79ab8eaf0a606d1229c0bf4b940f01",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.llm-invoice.title": {
+    "hash": "de60b473efbc4a1fd48024fe7b1bf63ed64ca89e06f9565e3810c3f1781a5021",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.llm-invoice.text": {
+    "hash": "edcc863258ba93603f0f7cbfd0ca7ca6cedf0dbb98a0c646051a5ef73d0be78e",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.techexplained.title": {
+    "hash": "cccb1346259de33ecd6e3931379e5568a2e571cb882522be7480aa641dc0a521",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.techexplained.text": {
+    "hash": "52bc50bf3c0e3cd513bd8afbb15b21d12edb3a8f027343edfb8fcfd2a3c2ce82",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.market-sentinel.title": {
+    "hash": "55dd6a153c8acea4f33865d82902741c4c9f84a3ba8abb1762eb0cf1cbb15f32",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.market-sentinel.text": {
+    "hash": "40e73a3fcbbf8508caae44f2903d89580d5e0e4b9243a08b3e3391d21e181a82",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.industrial-cell.title": {
+    "hash": "073079f5d0bc3a1ea8e2882213665543a6e8e046ffecc69f58e6e4bd3954ade7",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.industrial-cell.text": {
+    "hash": "7547fc41b77daa2cd2e2ec935706ce2546c80dbfdd6d59f9b63cb3f0d1e6aba9",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.pet-motion.title": {
+    "hash": "0dc717fa8bebc906272ee09a686c8e97b5102c7e25e8516c3431110096ee5548",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.pet-motion.text": {
+    "hash": "cd306f625c8ae8665edf824a049a2ddadfcdd434f594c0cf5272e9c5dd17f02b",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.harborscope.title": {
+    "hash": "9db3eb098b230d8a7b309487a9d4c5fc4ac7463849a9701611cddc1ec10908bd",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.harborscope.text": {
+    "hash": "f34f5d4595c2e5d37aa7983fae4c80c8e123ad7cf6e1624d3a336caf824da683",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.cargo-forecast.title": {
+    "hash": "7125159522c1f3ad4beb0a748be72a299ad2e769fe08768d80ca2684032703ec",
+    "review": "machine-assisted"
+  },
+  "profile.selectedResearch.cargo-forecast.text": {
+    "hash": "51064cf8df308b61a8c14c4dd370d7d9cbb313b0c833c43fd01ac7a971962485",
+    "review": "machine-assisted"
+  },
+  "profile.experience.independent-freelancer.organisation": {
+    "hash": "35d3556b6088914f5e909257076270adc3dc14c5d1923a599d22078222b6e913",
+    "review": "machine-assisted"
+  },
+  "ui.cvEarlierSelection": {
+    "hash": "c817989c444ab707d04f68f83756cb823cd0fc8c1d6b60bc8260e877fbd82933",
+    "review": "machine-assisted"
   }
 }

@@ -465,11 +465,11 @@
       "review": "machine-assisted / existing owner-site text",
       "namespaces": {
         "ui": {
-          "current": 82,
+          "current": 87,
           "required": 87
         },
         "profile": {
-          "current": 42,
+          "current": 77,
           "required": 77
         },
         "project": {
@@ -482,9 +482,9 @@
         "required": 67
       },
       "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
-      "complete": false,
-      "missingCount": 25,
-      "staleCount": 15,
+      "complete": true,
+      "missingCount": 0,
+      "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- es"
     },

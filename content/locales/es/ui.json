@@ -76,13 +76,14 @@
   "downloadCV": "Descargar el CV",
   "cvLanguage": "Idioma del CV",
   "notFound": "Página no encontrada",
-  "seoHome": "Proyectos de aprendizaje automático, Python e ingeniería de Ehsan Cheraghi en Copenhague.",
+  "seoHome": "Proyectos de Ehsan Cheraghi en Dinamarca sobre aprendizaje automático, inteligencia artificial e ingeniería de software.",
   "seoArchive": "Explora proyectos de predicción energética, robótica, visión artificial e ingeniería de software.",
   "approach": "Cómo trabajo",
   "approachText": "Empiezo con un modelo de referencia, evalúo el resultado con datos reservados y publico las limitaciones junto con los resultados.",
-  "cvResearch": "Investigación seleccionada",
+  "cvResearch": "Proyectos técnicos seleccionados",
   "cvMethods": "Métodos técnicos",
   "cvLanguages": "Idiomas",
-  "cvFreelance": "Trabajos por contrato como profesional independiente",
-  "cvResearchContext": "Proyectos personales de investigación y aprendizaje con apoyo de IA, seleccionados en octubre de 2026."
+  "cvFreelance": "Experiencia profesional",
+  "cvResearchContext": "Proyectos independientes de investigación e ingeniería realizados con apoyo de IA y recogidos en mi CV internacional de 2026. Los resultados corresponden a los experimentos documentados.",
+  "cvEarlierSelection": "Selección de una versión anterior del CV"
 }

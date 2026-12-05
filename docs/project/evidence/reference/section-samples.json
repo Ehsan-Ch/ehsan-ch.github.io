@@ -1,0 +1,38 @@
+[
+  {
+    "section": "overview",
+    "title": "Overview.",
+    "sha256": "b4520b9b0465a011957305524e2a59f2bb573e9ef917de2e0fae1c80537534cb",
+    "bytes": 71706
+  },
+  {
+    "section": "experience",
+    "title": "Work Experience.",
+    "sha256": "ce32ee0146e1fd4ec4d2e78bead8bb3270a9902d4510661640a9510ac6ce5ba3",
+    "bytes": 49178
+  },
+  {
+    "section": "technologies",
+    "title": null,
+    "sha256": "07549fda674fe243499959a3db9a0adfb3c6df06887fac8efd5c69ed025a1ad1",
+    "bytes": 38566
+  },
+  {
+    "section": "projects",
+    "title": "Projects.",
+    "sha256": "be276c8509643293e9f7e6d5635ca4545c2bcd5ec5af434cfbffe24b8086222d",
+    "bytes": 73572
+  },
+  {
+    "section": "achievements",
+    "title": "Achievements.",
+    "sha256": "47776c4fd979c8d18261c4b8104bddc27dc64b1f16773068c0b1ba9f5cdcd812",
+    "bytes": 49168
+  },
+  {
+    "section": "contact",
+    "title": "Contact.",
+    "sha256": "dc541cf146e88d0b05fb6a80d905cad9c9e2623014859146ce17bd0a0aa2c5bc",
+    "bytes": 24306
+  }
+]

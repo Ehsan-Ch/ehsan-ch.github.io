@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-04T12:15:22.625701+00:00",
-  "phase": "P1–P3 review build",
-  "nextTaskId": "HOME",
+  "lastCheckpointUTC": "2026-12-05T09:17:45.095346+00:00",
+  "phase": "Runnable review build and content maintenance verification",
+  "nextTaskId": "SIM",
   "tasks": [
     {
       "id": "BASE",
@@ -22,7 +22,7 @@
       ],
       "acceptance": "Record reference rights, assets, source layout, WebGL/mobile behavior and baseline captures at five widths.",
       "verification": "REFERENCE_AUDIT.md; NOTICE.md; comparison captures",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "DATA",
@@ -94,7 +94,7 @@
       ],
       "acceptance": "Curated cards, searchable/sortable/filterable archive, all public repos, stable detail URLs and verified evidence.",
       "verification": "catalog and browser checks",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "REGISTRY",
@@ -104,7 +104,7 @@
       ],
       "acceptance": "All 100 entries with scripts, display names, alias handling, direction, persistence and keyboard locale picker.",
       "verification": "locale tests",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "I18N",
@@ -126,7 +126,7 @@
       ],
       "acceptance": "Complete and check every namespace and onsite project summary in all required locales, with honest review levels.",
       "verification": "individual locale records and release check",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "SEO",
@@ -137,7 +137,7 @@
       ],
       "acceptance": "Generate localized static pages, canonical and reciprocal alternates only for complete pages, sitemap, robots, JSON-LD and 404.",
       "verification": "static link/SEO tests",
-      "status": "TODO"
+      "status": "DONE"
     },
     {
       "id": "CI",
@@ -182,7 +182,7 @@
       ],
       "acceptance": "Compare five reference viewports, stabilized geometry, actual motion, long text and representative scripts. Keep baseline approval separate.",
       "verification": "screenshots and browser report",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "A11Y",
@@ -194,7 +194,7 @@
       ],
       "acceptance": "Responsive and keyboard, all locales at desktop/mobile, assistive markup, font shaping, preference and context loss.",
       "verification": "browser and accessibility tests",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "PERF",
@@ -205,7 +205,7 @@
       ],
       "acceptance": "Measure load, build weight, security and dependency findings, document environment and constraints.",
       "verification": "browser timings and dependency audit",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "RELEASE",
@@ -226,8 +226,9 @@
     }
   ],
   "pendingDependencies": [
-    "remaining translations",
-    "browser review of static home, archive and project pages"
+    "Complete translation receipts for the remaining fields in 96 languages",
+    "Visual comparison and browser fallback verification",
+    "Content update simulation and CI review"
   ],
   "testOutcomes": {
     "cleanStart": true,
@@ -258,6 +259,20 @@
       ],
       "requiredFields": 365,
       "sourceSHA256": "b4fdde78d502535855fbf28d53f54f232ffe2fe2ec045a623393d99c25be7998"
+    },
+    "staticOutput": {
+      "routes": 7200,
+      "repositories": 67,
+      "completeLocales": [
+        "en",
+        "fa",
+        "da",
+        "es"
+      ],
+      "nodeTestsPassed": 9,
+      "lint": true,
+      "typecheck": true,
+      "dependencyAuditFindings": 0
     }
   },
   "artifacts": [
@@ -265,13 +280,18 @@
     "docs/project/REFERENCE_AUDIT.md",
     "tests/sync.test.mjs",
     "docs/maintenance/CONTENT_STATUS.json",
-    "docs/project/LOCALE_STATUS.json"
+    "docs/project/LOCALE_STATUS.json",
+    "studio/media",
+    "tests/browser.mjs",
+    "tests/output.test.mjs",
+    "docs/project/CV_SOURCE_COVERAGE.md",
+    "docs/project/evidence/reference"
   ],
   "blockers": [],
   "counts": {
-    "TODO": 9,
-    "IN_PROGRESS": 8,
+    "TODO": 4,
+    "IN_PROGRESS": 9,
     "BLOCKED": 0,
-    "DONE": 3
+    "DONE": 7
   }
 }
