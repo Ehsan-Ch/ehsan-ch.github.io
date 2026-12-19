@@ -15,7 +15,7 @@ export function localeView(data,locale,source=englishFields(data)) {
     for(const [key,val] of Object.entries(map))stored[ns+'.'+key]=val;
   }
   for(const p of projectList(data))for(const k of ['summary','finding','limit']){
-    if(p[k]?.[locale])stored['project.'+p.id+'.'+k]=p[k][locale];
+    if(p[k]?.[locale])stored['project.'+p.id+'.'+k]??=p[k][locale];
   }
   const missing=[],stale=[],invariants=[];
   for(const [key,en] of Object.entries(source)){

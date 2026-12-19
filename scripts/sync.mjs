@@ -1,4 +1,5 @@
 import {resolve} from 'node:path';
+import {withContentLock} from './content-lock.mjs';
 import {pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {checkSnapshot,ensure,read,root,writeJSON,webURL} from './data.mjs';
@@ -67,8 +68,11 @@ if(process.argv[1] && import.meta.url===pathToFileURL(resolve(process.argv[1])).
  if(process.argv.includes('--apply')){
    const branch=execFileSync('git',['branch','--show-current'],{cwd:root,encoding:'utf8'}).trim();
    ensure(branch==='redesign-3d-portfolio'||branch.startsWith('content/'),'Candidate changes require an authorized development branch');
-   ensure(JSON.stringify(read(path))===JSON.stringify(old),'Snapshot changed during sync; retry against the current version');
-   writeJSON(path,result);console.log('Validated snapshot saved in this checkout.');
+   withContentLock(root,()=>{
+     ensure(JSON.stringify(read(path))===JSON.stringify(old),'Snapshot changed during sync; retry against the current version');
+     writeJSON(path,result);
+   });
+   console.log('Validated snapshot saved in this checkout.');
  }
  else {writeJSON(resolve(root,'.work/github-candidate.json'),result);console.log('Candidate at .work/github-candidate.json. Run with --apply on a content branch to update.');}
 }

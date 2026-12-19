@@ -7,3 +7,5 @@
 - Added the static portfolio, licensed 3D scenes, reference measurements and complete archive. The selected international CV supplies five roles and 14 selected projects. English, Persian, Danish and Spanish cover the current source catalog.
 
 - Checked the current inventory, restored the Chinese interface in both scripts and recorded the complete Chromium verification for the first runnable review build.
+
+- Added validated, stable multilingual CV links, content locks, new image validation, per-field change reports and reproducible maintenance and rollback tests.

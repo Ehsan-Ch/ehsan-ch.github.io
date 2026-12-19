@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-19T17:19:41.771893+00:00",
-  "phase": "Runnable review build and content maintenance verification",
-  "nextTaskId": "SIM",
+  "lastCheckpointUTC": "2026-12-19T22:33:32.265572+00:00",
+  "phase": "Maintenance workflow and design regression checks",
+  "nextTaskId": "CI",
   "tasks": [
     {
       "id": "BASE",
@@ -52,7 +52,7 @@
       ],
       "acceptance": "Validate typed data, assets, manual projects and migration, enforce stable IDs and content-only changes.",
       "verification": "validation and maintenance tests",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "CV",
@@ -62,7 +62,7 @@
       ],
       "acceptance": "Manifest and stable path for an approved PDF, validation, fallback labels, scoped and reversible updates.",
       "verification": "CV tests and owner decision",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "HOME",
@@ -171,7 +171,7 @@
       ],
       "acceptance": "Exercise each of the eight maintenance scenarios, isolation of unrelated translations, data changes, layout and rollback.",
       "verification": "TEST_REPORT.md and simulation output",
-      "status": "TODO"
+      "status": "IN_PROGRESS"
     },
     {
       "id": "VISUAL",
@@ -289,6 +289,13 @@
       "added": 0,
       "removed": 0,
       "updated": 0
+    },
+    "maintenance": {
+      "fixtureTestsPassed": 5,
+      "totalNodeTestsPassed": 14,
+      "realPDF": true,
+      "atomicContentWrites": true,
+      "gitRevertRestoredIdenticalContentTree": true
     }
   },
   "artifacts": [
@@ -301,13 +308,16 @@
     "tests/browser.mjs",
     "tests/output.test.mjs",
     "docs/project/CV_SOURCE_COVERAGE.md",
-    "docs/project/evidence/reference"
+    "docs/project/evidence/reference",
+    "scripts/cv-assets.mjs",
+    "scripts/check-media.py",
+    "tests/maintenance.test.mjs"
   ],
   "blockers": [],
   "counts": {
-    "TODO": 4,
-    "IN_PROGRESS": 9,
+    "TODO": 3,
+    "IN_PROGRESS": 8,
     "BLOCKED": 0,
-    "DONE": 7
+    "DONE": 9
   }
 }

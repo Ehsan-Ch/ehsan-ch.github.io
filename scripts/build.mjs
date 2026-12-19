@@ -3,6 +3,7 @@ import {dirname,resolve} from 'node:path';
 import {build as bundle} from 'vite';
 import {ensure,hash,loadData,projectList,read,root,validateData,writeJSON} from './data.mjs';
 import {localeStatus,registryCheck} from './i18n.mjs';
+import {cvForLocale,exportCVs} from './cv-assets.mjs';
 const {tsImport}=await import('tsx/esm/api');
 const {renderPage}=await tsImport('../studio/app/document.tsx',import.meta.url);
 const d=validateData(loadData());registryCheck(d.registry);
@@ -35,15 +36,15 @@ try{
   raw=raw.replace(/(["'\x60(])(?:\.\/)?(assets|previews|readmes|credits|hand|vendor)\//g,'$1/$2/');
   write('legacy/'+name,raw);
  }
- const visible=d.cv.documents.filter(c=>c.visible),defaultCV=visible.find(c=>c.locale===d.cv.defaultLocale);
- for(const cv of visible)copy(cv.path.slice(1));if(defaultCV)copy(defaultCV.path.slice(1),'cv.pdf');
- const media='content/projects/media';if(existsSync(resolve(root,media)))copy(media);
+ const visible=d.cv.documents.filter(c=>c.visible);
+ exportCVs(d,stage);
+ for(const image of new Set(projects.map(p=>p.image).filter(path=>path?.startsWith('/content/projects/media/'))))copy(image.slice(1));
  const links=[],stats={},all=d.registry.map(l=>({...l,complete:complete.includes(l.id)}));writeJSON(resolve(stage,'language-index.json'),all);
  writeJSON(resolve(stage,'project-aliases.json'),Object.fromEntries(projects.flatMap(p=>[p.slug,p.repo?.name,p.id].filter(Boolean).map(key=>[key,p.id]))));
  const prefix=id=>id==='en'?'':id+'/';
  const pages=[['home',''],['archive','projects/'],['languages','languages/'],['credits','credits/'],['missing','404.html'],...projects.map(p=>['project','projects/'+p.id+'/',p])];
  for(const locale of d.registry){const v=views[locale.id],valid=complete.includes(locale.id);stats[locale.id]=0;
-  const common={locale,profile:d.profile,strings:v.values,fallback:v.fallback,projects,cv:visible.find(c=>c.locale===locale.id)||defaultCV,complete:valid,catalog:d.registry,completed:complete};
+  const common={locale,profile:d.profile,strings:v.values,fallback:v.fallback,projects,cv:cvForLocale(d.cv,locale.id),complete:valid,catalog:d.registry,completed:complete};
   for(const [section,suffix,project] of pages){
    const path=prefix(locale.id)+suffix;const body=renderPage({...common,section,project},js,css);
    write(path+(path.endsWith('.html')?'':'index.html'),body);stats[locale.id]++;

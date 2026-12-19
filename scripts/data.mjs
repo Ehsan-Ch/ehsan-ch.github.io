@@ -1,8 +1,9 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { existsSync, readFileSync, writeFileSync, mkdirSync, renameSync, unlinkSync, statSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync, renameSync, unlinkSync, statSync, readdirSync, realpathSync, lstatSync } from 'node:fs';
 import { dirname, resolve, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv from 'ajv';
+import {execFileSync} from 'node:child_process';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const read = path => JSON.parse(readFileSync(path, 'utf8'));
@@ -29,6 +30,10 @@ export function resolvedAsset(dir,path) {
   ensure(localPath(path),'Unsafe asset path: '+path);
   const target=resolve(dir,'.'+path.split(/[?#]/,1)[0]);
   ensure(!relative(dir,target).startsWith('..'+sep),'Asset outside content root');
+  if(existsSync(target)) {
+    const rel=relative(realpathSync(dir),realpathSync(target));
+    ensure(rel!=='..'&&!rel.startsWith('..'+sep)&&!lstatSync(target).isSymbolicLink(),'Asset escapes its content root');
+  }
   return target;
 }
 const validateSchema = new Ajv({allErrors:true,strict:true});
@@ -78,10 +83,20 @@ export function englishFields(data) {
   for (const [k,v] of Object.entries(data.ui)) fields['ui.'+k]=v;
   for (const [k,v] of Object.entries(profileFields(data.profile))) fields['profile.'+k]=v;
   for (const p of projectList(data)) for(const k of ['summary','finding','limit']) if(p[k]?.en) fields['project.'+p.id+'.'+k]=p[k].en;
+  for(const p of projectList(data))if(p.imageAlt)fields['project.'+p.id+'.imageAlt']=p.imageAlt;
   return fields;
 }
+export function validDate(value) {
+  if(typeof value!=='string'||!/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(value))return false;
+  const full=value.length===4?value+'-01-01':value.length===7?value+'-01':value;
+  const date=new Date(full+'T12:00:00Z');
+  return Number.isFinite(date.valueOf())&&date.toISOString().slice(0,10)===full;
+}
 export function checkCV(bytes) {
-  ensure(bytes.length>100 && bytes.length<=8*1024*1024 && bytes.subarray(0,5).toString()==='%PDF-' && bytes.subarray(-2048).includes(Buffer.from('%%EOF')),'Invalid or oversized PDF');
+  ensure(bytes.length>100 && bytes.length<=8*1024*1024 && bytes.subarray(0,5).toString()==='%PDF-' && bytes.subarray(-2048).includes(Buffer.from('%%EOF')),
+    'Invalid or oversized PDF');
+  const info=execFileSync('pdfinfo',['-'],{input:bytes,encoding:'utf8',timeout:12000,stdio:['pipe','pipe','pipe']});
+  ensure(/^Pages:\s+[1-9]\d*/m.test(info)&&/^Encrypted:\s+no\b/m.test(info),'Supply a readable, unencrypted PDF');
 }
 export function validateData(d) {
   checkShape('profile',d.profile);checkShape('overrides',d.overrides);checkShape('cv',d.cv);checkSnapshot(d.snapshot);
@@ -92,7 +107,9 @@ export function validateData(d) {
   for(const section of ['expertise','experience','education','training','achievements','publications','methods','languages','selectedResearch']){
     const ids=(d.profile[section] || []).map(x=>x.id);ensure(ids.length===new Set(ids).size,'Duplicate profile ID in '+section);
   }
+  for(const item of d.profile.education)ensure(validDate(item.completed),'Invalid education date');
   for(const role of d.profile.experience){
+    ensure(validDate(role.fromDate)&&(!role.toDate||validDate(role.toDate)),'Invalid experience date');
     ensure(!role.toDate || role.fromDate<=role.toDate,'Invalid employment interval');
     const points=(role.points || []).map(point=>point.id);
     ensure(new Set(points).size===points.length,'Duplicate accomplishment in '+role.id);
@@ -104,17 +121,24 @@ export function validateData(d) {
   };
   const ids=new Set();
   for (const m of d.manual){checkShape('manual',m);ensure(!ids.has(m.id),'Duplicate manual project');ids.add(m.id);}
+  const ownerImages=new Set();
   for(const p of projectList(d)){
+    if(p.image?.startsWith('/content/projects/media/')){
+      ensure(p.imageAlt?.trim()&&p.mediaLicense?.trim(),'New project media requires alt text and a rights statement');
+      ownerImages.add(resolvedAsset(d.dir,p.image));
+    }
     for(const k of ['image','readme','preview','github','source'])if(p[k])checkLink(p[k],k);
     if(p.image?.startsWith('/')){const f=resolvedAsset(d.dir,p.image);ensure(/\.(webp|png|jpe?g|svg)$/i.test(f) && statSync(f).size<=4*1024*1024,'Invalid project image');}
     for(const c of p.charts||[])checkLink(c,'chart');
   }
+  if(ownerImages.size)execFileSync(process.env.PORTFOLIO_PYTHON||'python3',['-I',resolve(root,'scripts/check-media.py'),...ownerImages],{timeout:30000,stdio:['ignore','pipe','pipe']});
   const cvIds=new Set(),cvLangs=new Set();
-  for(const c of d.cv.documents){ensure(!cvIds.has(c.id),'Duplicate CV id');cvIds.add(c.id);
+  for(const c of d.cv.documents){ensure(validDate(c.date)&&c.date.length===10,'Invalid CV update date');ensure(!cvIds.has(c.id),'Duplicate CV id');cvIds.add(c.id);
     if(c.visible){ensure(!cvLangs.has(c.locale),'Multiple current CVs per locale');cvLangs.add(c.locale);}
     ensure(d.registry.some(l=>l.id===c.locale),'Unknown CV locale');
     ensure(c.path.startsWith('/content/cv/files/') && /^[-A-Za-z0-9._]+\.pdf$/.test(c.path.split('/').at(-1)),'Unsafe CV filename');
-    const b=readFileSync(resolvedAsset(d.dir,c.path));checkCV(b);ensure(hash(b)===c.sha256,'CV checksum mismatch');
+    const file=resolvedAsset(d.dir,c.path);ensure(statSync(file).size<=8*1024*1024,'Oversized PDF');
+    const b=readFileSync(file);checkCV(b);ensure(hash(b)===c.sha256,'CV checksum mismatch');
   }
   if(cvLangs.size)ensure(cvLangs.has(d.cv.defaultLocale),'Default CV missing');
   return d;
