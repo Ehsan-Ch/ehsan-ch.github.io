@@ -539,30 +539,32 @@
       "name": "French",
       "native": "Français",
       "direction": "ltr",
-      "review": "pending",
-      "reviewLevels": {},
-      "invariantCount": 0,
+      "review": "machine-assisted editorial review against the English source",
+      "reviewLevels": {
+        "machine-assisted editorial review against the English source": 365
+      },
+      "invariantCount": 4,
       "namespaces": {
         "ui": {
-          "current": 0,
+          "current": 87,
           "required": 87
         },
         "profile": {
-          "current": 0,
+          "current": 77,
           "required": 77
         },
         "project": {
-          "current": 0,
+          "current": 201,
           "required": 201
         }
       },
       "repositoryCoverage": {
-        "complete": 0,
+        "complete": 67,
         "required": 67
       },
       "sourceRevision": "b10bb3c4f5ceb54feea39c51174e403b28783109523f8cfabedd7555fc172050",
-      "complete": false,
-      "missingCount": 365,
+      "complete": true,
+      "missingCount": 0,
       "staleCount": 0,
       "removedCount": 0,
       "queueCommand": "npm run i18n:queue -- fr"

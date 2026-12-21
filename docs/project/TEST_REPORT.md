@@ -37,3 +37,7 @@ Both the [GitHub push review](https://github.com/Ehsan-Ch/ehsan-ch.github.io/act
 The review build was also exercised locally on Chromium 158.0.8127.0. It passed the 200 language/viewport cases, five sizes, keyboard/WebGL checks and all three Axe audits with zero findings. Screens referenced by this run precede the new Chinese profile text.
 
 Both Mandarin profiles now contain 77 current fields, with the original 87 interface entries retained. The candidate importer passed checks for stale receipts, placeholder mismatch, idempotency and preservation of unrelated translations. `npm test` passed 16/16. The site has 2,223 current fields across 36,500 locale/field combinations. These counts describe field coverage, independently of native-speaker review. Public repository synchronization returned zero inventory changes.
+
+## French edition
+
+All 87 interface, 77 profile and 201 project entries have current source receipts. All 67 project details include their verified summary, findings and limitations. A numeric comparison across all 365 fields preserved the values in every one of the 93 English fields containing digits, allowing French decimal and thousands separators. Server rendering passed for the French homepage, archive and all 67 detail pages with the correct language and indexing metadata. `npm run i18n:validate` reported five complete editions and zero stale or obsolete fields. Review was machine-assisted; no native review is recorded.
