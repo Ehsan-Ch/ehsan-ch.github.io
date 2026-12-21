@@ -9,3 +9,5 @@
 - Checked the current inventory, restored the Chinese interface in both scripts and recorded the complete Chromium verification for the first runnable review build.
 
 - Added validated, stable multilingual CV links, content locks, new image validation, per-field change reports and reproducible maintenance and rollback tests.
+
+- Added the English/Persian owner guide, machine-readable content examples and an approval and rollback procedure for the exact reviewed artifact.

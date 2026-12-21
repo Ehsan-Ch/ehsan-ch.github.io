@@ -21,3 +21,7 @@ On 5 December, the complete Playwright suite passed against the build now in dra
 ## Content update simulation
 
 Five maintenance fixtures passed, and the full Node suite passed 14/14. Two real, synthetic PDFs were parsed with Poppler. A replacement kept `/cv.pdf` stable, an added language had its own link, and a German page indicated the available English CV. Repeating the same update produced no Git changes. A scoped Git revert restored the previous content tree and checksum. Other fixtures covered one-field Persian invalidation, new public and manual projects, retained featured order, long experience entries, empty optional sections, old v1 profiles, omitted artwork, file dimensions and rejected bad data. The six existing sync/coverage tests also exercise API failure, renames, transfers and removals. Visual checks on changed-content fixtures are tracked separately.
+
+## Owner guide and repeat build, 21 December 2026
+
+The English and Persian instructions cover each routine update, the GitHub web editor, preview, publication and rollback. Executable verification checked all 14 npm command names, resolved the guide’s relative links, and validated the manual-project example against the runtime JSON Schema. `npm ci`, `npm run content:validate`, `npm run i18n:validate`, lint, TypeScript and the 7,200-page build passed. `npm audit --json` returned zero reported vulnerabilities at all severities. No private CV was staged.

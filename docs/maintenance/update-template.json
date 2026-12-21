@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "scope": "Describe the authorized content update",
+  "baseCommit": "REPLACE_WITH_APPROVED_BASE_SHA",
+  "sourceEvidence": [],
+  "approvedPublicFiles": [],
+  "affectedIds": [],
+  "expectedPaths": [],
+  "changedTranslationKeys": [],
+  "preview": "",
+  "reviewedCommit": "",
+  "artifactSha256": "",
+  "testEvidence": [],
+  "publicationApproval": null,
+  "rollbackTarget": ""
+}
