@@ -25,3 +25,7 @@ Five maintenance fixtures passed, and the full Node suite passed 14/14. Two real
 ## Owner guide and repeat build, 21 December 2026
 
 The English and Persian instructions cover each routine update, the GitHub web editor, preview, publication and rollback. Executable verification checked all 14 npm command names, resolved the guide’s relative links, and validated the manual-project example against the runtime JSON Schema. `npm ci`, `npm run content:validate`, `npm run i18n:validate`, lint, TypeScript and the 7,200-page build passed. `npm audit --json` returned zero reported vulnerabilities at all severities. No private CV was staged.
+
+## Review workflows and path policy, 21 December 2026
+
+`npm test` passed 15/15 with a real Git branch-divergence fixture. The guard accepted permitted changes and deletion, isolated changes on the target branch, and reported a stylesheet, a symlink and an executable file separately. PyYAML parsed the two read-only workflows and dormant production example. All action references are pinned. The new review run must be checked on GitHub independently of these local results.

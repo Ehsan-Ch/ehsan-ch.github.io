@@ -4,16 +4,14 @@ import {resolve} from 'node:path';
 import {atomic, checkCV, ensure, hash, loadData, read, root, validateData, validDate, writeJSON, englishFields, projectList} from './data.mjs';
 import {localeStatus} from './i18n.mjs';
 import {withContentLock} from './content-lock.mjs';
+import {contentPolicy} from './check-content-paths.mjs';
+export {contentPolicy} from './check-content-paths.mjs';
 import {semanticDiff} from './sync.mjs';
 
 export function developmentOnly(dir=root) {
   const branch=execFileSync('git',['branch','--show-current'],{cwd:dir,encoding:'utf8'}).trim();
   ensure(branch==='redesign-3d-portfolio'||branch.startsWith('content/'),'Use the redesign branch or an authorized content branch');
   return branch;
-}
-export function contentPolicy(paths) {
-  const allowed=/^(?:content\/(?:profile\.json|locales\/[a-zA-Z0-9-]+\/(?:ui|profile|project|sources)\.json|cv\/(?:manifest\.json|files\/[A-Za-z0-9_.-]+\.pdf)|projects\/(?:overrides\.json|manual\/[a-z0-9-]+\.json|media\/[A-Za-z0-9_./-]+\.(?:png|jpe?g|webp)))|generated\/github-repositories\.json|docs\/(?:maintenance\/(?:CONTENT_STATUS\.json|updates\/[A-Za-z0-9_-]+\.json)|project\/(?:PROGRESS\.json|TASKS\.md|RESUME\.md|TEST_REPORT\.md|LOCALE_STATUS\.json))|CHANGELOG\.md)$/;
-  return paths.filter(path=>path.split('/').includes('..')||!allowed.test(path));
 }
 export function updateCV({file,locale='en',date,publicApproved=false,dir=root}) {
   const data=loadData(dir);

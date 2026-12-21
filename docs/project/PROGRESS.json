@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-21T08:33:23.414096+00:00",
+  "lastCheckpointUTC": "2026-12-21T10:32:15.563308+00:00",
   "phase": "Content review automation and bilingual maintenance guide",
-  "nextTaskId": "CI",
+  "nextTaskId": "SIM",
   "tasks": [
     {
       "id": "BASE",
@@ -298,7 +298,8 @@
       "gitRevertRestoredIdenticalContentTree": true
     },
     "guide": "English and Persian owner instructions, valid manual template and 14 documented npm script names checked against package.json. Relative links resolve.",
-    "dec21Rebuild": "7200 pages, 67 public repositories. Content validation, type checking, lint and translation validation passed. npm audit returned zero findings."
+    "dec21Rebuild": "7200 pages, 67 public repositories. Content validation, type checking, lint and translation validation passed. npm audit returned zero findings.",
+    "reviewPolicy": "15/15 Node tests. A real Git fixture exercised a diverged base, allowed changes and deletion, an edited stylesheet, a symlink and an executable content file. All three workflow YAML files parsed; every action reference is pinned to 40 hexadecimal digits. Hosted execution pending."
   },
   "artifacts": [
     "docs/project/PROJECT_SPEC.md",
@@ -319,7 +320,11 @@
     "docs/maintenance/RELEASE.md",
     "docs/maintenance/manual-project.example.json",
     "docs/maintenance/update-template.json",
-    "docs/maintenance/production-workflow.yml.example"
+    "docs/maintenance/production-workflow.yml.example",
+    ".github/workflows/review.yml",
+    ".github/workflows/content-policy.yml",
+    "scripts/check-content-paths.mjs",
+    "tests/content-policy.test.mjs"
   ],
   "blockers": [],
   "counts": {

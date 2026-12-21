@@ -11,3 +11,5 @@
 - Added validated, stable multilingual CV links, content locks, new image validation, per-field change reports and reproducible maintenance and rollback tests.
 
 - Added the English/Persian owner guide, machine-readable content examples and an approval and rollback procedure for the exact reviewed artifact.
+
+- Added a read-only review build and a content-only Git path and file-mode check that uses policy from the trusted base.
