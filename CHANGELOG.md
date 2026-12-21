@@ -13,3 +13,5 @@
 - Added the English/Persian owner guide, machine-readable content examples and an approval and rollback procedure for the exact reviewed artifact.
 
 - Added a read-only review build and a content-only Git path and file-mode check that uses policy from the trusted base.
+
+- Verified the first hosted review build, added the technical translation glossary and staged localization import, and restored the full professional profile in Simplified and Traditional Mandarin.

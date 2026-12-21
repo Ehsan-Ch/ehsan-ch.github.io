@@ -22,7 +22,8 @@
     "test:visual": "node tests/browser.mjs",
     "lint": "node scripts/check-source.mjs",
     "typecheck": "tsc --noEmit",
-    "release:check": "node scripts/manage.mjs release"
+    "release:check": "node scripts/manage.mjs release",
+    "i18n:import": "node scripts/import-locale.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

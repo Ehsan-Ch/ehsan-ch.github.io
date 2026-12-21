@@ -6,7 +6,7 @@ export const namespaces=['ui','profile','project'];
 const slots=s=>[...s.matchAll(/\{[a-zA-Z][\w]*\}/g)].map(m=>m[0]).sort().join();
 export function localeView(data,locale,source=englishFields(data)) {
   const values={},stored={},hashes={},fallback=new Set(),provenance={};
-  if(locale==='en')return {values:source,fallback,missing:[],stale:[],removed:[],invariants:[],review:'canonical',hashes:Object.fromEntries(Object.entries(source).map(([k,v])=>[k,hash(v)]))};
+  if(locale==='en')return {values:source,fallback,missing:[],stale:[],removed:[],invariants:[],review:'canonical',reviewLevels:{canonical:Object.keys(source).length},hashes:Object.fromEntries(Object.entries(source).map(([k,v])=>[k,hash(v)]))};
   const dir=resolve(data.dir,'content/locales',locale);
   const optional=(file)=>existsSync(resolve(dir,file))?read(resolve(dir,file)):{};
   const receipts=optional('sources.json');
@@ -22,12 +22,14 @@ export function localeView(data,locale,source=englishFields(data)) {
     const sha=hash(en),r=receipts[key];hashes[key]=sha;const value=stored[key];
     if(!value)missing.push(key);
     else if(typeof value!=='string' || (r?.hash??r)!==sha || slots(en)!==slots(value) || /[<>]/.test(value.replace(/\s[<>]=?\s/g,'')) && !/[<>]/.test(en))stale.push(key);
-    else if(value===en&&!r?.invariant){stale.push(key);}
-    else {values[key]=value;provenance[key]=r?.review||'machine-assisted';if(r?.invariant)invariants.push(key);continue;}
+    else if(value===en && !(typeof r?.invariant==='string' && r.invariant.trim() || r?.invariant===true && typeof r.reason==='string' && r.reason.trim())){stale.push(key);}
+    else {values[key]=value;provenance[key]=r?.review||'source hash only';if(r?.invariant)invariants.push(key);continue;}
     values[key]=en;fallback.add(key);
   }
   const removed=[...new Set([...Object.keys(stored),...Object.keys(receipts)])].filter(k=>!(k in source));
-  return {values,fallback,missing,stale,removed,invariants,hashes,review: fallback.size===Object.keys(source).length?'pending':'machine-assisted / existing owner-site text'};
+  const reviewLevels={};
+  for(const label of Object.values(provenance)) reviewLevels[label]=(reviewLevels[label]||0)+1;
+  return {values,fallback,missing,stale,removed,invariants,hashes,reviewLevels,review:Object.keys(reviewLevels).sort().join(' / ')||'pending'};
 }
 export function localeStatus(data) {
   const source=englishFields(data), locales={}, ids=projectList(data).map(p=>p.id),views={};
@@ -35,7 +37,7 @@ export function localeStatus(data) {
     const v=localeView(data,r.id,source);views[r.id]=v;
     const counts={};
     for(const ns of namespaces){const keys=Object.keys(source).filter(k=>k.startsWith(ns+'.'));counts[ns]={current:keys.filter(k=>!v.fallback.has(k)).length,required:keys.length};}
-    locales[r.id]={name:r.english,native:r.native,direction:r.dir,review:v.review,namespaces:counts,repositoryCoverage:{complete:ids.filter(id=>!v.fallback.has('project.'+id+'.summary')&&source['project.'+id+'.summary']).length,required:ids.length},missing:v.missing,stale:v.stale,removed:v.removed,sourceRevision:hash(JSON.stringify(v.hashes)),complete:!v.fallback.size&&!v.removed.length&&ids.every(id=>source['project.'+id+'.summary'])};
+    locales[r.id]={name:r.english,native:r.native,direction:r.dir,review:v.review,reviewLevels:v.reviewLevels,invariantCount:v.invariants.length,namespaces:counts,repositoryCoverage:{complete:ids.filter(id=>!v.fallback.has('project.'+id+'.summary')&&source['project.'+id+'.summary']).length,required:ids.length},missing:v.missing,stale:v.stale,removed:v.removed,sourceRevision:hash(JSON.stringify(v.hashes)),complete:!v.fallback.size&&!v.removed.length&&ids.every(id=>source['project.'+id+'.summary'])};
   }
   return {source,views,manifest:{schemaVersion:2,sources:Object.fromEntries(Object.entries(source).map(([k,v])=>[k,hash(v)])),locales}};
 }

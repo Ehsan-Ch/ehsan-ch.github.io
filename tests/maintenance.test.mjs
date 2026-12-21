@@ -9,6 +9,7 @@ import {englishFields,hash,loadData,projectList,read,root,validateData,writeJSON
 import {compareContent,contentPolicy,queue,updateCV} from '../scripts/maintenance.mjs';
 import {withContentLock} from '../scripts/content-lock.mjs';
 import {cvForLocale,exportCVs} from '../scripts/cv-assets.mjs';
+import {importLocale} from '../scripts/import-locale.mjs';
 import {localeView} from '../scripts/i18n.mjs';
 import {collect} from '../scripts/sync.mjs';
 const {renderPage}=await tsImport('../studio/app/document.tsx',import.meta.url);
@@ -152,4 +153,29 @@ test('content-only guard, real image checks, validation failure and compatibilit
   assert.doesNotThrow(()=>validateData(data));assert.equal(englishFields(data)['project.m-art-example.imageAlt'],'Blue square');
   writeFileSync(name,'text with a misleading file extension');assert.throws(()=>validateData(data));
   rmSync(name);symlinkSync(resolve(dir,'content/profile.json'),name);assert.throws(()=>validateData(data),/content root/);
+});
+
+test('partial locale packages validate exact sources, reject incomplete receipts and preserve unrelated translations', t => {
+  const {dir} = fixture(t);
+  const pack = resolve(dir, '.work/test-pack');
+  const target = resolve(dir, 'content/locales/zh-Hans');
+  const source = englishFields(loadData(dir));
+  const key = 'profile.intro';
+  const stable = readFileSync(resolve(target, 'ui.json'));
+  const priorReceipts = read(resolve(target, 'sources.json'));
+  const entry = {hash:hash(source[key]), review:'synthetic test fixture'};
+  writeJSON(resolve(pack, 'profile.json'), {intro:'这是仅用于测试的简介。'});
+  writeJSON(resolve(pack, 'sources.json'), {[key]:entry});
+  assert.equal(importLocale('zh-Hans', pack, {dir}).applied, false);
+  assert.deepEqual(read(resolve(target, 'sources.json')), priorReceipts);
+  assert.equal(importLocale('zh-Hans', pack, {dir, apply:true}).updated, 1);
+  assert.deepEqual(readFileSync(resolve(target, 'ui.json')), stable);
+  assert.equal(importLocale('zh-Hans', pack, {dir, apply:true}).updated, 0);
+  const committed = readFileSync(resolve(target, 'sources.json'));
+  writeJSON(resolve(pack, 'profile.json'), {intro:'这是{wrong}占位符。'});
+  assert.throws(() => importLocale('zh-Hans', pack, {dir, apply:true}), /placeholder/);
+  writeJSON(resolve(pack, 'sources.json'), {[key]:{...entry, hash:'obsolete'}});
+  assert.throws(() => importLocale('zh-Hans', pack, {dir, apply:true}), /source has changed/);
+  assert.deepEqual(readFileSync(resolve(target, 'sources.json')), committed);
+  for (const [k,v] of Object.entries(priorReceipts)) if (k !== key) assert.deepEqual(read(resolve(target, 'sources.json'))[k],v);
 });

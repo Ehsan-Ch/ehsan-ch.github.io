@@ -56,6 +56,8 @@ npm run dev
 
 Replace the angle-bracketed base with the actual Git hash. Open `http://127.0.0.1:4173/`. For a Persian profile change, also inspect `/fa/`, the changed entry and a project detail on mobile. Check the queue for **each affected locale**. Use only the corresponding English field hash and document the translation review. Interface, profile and project copy have separate namespaces. Repository stars, forks and timestamps are metadata. A complete rebuild regenerates HTML, search data, CV links and metadata without rewriting unrelated translations. Retain the diff, exact revision and test evidence in the change record.
 
+To stage a reviewed translation package from outside the checkout, run `npm run i18n:import -- <locale> /path/to/pack`. It verifies each supplied current source receipt, placeholder and unchanged field. Re-run with `--apply` on the content branch, then regenerate the status and validate the queue.
+
 For publication checks use `npm run i18n:validate -- --strict` and `npm run release:check`. The latter requires a built site and completed acceptance items. An incomplete language is identified in the preview and remains an open release requirement. The [release procedure](docs/maintenance/RELEASE.md) explains approval, artifact retention and recovery.
 
 ## راهنمای فارسی

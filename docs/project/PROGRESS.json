@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-21T10:32:15.563308+00:00",
+  "lastCheckpointUTC": "2026-12-21T10:36:15.112714+00:00",
   "phase": "Content review automation and bilingual maintenance guide",
   "nextTaskId": "SIM",
   "tasks": [
@@ -147,7 +147,7 @@
       ],
       "acceptance": "Review-only CI, least privilege, content-only path guard and approved exact-revision manual production procedure.",
       "verification": "workflow review and content policy tests",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "GUIDE",
@@ -299,7 +299,10 @@
     },
     "guide": "English and Persian owner instructions, valid manual template and 14 documented npm script names checked against package.json. Relative links resolve.",
     "dec21Rebuild": "7200 pages, 67 public repositories. Content validation, type checking, lint and translation validation passed. npm audit returned zero findings.",
-    "reviewPolicy": "15/15 Node tests. A real Git fixture exercised a diverged base, allowed changes and deletion, an edited stylesheet, a symlink and an executable content file. All three workflow YAML files parsed; every action reference is pinned to 40 hexadecimal digits. Hosted execution pending."
+    "reviewPolicy": "15/15 Node tests. A real Git fixture exercised a diverged base, allowed changes and deletion, an edited stylesheet, a symlink and an executable content file. All three workflow YAML files parsed; every action reference is pinned to 40 hexadecimal digits. Hosted execution pending.",
+    "hostedReview": "Commit 87d342812f2ee47cffe1499d94affd141561407e, GitHub push 50781167040 and PR 50781174347 both passed. The push run retained the browser evidence and site tar with SHA-256 630f938abc35cf0f452d2967f8a2c959ce5fc6dea109e95e894b5a769c1c695c.",
+    "zhProfile": "Verified all 77 professional profile fields for both Mandarin scripts against the current source receipts; stored 164/365 fields each. Namespace import is idempotent and staged. 16/16 Node tests passed.",
+    "inventoryDec21": "Public sync dry run verified 67 repositories and zero additions, changes, renames or removals."
   },
   "artifacts": [
     "docs/project/PROJECT_SPEC.md",
@@ -324,13 +327,15 @@
     ".github/workflows/review.yml",
     ".github/workflows/content-policy.yml",
     "scripts/check-content-paths.mjs",
-    "tests/content-policy.test.mjs"
+    "tests/content-policy.test.mjs",
+    "scripts/import-locale.mjs",
+    "docs/maintenance/TRANSLATION.md"
   ],
   "blockers": [],
   "counts": {
     "TODO": 1,
-    "IN_PROGRESS": 9,
+    "IN_PROGRESS": 8,
     "BLOCKED": 0,
-    "DONE": 10
+    "DONE": 11
   }
 }

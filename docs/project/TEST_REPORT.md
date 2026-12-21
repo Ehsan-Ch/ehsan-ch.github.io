@@ -29,3 +29,11 @@ The English and Persian instructions cover each routine update, the GitHub web e
 ## Review workflows and path policy, 21 December 2026
 
 `npm test` passed 15/15 with a real Git branch-divergence fixture. The guard accepted permitted changes and deletion, isolated changes on the target branch, and reported a stylesheet, a symlink and an executable file separately. PyYAML parsed the two read-only workflows and dormant production example. All action references are pinned. The new review run must be checked on GitHub independently of these local results.
+
+## Hosted review and Chinese profiles, 21 December 2026
+
+Both the [GitHub push review](https://github.com/Ehsan-Ch/ehsan-ch.github.io/actions/runs/50781167040) and [PR review](https://github.com/Ehsan-Ch/ehsan-ch.github.io/actions/runs/50781174347) passed at `87d3428`. The push job passed all 200 locale/viewport browser cases and retained the reviewed site tar, SHA-256 `630f938abc35cf0f452d2967f8a2c959ce5fc6dea109e95e894b5a769c1c695c`. The trusted content-only policy has a separate real-Git regression fixture. Production activation and publication are separate owner decisions.
+
+The review build was also exercised locally on Chromium 158.0.8127.0. It passed the 200 language/viewport cases, five sizes, keyboard/WebGL checks and all three Axe audits with zero findings. Screens referenced by this run precede the new Chinese profile text.
+
+Both Mandarin profiles now contain 77 current fields, with the original 87 interface entries retained. The candidate importer passed checks for stale receipts, placeholder mismatch, idempotency and preservation of unrelated translations. `npm test` passed 16/16. The site has 2,223 current fields across 36,500 locale/field combinations. These counts describe field coverage, independently of native-speaker review. Public repository synchronization returned zero inventory changes.
