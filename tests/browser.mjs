@@ -1,16 +1,15 @@
 import assert from 'node:assert/strict';
-import {chromium} from 'playwright-core';
+import {launchChromium} from './browser-runtime.mjs';
+import {testMaintenanceBrowser} from './browser-maintenance.mjs';
 import AxeBuilder from '@axe-core/playwright';
 import {createHash} from 'node:crypto';
 import {existsSync,mkdirSync,readFileSync,statSync,writeFileSync} from 'node:fs';
-import {dirname,extname,resolve,sep} from 'node:path';
+import {extname,resolve,sep} from 'node:path';
 import {loadData,root,writeJSON} from '../scripts/data.mjs';
 
 const origin='https://portfolio.test',dist=resolve(root,'dist'),d=loadData(),out=resolve(root,process.env.EVIDENCE_DIR||'.work/browser-results');
 mkdirSync(out,{recursive:true});
-const executable=process.env.CHROMIUM_PATH;
-const launchEnv={...process.env};if(executable){launchEnv.LD_LIBRARY_PATH=[dirname(executable),launchEnv.LD_LIBRARY_PATH].filter(Boolean).join(':');const icd=resolve(dirname(executable),'vk_swiftshader_icd.json');if(existsSync(icd))launchEnv.VK_ICD_FILENAMES=icd;}
-const browser=await chromium.launch({executablePath:executable,headless:true,env:launchEnv,args:['--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const browser=await launchChromium();
 const report={browser:browser.version(),utc:new Date().toISOString(),origin:'Playwright intercepted local static output',errors:[],locales:[],widths:[],axe:[],features:{},timings:{}};
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.webp':'image/webp','.jpg':'image/jpeg','.svg':'image/svg+xml','.glb':'model/gltf-binary','.png':'image/png','.woff2':'font/woff2','.txt':'text/plain','.pdf':'application/pdf'};
 const bytes=new Map();
@@ -32,18 +31,21 @@ async function setViewport(page,width,height){
  await page.waitForFunction(([w,h])=>window.innerWidth===w&&window.innerHeight===h,[width,height]);
  await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
 }
+const baseline=JSON.parse(readFileSync(resolve(root,'docs/project/evidence/design/geometry-v1.json'),'utf8'));
 const metric=async page=>page.evaluate(()=>{
  const e=document.querySelector('h1'),r=e.getBoundingClientRect(),nav=document.querySelector('.nav').getBoundingClientRect();
  return {x:r.x,y:r.y,w:r.width,h:r.height,font:getComputedStyle(e).fontSize,navHeight:nav.height,width:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth};
 });
 const requestReady=async(p,path='')=>{await p.goto(origin+'/'+path,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);};
 async function audits(p,name){const results=await new AxeBuilder({page:p}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();report.axe.push({name,violations:results.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.slice(0,4).map(n=>n.target)}))});}
+report.scope=process.env.PORTFOLIO_BROWSER_SCOPE==='maintenance'?'maintenance':'full';
 try{
+ if(report.scope==='full'){
  const ctx=await context({viewport:{width:1440,height:900},reducedMotion:'reduce'}),p=await ctx.newPage();
  const start=perf();await requestReady(p);report.timings.firstLocalHomeMs=Math.round(perf()-start);assert.equal(await p.locator('[data-role-id]').count(),d.profile.experience.length);assert.equal(await p.locator('[data-cv-point]').count(),d.profile.experience.flatMap(r=>r.points||[]).length);
  await p.locator('#cv-projects>summary').click();assert.equal(await p.locator('[data-cv-project]:visible').count(),d.profile.selectedResearch.filter(r=>r.inCurrentCV!==false).length);report.features.cv=true;
  for(const [w,h] of [[1920,1080],[1440,900],[1280,720],[768,1024],[390,844]]){
-  await setViewport(p,w,h);await p.evaluate(()=>scrollTo(0,0));const geometry=await metric(p);report.widths.push({viewport:[w,h],...geometry});assert.ok(!geometry.overflow,'Home overflow at '+w);await p.screenshot({path:resolve(out,'home-'+w+'x'+h+'.jpg'),type:'jpeg',quality:78,animations:'disabled'});
+  await setViewport(p,w,h);await p.evaluate(()=>scrollTo(0,0));const geometry=await metric(p);report.widths.push({viewport:[w,h],...geometry});assert.ok(!geometry.overflow,'Home overflow at '+w);const expected=baseline.widths.find(row=>row.width===w);assert.ok(expected);for(const field of ['x','y','navHeight'])assert.ok(Math.abs(geometry[field]-expected[field])<=baseline.toleranceCssPx,'Geometry '+field+' at '+w);assert.equal(geometry.font,expected.font);await p.screenshot({path:resolve(out,'home-'+w+'x'+h+'.jpg'),type:'jpeg',quality:78,animations:'disabled'});
  }
  await setViewport(p,1440,900);await audits(p,'English home');
  await p.locator('#language-open').click();await p.locator('#language-query').fill('Persian');await p.locator('#language-query').press('ArrowDown');await p.keyboard.press('Enter');await p.waitForURL('**/fa/');assert.equal(await p.locator('html').getAttribute('dir'),'rtl');
@@ -72,6 +74,9 @@ try{
  const canvas=model.locator('canvas');await canvas.focus();const before=createHash('sha256').update(await canvas.screenshot()).digest('hex');await canvas.press('ArrowRight');await page.waitForTimeout(120);const after=createHash('sha256').update(await canvas.screenshot()).digest('hex');assert.notEqual(before,after);await canvas.press('Home');await page.screenshot({path:resolve(out,'home-live-1440x900.jpg'),type:'jpeg',quality:80});
  await canvas.evaluate(c=>c.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext());await page.waitForFunction(()=>document.querySelector('[data-scene=computer]').dataset.state==='poster');await page.locator('[data-scene=earth]').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('[data-scene=earth]').dataset.state==='live',null,{timeout:35000});await page.locator('[data-motion]').click();assert.equal(await page.locator('[data-motion]').getAttribute('aria-pressed'),'false');report.features.webgl=true;await live.close();
  const off=await context({viewport:{width:1280,height:720},reducedMotion:'no-preference'});await off.addInitScript(()=>{const orig=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...args){return ['webgl','webgl2','experimental-webgl'].includes(t)?null:orig.call(this,t,...args);};});const bad=await off.newPage();await bad.goto(origin+'/');await bad.waitForFunction(()=>document.querySelector('[data-scene=computer]').dataset.reason==='unavailable');assert.ok(await bad.locator('[data-scene=computer] img').isVisible());report.features.noWebGL=true;await off.close();
+ }
+ await testMaintenanceBrowser({context,data:d,dist,origin,report});
  assert.deepEqual(report.errors,[],'Browser page errors and missing assets');assert.equal(report.axe.flatMap(a=>a.violations).filter(v=>v.impact==='critical'||v.impact==='serious').length,0,'Review serious accessibility findings');
- console.log('Passed '+report.locales.length+' locale/viewport cases, '+report.widths.length+' reference viewports, controls and 3D lifecycle.');
+ console.log(report.scope==='full'?'Passed '+report.locales.length+' locale/viewport cases and '+report.widths.length+' reference viewports.':'Targeted maintenance suite.');
+ console.log('Passed '+report.maintenance.length+' updated-content browser cases and the live 3D maintenance scenario.');
 }catch(error){report.failure=String(error.stack||error);throw error;}finally{writeJSON(resolve(out,'report.json'),report);await browser.close();}

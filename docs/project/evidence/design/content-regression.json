@@ -1,0 +1,82 @@
+{
+  "browser": "158.0.8127.0",
+  "utc": "2026-12-21T10:42:50.834Z",
+  "origin": "Playwright intercepted local static output",
+  "errors": [],
+  "locales": [],
+  "widths": [],
+  "axe": [],
+  "features": {
+    "updatedContentWebGL": true
+  },
+  "timings": {},
+  "scope": "maintenance",
+  "maintenance": [
+    {
+      "locale": "en",
+      "width": 1440,
+      "height": 900,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "height": 844,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    },
+    {
+      "locale": "fa",
+      "width": 768,
+      "height": 1024,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    },
+    {
+      "locale": "zh-Hans",
+      "width": 390,
+      "height": 844,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    },
+    {
+      "locale": "hi",
+      "width": 1280,
+      "height": 720,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    },
+    {
+      "locale": "am",
+      "width": 390,
+      "height": 844,
+      "layout": true,
+      "cv": true,
+      "archive": true,
+      "missingImage": true,
+      "longTimeline": true,
+      "emptySections": true
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "branch": "redesign-3d-portfolio",
   "sourceCommit": "1cfbc9e5b390368f7377576bac8d2c202c8063f8",
-  "lastCheckpointUTC": "2026-12-21T15:45:45.325103+00:00",
+  "lastCheckpointUTC": "2026-12-21T15:47:24.712013+00:00",
   "phase": "Content review automation and bilingual maintenance guide",
-  "nextTaskId": "SIM",
+  "nextTaskId": "VISUAL",
   "tasks": [
     {
       "id": "BASE",
@@ -171,7 +171,7 @@
       ],
       "acceptance": "Exercise each of the eight maintenance scenarios, isolation of unrelated translations, data changes, layout and rollback.",
       "verification": "TEST_REPORT.md and simulation output",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "VISUAL",
@@ -205,7 +205,7 @@
       ],
       "acceptance": "Measure load, build weight, security and dependency findings, document environment and constraints.",
       "verification": "browser timings and dependency audit",
-      "status": "IN_PROGRESS"
+      "status": "DONE"
     },
     {
       "id": "RELEASE",
@@ -226,9 +226,9 @@
     }
   ],
   "pendingDependencies": [
-    "Complete translation receipts for the remaining fields in 96 languages",
-    "Visual comparison and browser fallback verification",
-    "Content update simulation and CI review"
+    "Finish source-checked language coverage in 95 remaining editions",
+    "Finish visual, 3D and script/accessibility acceptance checks",
+    "Obtain owner approval of the design baseline and exact release before production"
   ],
   "testOutcomes": {
     "cleanStart": true,
@@ -303,7 +303,10 @@
     "hostedReview": "Commit 87d342812f2ee47cffe1499d94affd141561407e, GitHub push 50781167040 and PR 50781174347 both passed. The push run retained the browser evidence and site tar with SHA-256 630f938abc35cf0f452d2967f8a2c959ce5fc6dea109e95e894b5a769c1c695c.",
     "zhProfile": "Verified all 77 professional profile fields for both Mandarin scripts against the current source receipts; stored 164/365 fields each. Namespace import is idempotent and staged. 16/16 Node tests passed.",
     "inventoryDec21": "Public sync dry run verified 67 repositories and zero additions, changes, renames or removals.",
-    "french": "365/365 current; all 67 summaries, findings, and limitations; all 93 fields with numeric literals preserved after localizing decimal and group separators. Verified French home, archive and 67 detail SSR outputs, source receipts and no fallback. Machine-assisted editorial review."
+    "french": "365/365 current; all 67 summaries, findings, and limitations; all 93 fields with numeric literals preserved after localizing decimal and group separators. Verified French home, archive and 67 detail SSR outputs, source receipts and no fallback. Machine-assisted editorial review.",
+    "simulation": "Eight scenarios documented in docs/maintenance/VERIFICATION.md. Six changed-content browser viewport/script combinations plus live updated 3D passed. Real first-click archive issue fixed. Latest local full run passed 200/200 baseline cases, five sizes, zero Axe findings on three flows, zero page errors.",
+    "performance": "Three fresh-context Chromium 158 lab cases completed. Desktop/mobile/reduced LCP 668 / 452 / 592 ms and CLS 0.0040 / 0.0109 / 0.0039. The mobile and reduced-motion cases requested zero GLB bytes. No production field telemetry.",
+    "designCandidate": "Committed five-width comparison sheet, active WebGL sample, protected geometry candidate and tolerances. The heading and nav checks match measured reference geometry; owner baseline acceptance pending."
   },
   "artifacts": [
     "docs/project/PROJECT_SPEC.md",
@@ -334,13 +337,22 @@
     "content/locales/fr/ui.json",
     "content/locales/fr/profile.json",
     "content/locales/fr/project.json",
-    "content/locales/fr/sources.json"
+    "content/locales/fr/sources.json",
+    "docs/maintenance/VERIFICATION.md",
+    "docs/project/evidence/design/README.md",
+    "docs/project/evidence/design/geometry-v1.json",
+    "docs/project/evidence/design/review-contact-sheet.webp",
+    "docs/project/evidence/design/browser.json",
+    "docs/project/evidence/design/content-regression.json",
+    "docs/project/evidence/design/performance.json",
+    "tests/browser-maintenance.mjs",
+    "tests/performance.mjs"
   ],
   "blockers": [],
   "counts": {
     "TODO": 1,
-    "IN_PROGRESS": 8,
+    "IN_PROGRESS": 6,
     "BLOCKED": 0,
-    "DONE": 11
+    "DONE": 13
   }
 }

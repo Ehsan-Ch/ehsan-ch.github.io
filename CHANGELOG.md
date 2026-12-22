@@ -17,3 +17,5 @@
 - Verified the first hosted review build, added the technical translation glossary and staged localization import, and restored the full professional profile in Simplified and Traditional Mandarin.
 
 - Added the French edition, covering the selected international CV and all 67 public projects with source-checked results and limitations.
+
+- Fixed archive search-result navigation, added the visible professional title and reference-sized cards, and verified changed-content layouts, accessibility and performance across desktop and mobile.

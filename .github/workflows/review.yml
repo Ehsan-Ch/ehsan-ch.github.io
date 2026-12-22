@@ -44,6 +44,7 @@ jobs:
           npm run build
           npm test
           npm run test:visual
+          npm run test:perf
           npm audit --audit-level=high
       - name: Preserve browser results
         if: always()

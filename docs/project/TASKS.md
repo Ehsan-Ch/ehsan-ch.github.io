@@ -19,8 +19,8 @@ The specification defines each acceptance criterion and the 100 required locales
 | SEO | 8, 11, 17.4 | I18N, ARCHIVE | DONE | Generate localized static pages, canonical and reciprocal alternates only for complete pages, sitemap, robots, JSON-LD and 404. | static link/SEO tests |
 | CI | 10–11, 17.5–6 | CONTENT | DONE | Review-only CI, least privilege, content-only path guard and approved exact-revision manual production procedure. | workflow review and content policy tests |
 | GUIDE | 14, 17.2–7 | CONTENT, SYNC | DONE | Bilingual owner guide, templates, schema, semantic diff and release/rollback procedure. | maintenance simulation and guide command audit |
-| SIM | 13, 17.5–7 | CV, SYNC, I18N, CI | IN_PROGRESS | Exercise each of the eight maintenance scenarios, isolation of unrelated translations, data changes, layout and rollback. | TEST_REPORT.md and simulation output |
+| SIM | 13, 17.5–7 | CV, SYNC, I18N, CI | DONE | Exercise each of the eight maintenance scenarios, isolation of unrelated translations, data changes, layout and rollback. | TEST_REPORT.md and simulation output |
 | VISUAL | 3–4, 9, 13, 17.6 | HOME, SCENES | IN_PROGRESS | Compare five reference viewports, stabilized geometry, actual motion, long text and representative scripts. Keep baseline approval separate. | screenshots and browser report |
 | A11Y | 7, 9–10, 13 | HOME, ARCHIVE, I18N | IN_PROGRESS | Responsive and keyboard, all locales at desktop/mobile, assistive markup, font shaping, preference and context loss. | browser and accessibility tests |
-| PERF | 9–10, 13 | HOME, SCENES | IN_PROGRESS | Measure load, build weight, security and dependency findings, document environment and constraints. | browser timings and dependency audit |
+| PERF | 9–10, 13 | HOME, SCENES | DONE | Measure load, build weight, security and dependency findings, document environment and constraints. | browser timings and dependency audit |
 | RELEASE | 11, 14–16, 17.7 | LOCALES, SEO, CI, GUIDE, SIM, VISUAL, A11Y, PERF | TODO | All required criteria verified; deliver review branch; obtain separate owner authorization for production. | release check, test evidence, review link |
