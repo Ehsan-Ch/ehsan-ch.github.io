@@ -1,0 +1,5 @@
+# Resume Ehsan’s portfolio
+
+Continue on `redesign-3d-portfolio` in [draft PR #1](https://github.com/Ehsan-Ch/ehsan-ch.github.io/pull/1). Thirteen of twenty acceptance items are complete. The selected international CV is reflected in five career roles and 14 selected projects. The build contains 67 public repositories and 7,200 static routes. Five editions (English, French, Persian, Danish and Spanish) cover all 365 canonical fields. Both Mandarin scripts cover all UI and profile fields. Run `npm run i18n:status` to verify current totals.
+
+The full browser run passed 200 locale/viewport cases, five reference widths, three Axe audits, six changed-content cases and live 3D after a content update. The eight-scenario matrix and lab performance report are committed. The archived design sheet and geometry are review candidates, without owner baseline approval. Check the CI run for the newest SHA. Next: finish reference-motion and font/shaping checks, extend actual translation coverage across the remaining 95 languages and keep the release gate open. Production and distribution of the contact-bearing CV PDF require separate approval.

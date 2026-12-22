@@ -1,0 +1,25 @@
+{
+  "decoder": "Three.js r161 meshoptimizer WebAssembly decoder",
+  "files": [
+    {
+      "file": "computer.glb",
+      "sha256": "dc8d09fd1f57903c13883c13c6ac81cb1571d0905ff279712b7f6b235f114eaf",
+      "bytes": 794468,
+      "compressedStreamsDecoded": 4,
+      "drawCalls": 86,
+      "triangles": 86270,
+      "validatedImages": 51,
+      "allIndicesInRange": true
+    },
+    {
+      "file": "earth.glb",
+      "sha256": "d4826983b87fd2d9b94392739fb1f29f3849ce97e5001687ef941bd4776dd64a",
+      "bytes": 722012,
+      "compressedStreamsDecoded": 5,
+      "drawCalls": 2,
+      "triangles": 47352,
+      "validatedImages": 2,
+      "allIndicesInRange": true
+    }
+  ]
+}

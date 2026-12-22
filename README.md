@@ -1,21 +1,17 @@
-# Ehsan Cheraghi — portfolio
+# Ehsan Cheraghi’s engineering portfolio
 
-Live portfolio: https://ehsan-ch.github.io/
+A static, multilingual portfolio of engineering, machine-learning and analytics work. The redesign is being reviewed in [pull request #1](https://github.com/Ehsan-Ch/ehsan-ch.github.io/pull/1). See [current translation coverage](docs/project/LOCALE_STATUS.json) and the [acceptance matrix](docs/project/TASKS.md) for what has passed.
 
-66 public project summaries in English, Persian and Danish, with six featured projects and 13 original saved reports and 11 linked public project dashboards. The updated English CV is available as a PDF download. The collection includes interactive reports, browser-only demos and recorded simulations; each project states its limitations.
+## Run locally
 
-## Appearance
-Black is the default background. The header appearance button switches between black and light backgrounds. The choice is remembered locally across project pages. Persian uses right-to-left layout. Original research reports keep their own presentation.
+Use Node.js 24, Git, Python 3 with Pillow, and Poppler (`pdfinfo`). Install dependencies with `npm ci`, build with `npm run build`, then run `npm run dev` and open `http://127.0.0.1:4173/`. GitHub Pages serves the generated `dist/` at the user site root. The static server needs no application runtime in production.
 
-## Hosting and updates
-GitHub Pages publishes the root of the `main` branch. `.nojekyll` serves the files directly. No paid service, API, build dependency or backend is required. Edit the static files and commit to main to update the site.
+## Content and architecture
 
-For local preview: `python -m http.server 8785` and open http://localhost:8785/.
+Edit verified content under `content/`. GitHub supplies the public repository snapshot under `generated/`. React components under `studio/app/` render each language and project at build time. Vite produces the browser scripts, styles and lazy 3D viewer. Licensed assets and fallbacks are under `studio/media/`. Original evidence and demos remain available under `previews/`, `readmes/`, `hand/` and `credits/`. The contact section uses the verified professional links in `content/profile.json`. The PDF download appears when the owner approves a document in the CV manifest.
 
-## Contents
-- `index.html`, `app.js`, `content.js`: portfolio and translations
-- `style.css`, `redesign.css`, `theme.css`, `theme.js`, `motion.js`: appearance and interaction
-- `previews/`, `assets/`, `hand/`, `vendor/`: saved evidence and local demos
-- `readmes/`, `credits/`, `attribution.html`: original documentation and license attribution
+The [English and Persian owner guide](CONTENT_UPDATE_GUIDE.md) covers CV replacement, verified profile changes, archive sync, images, featured order, localization and preview. The [field reference](docs/maintenance/SCHEMA.md) explains data ownership and stable identifiers. [NOTICE.md](NOTICE.md) records third-party rights.
 
-Project data and third-party assets retain their original licenses. See attribution.html and each linked source repository. No private account files, credentials or billing records are included.
+## Verification and release
+
+Run `npm run content:validate`, `npm run i18n:validate`, `npm run lint`, `npm run typecheck`, `npm run build` and `npm test`. Install the test browser with `npx --no-install playwright-core install chromium` and run `npm run test:visual`. An existing compatible Chromium executable can be selected with `CHROMIUM_PATH`. Run `npm run test:perf` for fresh-context desktop, mobile and reduced-motion laboratory measurements. The [maintenance verification matrix](docs/maintenance/VERIFICATION.md) maps the eight update scenarios to their tests. Review the [test evidence](docs/project/TEST_REPORT.md) and [reference audit](docs/project/REFERENCE_AUDIT.md). The [release procedure](docs/maintenance/RELEASE.md) covers exact-version approval and rollback.

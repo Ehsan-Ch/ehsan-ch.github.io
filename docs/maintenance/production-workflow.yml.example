@@ -1,0 +1,101 @@
+# Activation and an exact production release each require owner approval.
+name: Approved portfolio release
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Approved 40-character source commit on main
+        required: true
+      review_run:
+        description: Successful same-repository push review run ID
+        required: true
+      artifact_sha256:
+        description: Approved SHA-256 of artifact.tar
+        required: true
+permissions: {}
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    env:
+      SOURCE_COMMIT: ${{ inputs.source_commit }}
+      REVIEW_RUN: ${{ inputs.review_run }}
+      ARTIFACT_SHA256: ${{ inputs.artifact_sha256 }}
+    steps:
+      - name: Bind the inputs to a successful push review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ && "$REVIEW_RUN" =~ ^[0-9]+$ && "$ARTIFACT_SHA256" =~ ^[0-9a-f]{64}$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$REVIEW_RUN" > "$RUNNER_TEMP/review.json"
+          jq -e --arg sha "$SOURCE_COMMIT" --arg repo "$GITHUB_REPOSITORY" '
+            .conclusion == "success" and .event == "push" and .head_sha == $sha
+            and .path == ".github/workflows/review.yml"
+            and .head_repository.full_name == $repo and .repository.full_name == $repo
+          ' "$RUNNER_TEMP/review.json"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ inputs.source_commit }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require authorized production history
+        run: git merge-base --is-ancestor "$SOURCE_COMMIT" origin/main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: portfolio-reviewed-site
+          path: .work/reviewed
+          run-id: ${{ inputs.review_run }}
+          github-token: ${{ github.token }}
+      - name: Verify the approved bytes and extract the site for release checks
+        run: |
+          set -euo pipefail
+          test "$(cat .work/reviewed/SOURCE_COMMIT)" = "$SOURCE_COMMIT"
+          printf '%s  %s\n' "$ARTIFACT_SHA256" ".work/reviewed/artifact.tar" | sha256sum --check --strict
+          python3 - <<'PY'
+          from pathlib import Path
+          import tarfile
+          with tarfile.open('.work/reviewed/artifact.tar', 'r:') as archive:
+              for item in archive:
+                  if not (item.isfile() or item.isdir()):
+                      raise ValueError(f'Unexpected artifact entry: {item.name}')
+              archive.extractall(Path('dist'), filter='data')
+          PY
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Check translation completeness and release evidence
+        env:
+          PORTFOLIO_PYTHON: /usr/bin/python3
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils python3-pil
+          npm ci --ignore-scripts
+          npm run i18n:validate -- --strict
+          npm run release:check
+      - name: Pass the verified tar file to GitHub Pages
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: github-pages
+          path: .work/reviewed/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+          include-hidden-files: true
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

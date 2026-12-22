@@ -1086,7 +1086,7 @@ const PROJECTS=[
     },
     "featured": false,
     "mode": "docs"
-  }
+  },
   {
     "id": "market-risk-atlas",
     "title": "Market Risk Atlas",
@@ -1397,7 +1397,7 @@ const PROJECTS=[
     },
     "mode": "browser",
     "preview": "https://ehsan-ch.github.io/ais-density-bias-lab/"
-  }
+  },
   {
     "id": "container-throughput-observatory",
     "title": "Container Throughput Observatory",

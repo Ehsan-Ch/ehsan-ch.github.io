@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "example-field-study",
+  "title": "Example field study",
+  "summary": "Replace this example with the verified public scope of the study.",
+  "category": "other",
+  "tags": [],
+  "featured": false,
+  "priority": 100
+}

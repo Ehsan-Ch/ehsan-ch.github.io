@@ -1,0 +1,31 @@
+name: Content-only policy
+on:
+  pull_request_target:
+    branches: [main, redesign-3d-portfolio]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  policy:
+    if: startsWith(github.head_ref, 'content/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the trusted base
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Inspect proposed names and file modes with the base policy
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_REVISION: ${{ github.event.pull_request.base.sha }}
+          HEAD_REVISION: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_REVISION"
+          node scripts/check-content-paths.mjs "$BASE_REVISION" "$HEAD_REVISION"

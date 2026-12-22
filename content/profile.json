@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "id": "ehsan-cheraghi",
+  "name": "Ehsan Cheraghi",
+  "givenName": "Ehsan",
+  "familyName": "Cheraghi",
+  "location": "Denmark",
+  "title": "Machine Learning & AI Engineer | Software Engineer",
+  "intro": "I build predictive models, data pipelines and software for forecasting, computer vision and robotics.",
+  "summary": "I’m a software engineering graduate and machine learning engineer in Denmark. My freelance work has covered maritime forecasting, engineering data analysis, Python automation and embedded robotics. My independent research spans financial and energy forecasting, language model evaluation, computer vision, robotics and maritime analytics. I publish reproducible experiments, tests and documentation.",
+  "links": {
+    "github": "https://github.com/Ehsan-Ch",
+    "linkedin": "https://www.linkedin.com/in/ehsan-cheraghi-a513ba263/"
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "C/C++",
+    "Arduino",
+    "JavaScript",
+    "HTML/CSS",
+    "TypeScript",
+    "React",
+    "NumPy",
+    "pandas",
+    "scikit-learn",
+    "TensorFlow/Keras",
+    "LightGBM",
+    "CatBoost",
+    "LSTM",
+    "RAG",
+    "BM25",
+    "Qwen3",
+    "llama.cpp",
+    "OpenCV",
+    "YOLOX",
+    "MediaPipe",
+    "TensorFlow.js",
+    "COCO-SSD",
+    "MuJoCo",
+    "Three.js",
+    "Git/GitHub",
+    "GitHub Actions",
+    "Node.js",
+    "SQLite",
+    "unittest",
+    "node:test",
+    "Linux/Ubuntu",
+    "Windows",
+    "Microsoft Azure",
+    "ADB",
+    "scrcpy"
+  ],
+  "expertise": [
+    {
+      "id": "learning",
+      "title": "Machine learning",
+      "icon": "network"
+    },
+    {
+      "id": "energy",
+      "title": "Energy forecasting",
+      "icon": "wave"
+    },
+    {
+      "id": "vision",
+      "title": "Computer vision",
+      "icon": "focus"
+    },
+    {
+      "id": "robotics",
+      "title": "Robotics & automation",
+      "icon": "arm"
+    }
+  ],
+  "experience": [
+    {
+      "id": "independent-freelancer",
+      "role": "Independent Freelancer",
+      "organisation": "Corporate and individual clients",
+      "organisationTranslatable": true,
+      "fromDate": "2026-03",
+      "summary": "I deliver project-based services to companies and individual clients."
+    },
+    {
+      "id": "el-robot",
+      "role": "Robotics Programmer and Arduino Developer",
+      "organisation": "EL-Robot Robotics Team",
+      "fromDate": "2025",
+      "toDate": "2026-03",
+      "summary": "Programmed Arduino navigation and movement from sensor inputs, integrated hardware and tested hardware–software interactions with the team.",
+      "points": [
+        {
+          "id": "navigation",
+          "text": "Programmed an Arduino to navigate and control movement using sensor readings."
+        },
+        {
+          "id": "integration",
+          "text": "Integrated sensors, actuators and microcontrollers. Worked with the robotics team to test and debug interactions between hardware and software."
+        }
+      ],
+      "tools": [
+        "Arduino C/C++",
+        "Python",
+        "Linux/Ubuntu",
+        "Git"
+      ]
+    },
+    {
+      "id": "abokhak",
+      "role": "Informatics and Project Control Engineer",
+      "organisation": "Abokhak (Ab and Khak)",
+      "fromDate": "2023",
+      "toDate": "2025",
+      "summary": "Analysed progress, materials and budget data for a Kermanshah urban railway construction project and prepared forecasts and progress reports.",
+      "context": "Kermanshah, Iran",
+      "points": [
+        {
+          "id": "rail-construction",
+          "text": "Analysed construction progress, material consumption and budgets for the office and control centre of Kermanshah’s urban railway."
+        },
+        {
+          "id": "planning",
+          "text": "Prepared progress reports and resource forecasts, developed predictive algorithms for project planning, and helped validate and report the underlying data."
+        }
+      ],
+      "tools": [
+        "Python",
+        "SQL",
+        "Microsoft Project",
+        "Microsoft Office",
+        "Taksa"
+      ]
+    },
+    {
+      "id": "aframax",
+      "role": "Machine Learning and Deep Learning Engineer",
+      "organisation": "Aframax",
+      "fromDate": "2022",
+      "toDate": "2023",
+      "summary": "Built and evaluated Python models for monthly maritime forecasting, including LSTM preprocessing and iterative retraining.",
+      "context": "Canadian maritime forecasting project",
+      "projectId": "1135013497",
+      "points": [
+        {
+          "id": "forecast-models",
+          "text": "Prepared monthly shipping data, selected model architectures, and built and evaluated forecasting models in Python."
+        },
+        {
+          "id": "lstm-retraining",
+          "text": "Implemented LSTM forecasting with data preprocessing and iterative model retraining."
+        }
+      ],
+      "tools": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "TensorFlow/Keras",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "id": "freelance-python",
+      "role": "Python and Automation Developer",
+      "organisation": "Independent freelance projects",
+      "fromDate": "2020",
+      "toDate": "2022",
+      "summary": "Developed Python applications, data-processing scripts and Android multi-device automation over WiFi.",
+      "organisationTranslatable": true,
+      "context": "International clients",
+      "projectId": "1135077032",
+      "points": [
+        {
+          "id": "client-software",
+          "text": "Built Python applications, data-processing scripts and automation tools from client requirements, including WiFi control of multiple Android devices."
+        },
+        {
+          "id": "delivery",
+          "text": "Gathered requirements, developed and debugged the software, and wrote the technical documentation."
+        }
+      ],
+      "tools": [
+        "Python",
+        "ADB",
+        "scrcpy",
+        "Git"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "azad-kermanshah",
+      "qualification": "Bachelor’s degree in Software Engineering",
+      "institution": "Azad University, Kermanshah, Iran",
+      "completed": "2019-09"
+    }
+  ],
+  "training": [
+    {
+      "id": "tvto-python",
+      "title": "Python Programming",
+      "organisation": "Technical and Vocational Training Organization (TVTO)",
+      "hours": 110
+    }
+  ],
+  "publications": [],
+  "achievements": [],
+  "sources": [
+    "https://api.github.com/users/Ehsan-Ch",
+    "https://github.com/Ehsan-Ch/ehsan-ch.github.io/blob/1cfbc9e5b390368f7377576bac8d2c202c8063f8/README.md"
+  ],
+  "methods": [
+    {
+      "id": "modelling",
+      "text": "Regression, classification, LSTM networks and time-series forecasting"
+    },
+    {
+      "id": "preparation",
+      "text": "Data preparation and feature engineering"
+    },
+    {
+      "id": "evaluation",
+      "text": "Chronological validation, model evaluation, calibration and uncertainty estimation"
+    },
+    {
+      "id": "retrieval",
+      "text": "Local language models, retrieval-augmented generation (RAG) and evaluation of retrieved evidence"
+    },
+    {
+      "id": "robotics-control",
+      "text": "Sensor and actuator integration, hardware troubleshooting, Kalman filtering, kinematics and motion planning"
+    },
+    {
+      "id": "software-data",
+      "text": "REST data ingestion, data validation, regression testing and continuous integration"
+    },
+    {
+      "id": "project-tools",
+      "text": "I use TypeScript and React in portfolio projects and have used Microsoft Azure for client project work."
+    }
+  ],
+  "languages": [
+    {
+      "id": "en",
+      "text": "English — fluent"
+    },
+    {
+      "id": "da",
+      "text": "Danish — basic"
+    },
+    {
+      "id": "fa",
+      "text": "Persian — native"
+    },
+    {
+      "id": "tr",
+      "text": "Turkish — fluent"
+    },
+    {
+      "id": "ku",
+      "text": "Kurdish — fluent"
+    }
+  ],
+  "selectedResearch": [
+    {
+      "id": "ticklab",
+      "projectId": "1439724041",
+      "title": "TickLab – Market Probability Research",
+      "text": "Streamed 11.1 million historical crypto trades and built features from information available at forecast time. I calibrated classifiers with temperature scaling and assessed uncertainty with a block bootstrap. Across 34,412 test forecasts, calibrated boosted trees reduced log loss by 4.97% against the historical class-frequency baseline. Trading returns were outside the experiment.",
+      "tools": [
+        "Python",
+        "NumPy",
+        "scikit-learn"
+      ]
+    },
+    {
+      "id": "power-forecast",
+      "projectId": "1432284012",
+      "title": "Danish Power Forecast Lab",
+      "text": "Evaluated 70,080 quarter-hour electricity prices for DK1 and DK2 and built a simulated procurement ledger. The DK2 quantile boosting model selected on June data averaged 36.48 EUR/MWh in absolute error over 92 test days, 23.5% below the weekly baseline. Its 80% prediction intervals covered 73.0% of observations.",
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "SQLite"
+      ]
+    },
+    {
+      "id": "mallorn-tde",
+      "projectId": "1398780550",
+      "title": "MALLORN TDE Classifier",
+      "text": "Built a classifier for rare tidal disruption events in astronomical light curves, with resumable experiments and prediction replay. A late Kaggle submission recorded a private F1 of 0.6648. I report the score without claiming an official competition ranking.",
+      "tools": [
+        "Python",
+        "LightGBM",
+        "CatBoost"
+      ]
+    },
+    {
+      "id": "llm-evidence",
+      "projectId": "1419239334",
+      "title": "LLM Evidence Desk",
+      "text": "Built a question-answering system that runs a language model locally, retrieves source passages and traces quotations back to their origin. It passed 17 of 20 checks on a fictional handbook. For three questions the handbook could not answer, the model returned genuine but irrelevant quotations.",
+      "tools": [
+        "Python",
+        "BM25",
+        "Qwen3",
+        "llama.cpp",
+        "unittest"
+      ]
+    },
+    {
+      "id": "llm-invoice",
+      "projectId": "1419902229",
+      "title": "LLM Invoice Review",
+      "text": "Compared a local language model with a rule-based invoice parser. I checked the evidence for each field, validated decimal arithmetic and routed exceptions to a human review queue. On 16 structured synthetic invoices, the parser recovered all 16 records exactly and the raw model recovered none. Results apply to these templates.",
+      "tools": [
+        "Python",
+        "SQLite",
+        "Qwen3",
+        "llama.cpp"
+      ]
+    },
+    {
+      "id": "techexplained",
+      "projectId": "1464359063",
+      "title": "TechExplainedStudio (public code)",
+      "text": "Built a component-based workflow for rendering educational videos and a speech-generation notebook. The public companion contains the code. Media files and model weights are outside the public release.",
+      "tools": [
+        "React",
+        "TypeScript",
+        "Remotion",
+        "GitHub Actions",
+        "Google Colab",
+        "Qwen3-TTS"
+      ]
+    },
+    {
+      "id": "market-sentinel",
+      "projectId": "1459965549",
+      "title": "Market Model Sentinel",
+      "text": "Built a deterministic replay to monitor saved forecasts as their outcome labels arrived. It rejects duplicate records and uses regression tests to check how simulated faults open and resolve incidents. The thresholds are illustrative and the replay does not execute trades.",
+      "tools": [
+        "JavaScript",
+        "Node.js",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": "pedestrian-motion",
+      "projectId": "1428073513",
+      "title": "Pedestrian Motion Lab",
+      "text": "Combined pretrained YOLOX detections with Kalman tracking and motion forecasts on 120 KITTI frames. Tracking recall was 52.0%, compared with 36.4% for the last-position baseline. The test covered two correlated video excerpts. Road safety was outside its scope.",
+      "tools": [
+        "Python",
+        "YOLOX",
+        "OpenCV"
+      ]
+    },
+    {
+      "id": "knee-mri",
+      "projectId": "1430930386",
+      "title": "RSNA Knee MRI Research",
+      "text": "Evaluated ensembles of community models for 12 knee MRI findings. Used controlled ablations and optimised inference in Kaggle notebooks. The recorded V4 public ROC-AUC was 0.958. V5 sampling remains experimental and unscored. The project has no clinical validation.",
+      "tools": [
+        "Python",
+        "Kaggle"
+      ]
+    },
+    {
+      "id": "industrial-cell",
+      "projectId": "1475575028",
+      "title": "Industrial Robot Cell Lab",
+      "text": "Simulated SCARA-style pick-and-place cycles using inverse kinematics and compared dispatch rules with unit tests. I also explored joint motion profiles and humanoid control in related projects. The simulated cell has no hardware validation.",
+      "tools": [
+        "JavaScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "hand-replication",
+      "projectId": "1423137301",
+      "title": "Robotic Hand Motion Replication",
+      "text": "Mapped hand landmarks to a constrained 15-joint simulated hand and defined its response to tracking loss. In deterministic tests on synthetic input, mean controller tracking error was 4.18° with zero joint-limit violations. Physical hardware was outside the evaluation.",
+      "tools": [
+        "MediaPipe",
+        "Three.js",
+        "JavaScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "pet-motion",
+      "projectId": "1475604189",
+      "title": "Pet Motion Monitor",
+      "text": "Integrated pretrained cat and dog detection in the browser, movement-state tracking and a local notification gateway with a dry-run mode. Apparent stillness is inferred from frame displacement. The monitor cannot assess an animal’s welfare.",
+      "tools": [
+        "TensorFlow.js",
+        "COCO-SSD",
+        "JavaScript",
+        "Python",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "harborscope",
+      "projectId": "1461471002",
+      "title": "HarborScope AIS Lab",
+      "text": "Streamed and validated 7.29 million historical AIS reports. I extracted 12,506 cargo and tanker observations near Los Angeles and Long Beach for a one-day study. Low-speed episodes in the study area do not establish port calls or waiting times.",
+      "tools": [
+        "Python",
+        "Zstandard",
+        "JavaScript",
+        "Node.js",
+        "SHA-256"
+      ]
+    },
+    {
+      "id": "cargo-forecast",
+      "projectId": "1477969064",
+      "title": "Danish Cargo Forecast Benchmark",
+      "text": "Compared four quarterly freight forecasts over 27 test quarters using Statbank data and rolling-origin evaluation. I retained the validation-selected models when a simpler baseline won on test data. The backtest used revised observations, so it cannot reproduce information exactly as first published.",
+      "tools": [
+        "Python",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "failure-cost",
+      "projectId": "1431485770",
+      "title": "Machine Failure Cost Lab",
+      "text": "Engineered features and built NumPy classifiers that account for the costs of missed failures and false alerts. Selected the alert threshold on a separate data block. The test identified 34 of 39 failures with 118 false alerts. The synthetic labels describe current failures, so early warning was outside the evaluation.",
+      "tools": [
+        "Python",
+        "NumPy"
+      ],
+      "inCurrentCV": false
+    }
+  ]
+}

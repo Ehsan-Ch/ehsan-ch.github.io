@@ -1,0 +1,168 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "projects": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "category": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "featured": {
+            "type": "boolean"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 7000
+            },
+            "uniqueItems": true
+          },
+          "summary": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 7000
+              }
+            },
+            "required": [
+              "en"
+            ],
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9-]+$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 7000
+            }
+          },
+          "finding": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 7000
+              }
+            },
+            "required": [
+              "en"
+            ],
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9-]+$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 7000
+            }
+          },
+          "limit": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 7000
+              }
+            },
+            "required": [
+              "en"
+            ],
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9-]+$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 7000
+            }
+          },
+          "mode": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "slug": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "github": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "readme": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "preview": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "image": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "charts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 7000
+            }
+          },
+          "imageAlt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "mediaLicense": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "visibility": {
+            "enum": [
+              "full",
+              "summary"
+            ]
+          }
+        },
+        "required": []
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "projects"
+  ]
+}

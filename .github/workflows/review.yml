@@ -1,0 +1,72 @@
+name: Portfolio review
+on:
+  push:
+    branches: [main, redesign-3d-portfolio, 'content/**']
+  pull_request:
+    branches: [main, redesign-3d-portfolio]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-review-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PORTFOLIO_PYTHON: /usr/bin/python3
+    steps:
+      - name: Check out the revision under review
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Install system tools and locked packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils python3-pil
+          npm ci
+          npx --no-install playwright-core install --with-deps chromium
+      - name: Validate source, content, translations and generated records
+        run: |
+          npm run lint
+          npm run typecheck
+          npm run content:validate
+          npm run i18n:status
+          git diff --exit-code -- docs/project/LOCALE_STATUS.json docs/maintenance/CONTENT_STATUS.json
+          npm run i18n:validate
+      - name: Build and verify static pages and maintenance scenarios
+        run: |
+          npm run build
+          npm test
+          npm run test:visual
+          npm run test:perf
+          npm audit --audit-level=high
+      - name: Preserve browser results
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portfolio-browser-evidence
+          path: .work/browser-results/
+          if-no-files-found: warn
+          retention-days: 7
+          include-hidden-files: true
+      - name: Package the exact reviewed site
+        run: |
+          mkdir -p .work/review-artifact
+          tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --format=posix --pax-option=delete=atime,delete=ctime -cf .work/review-artifact/artifact.tar -C dist .
+          cd .work/review-artifact
+          sha256sum artifact.tar | tee SHA256SUMS
+          printf '%s\n' "$GITHUB_SHA" > SOURCE_COMMIT
+      - name: Retain the reviewed output
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portfolio-reviewed-site
+          path: .work/review-artifact/
+          if-no-files-found: error
+          retention-days: 7
+          include-hidden-files: true

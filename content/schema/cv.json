@@ -1,0 +1,67 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "defaultLocale": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "locale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-([0-2][0-9]|3[01]))?)?$"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 7000
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "visible": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "locale",
+          "version",
+          "date",
+          "path",
+          "sha256",
+          "visible"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "defaultLocale",
+    "documents"
+  ]
+}

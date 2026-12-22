@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-21T15:38:47.245Z",
+  "measurement": "Chromium loopback HTTP; GNU/Linux; 1x DPR; synthetic link shaping; fresh browser context per profile",
+  "targets": {
+    "lcpMs": 2500,
+    "cls": 0.1
+  },
+  "budgets": {
+    "compressedEntryKiB": 180,
+    "mobileInitialModelBytes": 0
+  },
+  "cases": [
+    {
+      "label": "desktop",
+      "viewport": [
+        1440,
+        900
+      ],
+      "latencyMs": 20,
+      "downloadMbps": 20,
+      "reducedMotion": "no-preference",
+      "lcpMs": 668,
+      "cls": 0.00397119930984225,
+      "interactionMs": 112,
+      "clickToSecondFrameMs": 26.900000000006003,
+      "fcpMs": 668,
+      "domMs": 255.3000000000029,
+      "initialRequests": 14,
+      "transferBytes": 1570038,
+      "compressedEntryBytes": 16772,
+      "modelBytes": 794468,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "label": "mobile",
+      "viewport": [
+        390,
+        844
+      ],
+      "latencyMs": 60,
+      "downloadMbps": 4,
+      "reducedMotion": "no-preference",
+      "lcpMs": 452,
+      "cls": 0.010892319785059657,
+      "interactionMs": null,
+      "clickToSecondFrameMs": 29.799999999999955,
+      "fcpMs": 452,
+      "domMs": 414.6999999999971,
+      "initialRequests": 12,
+      "transferBytes": 178307,
+      "compressedEntryBytes": 16772,
+      "modelBytes": 0,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    },
+    {
+      "label": "desktop-reduced-motion",
+      "viewport": [
+        1440,
+        900
+      ],
+      "latencyMs": 20,
+      "downloadMbps": 20,
+      "reducedMotion": "reduce",
+      "lcpMs": 592,
+      "cls": 0.0038914757748199588,
+      "interactionMs": 248,
+      "clickToSecondFrameMs": 48.59999999999707,
+      "fcpMs": 592,
+      "domMs": 547.5,
+      "initialRequests": 12,
+      "transferBytes": 178307,
+      "compressedEntryBytes": 16772,
+      "modelBytes": 0,
+      "lcpTargetMet": true,
+      "clsTargetMet": true
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

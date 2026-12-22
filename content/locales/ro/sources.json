@@ -1,0 +1,356 @@
+{
+  "ui.about": {
+    "hash": "4efca0d10c5feb8e9b35eb1d994f2905bb71714e6a271f511d713b539ea5faa1",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.work": {
+    "hash": "104ab9213e28e4ff5ba0b4086457503e8a4656815cfec7bcf2799d76a3db081d",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.education": {
+    "hash": "512ab3c6b9869577bd4474c56b88f9e3f1c40c54d18e8e5a2329821254d362d2",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.contact": {
+    "hash": "2b5c3d26721ae9c350cf3009318b626f0fc8a90b4a2ac0ca8099c05aa849282e",
+    "review": "machine-assisted editorial review against the English source",
+    "invariant": true,
+    "reason": "Contact is the Romanian noun used for the contact section."
+  },
+  "ui.hello": {
+    "hash": "2ccecb22a2a15b467964166388ba8aa1b8161ad886e5b97c7a14619b70ca1c83",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.hire": {
+    "hash": "115e410f01dc4013592a3d977a603094c0ed4e5e8ec8b31d18332b340edd3a1e",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.resume": {
+    "hash": "0f5fed1791e0ff940512ad291bde94d79f4c52cf05a4f3e705588f3207373731",
+    "review": "machine-assisted editorial review against the English source",
+    "invariant": true,
+    "reason": "CV is the standard abbreviation of the same Latin term in this language."
+  },
+  "ui.viewWork": {
+    "hash": "f9daf4476583b420e6c9c74e784b3e216fcca5ab5ed891899c1d5be987fa1c88",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.introKicker": {
+    "hash": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.overview": {
+    "hash": "47bd82a7a1cdb242cc32b465285683149a82683fa7569140ff24f3f78102bcf0",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.experienceKicker": {
+    "hash": "e3b97d76670d91fd6bc65a733e8cdc0a35e5924be02e8c16b127b6391dad3cc1",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.experience": {
+    "hash": "274211ff420657c1848a7f9137d3d2e022acb4390522b7c56483a66113b0dadd",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.tools": {
+    "hash": "e75bdede906ce47fd287b74102cac147f0af4c1cef248905c001c8d9d0a088ba",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.workKicker": {
+    "hash": "c6e9da06e79419a3c10a62cb26825ede44276b582f6892e446cf6c1a7dcdbf7c",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.projects": {
+    "hash": "1c80d8987e84eeebc8fe79a8ccab9228d3abd9c87cc73471c8c06d7db22572ba",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.archive": {
+    "hash": "4b87271b6b8170d4578c23a03f0b338c34fad2341178a4702795519056a2ab18",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.qualification": {
+    "hash": "b7eba7e3fd1dd86983610edc27bf55052a17e6ef353d79d1376d128623d62d02",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.educationKicker": {
+    "hash": "ea2b8a878841df5955c78edc6cae47446483b86e3f5ccb04e1a8d940cf7e59fd",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.contactKicker": {
+    "hash": "115e410f01dc4013592a3d977a603094c0ed4e5e8ec8b31d18332b340edd3a1e",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.contactHeading": {
+    "hash": "b30d6d5e28d714c866d41d42defd501ce21ed4236365b3a811cf0446846fb3bd",
+    "review": "machine-assisted editorial review against the English source",
+    "invariant": true,
+    "reason": "Contact is the Romanian noun used for the contact section."
+  },
+  "ui.contactText": {
+    "hash": "f1c1029ef07249a61763b9e9eeb747e99810bafb2a44bb036cbaf0933b3fb5a7",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.message": {
+    "hash": "002e4e19262d7ab9b04f1f272db4131dc9036ea5449bc853bcc0bb249e0eebe6",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.source": {
+    "hash": "bf046c7395cb38ee8549eb538ef0681c1a0aa736b2bf36b548420a968fdb7787",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.readme": {
+    "hash": "c205924de0fe636ccdde4ed616fef66f75b78e98b03620637965c033fd161141",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.demo": {
+    "hash": "31405af3575436b5cbd2c04a034654b001cf3c2cb8c02e51a9ea703690f8d45c",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.finding": {
+    "hash": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.limit": {
+    "hash": "69b1b67de5ef98bea519f7c33bf6a1acc7b8d3693331dfd93488dffd794b6844",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.category": {
+    "hash": "292c06f0045a45d044be282b132b7055ae224e18e02b523a451d8ea96fadfd24",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.language": {
+    "hash": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.technology": {
+    "hash": "3169ce6442acdc8192ea935cfc09f6110dc31899379717f3b43c3b9045a27dd2",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.search": {
+    "hash": "9e079c7df9f105b9a364bed88b0f1f1dac4bef7d87b5b677b07a3714d9ac0ae4",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.sort": {
+    "hash": "c9129025bd3ff6522a7eeebc1abf1481f36e4ac9d74524a473ac1c3be1c6fc2f",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.recent": {
+    "hash": "474b2a869ac1477d2c174d764815230c13edb7a9d194d5aa8ea349c6d0c9dee2",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.title": {
+    "hash": "7e8cd2056da73a7fefb6cd91f4e5d199d08d9058c517b9a2476b1b520324d674",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.stars": {
+    "hash": "4e44daeed574e7c8cce21af9899e68824550e9af1742020785841aa9d0e0f907",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.forks": {
+    "hash": "3a6e416aaf68298d21503be3d28e4603668bd89a4cac124b3326e82fef2d710e",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.all": {
+    "hash": "a52ace420f2175d08b1577a1bea5445e36801229c074ef9ed6c55a73401fd9c2",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.next": {
+    "hash": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.previous": {
+    "hash": "a57b08a480b822a0a572b993391c292ede593bf8000b406675b180bbb16260fa",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.clear": {
+    "hash": "7179ea0035fca783ec62b7185659b68c75f2a7c12b909306a57183dc9b3fa44b",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.noResults": {
+    "hash": "51c342463863b9a44a907d6ace5d8393772450294cf106c3932a153086b67fde",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.count": {
+    "hash": "cfe5b62d65d50da2e65231d29c8b2065664e2f23535f47ca1a6413ff2605a4a7",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.fork": {
+    "hash": "8e5b1a73152cf01c1ce614f31711fc4159e8ecc177cd4c02975ed0145b3d3d45",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.archived": {
+    "hash": "bdb86505f8062d15f152cef71dd4ca89609d5bf8e98771dcd2c9f70d247403da",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.empty": {
+    "hash": "87dbfcd5772d78ecc7419c737cc9d75f2436294d0548a003c06b9de198ac4325",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.updated": {
+    "hash": "3a5ecca188c0579c00ee24cf3cab21bd02c15a06f7a70cc8e0a8ff2381dcbbfd",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.manual": {
+    "hash": "b1af865138c329c88c56c188f694ea90933e84f25a3b19d429690c15f87f2240",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.data": {
+    "hash": "4be7b4716081fbf122622ee77986b74760bd29eb32e1445a876959235a30ed3f",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.ai": {
+    "hash": "35ceef9555daa483561bc06c14356c52c6756e5de26a30fa8a09d6d622c734fc",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.energy": {
+    "hash": "f2fcd3f7dccadd194c4c5a54a5102c9559487743ac236a6236301e4418d0dd7c",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.robotics": {
+    "hash": "721a10fd9a84f8f450a0c643a359d656371d9b200669883e17a7ee3fbf21dec4",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.tools": {
+    "hash": "0991374d997ca637d9bdb3ba76882da1ef1fffe12307f2482c46e4f3581730de",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cat.other": {
+    "hash": "f97e9da0e3b879f0a9df979ae260a5f7e1371edb127c1862d4f861981166cdc1",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.languages": {
+    "hash": "bba5b40bdd28c66e413c02fac811aab366d20aa19fe15348a8c907d46957ce77",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.findLanguage": {
+    "hash": "9919cd662dcdc156714e5b16ab52de1fa6d13b3747a014c3d4f62e902aa5a1a1",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.close": {
+    "hash": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.menu": {
+    "hash": "3db65f8c2a7d1861b4bca37da3adec5aa7905931eb6faddbc595a35f75e6ca40",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.theme": {
+    "hash": "2521a1a3a4a542d88b9e83777c310b68ba9cbdc48983063dd58151f5481284f8",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.skip": {
+    "hash": "ac576a66d4563e600314a2ce6e731725e9826fd88baf2399e05f60bfb177dbc0",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.home": {
+    "hash": "3a78695388b38b5cceefaf6796b0137877514593543b91af2752d5a17e3d736c",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.credits": {
+    "hash": "3fc057d956837c30a577a7fa0a78f07fa910452653aa0f9a3d722d7da8653695",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.legacy": {
+    "hash": "c63c99f762dc6ff2942f6040f607e71f67460374d051e475d4079e11da15121b",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.computerAlt": {
+    "hash": "3b420fbf09a7b7fe6d22ebe805eb760d7695061a4b8b0394a8ffaf41518b1bed",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.earthAlt": {
+    "hash": "4923322a5d19d6f5d7e29719a7b5d4972d7b9d06251cb079a3b767ae2125e829",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.rotate": {
+    "hash": "7a9a84c21771ab37acea6641298cca592991520aeff73712ff29a9085c3d4eca",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.motion": {
+    "hash": "6af7b4b8b20e909301b0865e8740086edce020ed428b09a65dba13aff8e5353b",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.fallback": {
+    "hash": "fb6c8af2b82d9ce773703fa34b805335e9e954a51507eca655a348004e06b402",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.previewLanguage": {
+    "hash": "c1fac1ad65bc30a1df3faaf48c19ed117fda6c6fb88f5f8303c6faaa227e40da",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.available": {
+    "hash": "d3953939463f8ff52712b270108a9646bb0624f7b5f63b78940ce356f2b23f06",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.inProgress": {
+    "hash": "b563ea3b21506356b2669515fc65339da71ccd9cdc11c486836232603e6f9360",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.showMore": {
+    "hash": "f5c9bd131486e793ee105bd81f001fc25cdc2dac9c1d9f636ac7d43a10efc7e6",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.present": {
+    "hash": "43f9b89c0b9d22d8110ead813ea3949f20592a8bfc3c777d2d49e64da3b0cc9b",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.hours": {
+    "hash": "404314b1f4bd8fa2ff42a84cd851ddc011c76fb64e12dfe3748101b03ed8ce7c",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.previewCV": {
+    "hash": "72bfe29eb4b53b7dd852c77fccdae54b6d17fb4053940afdb6572dfaefe8f78b",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.downloadCV": {
+    "hash": "1a2d45a28b06a8a4f70d9c12b593774176588211096769ce580ca723304f9a21",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvLanguage": {
+    "hash": "b83cd6f7c8bb68d11572b485dd0d65af39188ce01adbe7f6bcdae443ddf673b4",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.notFound": {
+    "hash": "a469ab4ca4e55bf547566e9ebfa1b809c933207e9d558156bc0c4252b17533fe",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.seoHome": {
+    "hash": "66e11f51aceb22929f56e3037c29ebf970199fa12b9db52cfaf259b5a231173f",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.seoArchive": {
+    "hash": "e6eb69cf954ec2548792cd8a48e39c23a6bda956544acc5a65458856d92a8f13",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.approach": {
+    "hash": "ab188f09ae031bb6268ee7cdff382e52625f14a7869a1dab1d5821da506cb263",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.approachText": {
+    "hash": "b58ff1c93404aec23740bf039f71c74c3aa2dbb5e5424c755604f868fad51911",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvResearch": {
+    "hash": "2585cc9aa72daa035dab703fc1e5e824b60baf0784486f9f10311b5e92fa19b0",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvMethods": {
+    "hash": "e3e35c66eb7e0418a77f92fb1ee6eabff4990a7321a5b8691d6e81e4d3faa821",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvLanguages": {
+    "hash": "213758640906646b412a3fac140fe2a4caacb368f34bb5abda6a34a01bfd4d8d",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvFreelance": {
+    "hash": "73a5e6278117893a90d009421d734ad0ac08f6812dc203640247ab03326c3b75",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvResearchContext": {
+    "hash": "2e830b6d2481983190efa23651743fc3b84b0aa3d0936c09f288f1e0427ce209",
+    "review": "machine-assisted editorial review against the English source"
+  },
+  "ui.cvEarlierSelection": {
+    "hash": "c817989c444ab707d04f68f83756cb823cd0fc8c1d6b60bc8260e877fbd82933",
+    "review": "machine-assisted editorial review against the English source"
+  }
+}

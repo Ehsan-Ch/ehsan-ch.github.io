@@ -1,0 +1,84 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 7000
+      }
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "finding": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "limit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "image": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "imageAlt": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "mediaLicense": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    },
+    "preview": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 7000
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "summary",
+    "category"
+  ]
+}
